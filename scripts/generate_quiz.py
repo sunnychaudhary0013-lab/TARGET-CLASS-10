@@ -44,7 +44,6 @@ if event_name == "schedule":
         except Exception:
             pass
 
-# Ordered 1-chapter-per-day Class 10 NCERT/CBSE syllabus rotation
 CHAPTERS = [
     ("Physics", "Ch 9: Light - Reflection and Refraction", "English"),
     ("SST (History)", "Ch 1: The Rise of Nationalism in Europe", "English"),
@@ -95,7 +94,11 @@ else:
     state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
 
 def generate_set(set_num, focus_desc):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+    headers = {
+        "Content-Type": "application/json",
+        "X-goog-api-key": API_KEY
+    }
     prompt = f"""Generate exactly 25 high-quality Class 10 NCERT/CBSE multiple-choice questions strictly from ONLY this single chapter:
 Subject: {subject}
 Chapter: {chapter}
@@ -119,7 +122,7 @@ Rules:
             "temperature": 0.7
         }
     }
-    resp = requests.post(url, json=payload, timeout=90)
+    resp = requests.post(url, headers=headers, json=payload, timeout=90)
     resp.raise_for_status()
     data = resp.json()
     text = data["candidates"][0]["content"]["parts"][0]["text"]
