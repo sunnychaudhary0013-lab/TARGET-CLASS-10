@@ -99,7 +99,7 @@ def generate_set(set_num, focus_desc):
         "Content-Type": "application/json",
         "X-goog-api-key": API_KEY
     }
-    prompt = f"""Generate exactly 25 high-quality Class 10 NCERT/CBSE multiple-choice questions strictly from ONLY this single chapter:
+    prompt = f"""Generate exactly 25 Class 10 NCERT/CBSE multiple-choice questions strictly from ONLY this single chapter:
 Subject: {subject}
 Chapter: {chapter}
 Set Focus: {focus_desc}
@@ -107,13 +107,8 @@ Language: {language}
 
 Rules:
 1. Return ONLY a valid JSON array of 25 objects.
-2. Each object must have:
-   - "q": question string
-   - "options": array of exactly 4 strings
-   - "answer": integer 0, 1, 2, or 3 (index of correct option)
-   - "explanation": concise 1-2 line explanation of the correct answer
-3. All 25 questions must stay strictly within this chapter and NOT repeat questions from the other set.
-4. No markdown formatting outside JSON."""
+2. Each object must have: "q" (question), "options" (4 short strings), "answer" (0-3), "explanation" (1 short sentence).
+3. Keep questions crisp and strictly from this chapter."""
 
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -122,18 +117,23 @@ Rules:
             "temperature": 0.7
         }
     }
-    resp = requests.post(url, headers=headers, json=payload, timeout=90)
-    resp.raise_for_status()
-    data = resp.json()
-    text = data["candidates"][0]["content"]["parts"][0]["text"]
-    questions = json.loads(text)
-    if not isinstance(questions, list) or len(questions) < 20:
-        raise ValueError(f"Set {set_num} returned invalid question count")
-    return questions[:25]
+    for attempt in range(2):
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=240)
+            resp.raise_for_status()
+            data = resp.json()
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            questions = json.loads(text)
+            if isinstance(questions, list) and len(questions) >= 20:
+                return questions[:25]
+        except Exception as e:
+            if attempt == 1:
+                raise e
+    raise ValueError(f"Set {set_num} failed")
 
 print(f"Generating 1-chapter quiz for {display_date}: {subject} - {chapter}")
-set1 = generate_set(1, "Core Concepts, Definitions, Formulas & NCERT Basics (25 Qs)")
-set2 = generate_set(2, "Board Exam Tricky, Case-Based, Assertion-Reason & Numericals (25 Qs)")
+set1 = generate_set(1, "Core Concepts, Definitions & NCERT Basics (25 Qs)")
+set2 = generate_set(2, "Board Exam Tricky, Case-Based & Numericals (25 Qs)")
 
 output = {
     "date": date_str,
@@ -159,3 +159,4 @@ output = {
 out_path.parent.mkdir(parents=True, exist_ok=True)
 out_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
 print(f"Saved {len(set1)} + {len(set2)} questions for {chapter}")
+    
