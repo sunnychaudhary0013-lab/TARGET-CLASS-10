@@ -1,0 +1,17 @@
+name: Unpack Project
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o class10_daily_quiz_apk_project.zip
+          rm -f class10_daily_quiz_apk_project.zip
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add -A
+          git commit -m "Unpack Class 10 Quiz App"
+          git push
