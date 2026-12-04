@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "display_date": "Initial Sample Quiz",
+  "subject": "Physics",
+  "chapter": "Ch 11: Electricity (Sample)",
+  "sets": [
+    {
+      "id": "set1",
+      "title": "Set 1 (Sample)",
+      "topic": "Ch 11: Electricity \u2014 Core Concepts",
+      "questions": [
+        {
+          "q": "What is the SI unit of resistance?",
+          "options": [
+            "Volt",
+            "Ampere",
+            "Ohm",
+            "Joule"
+          ],
+          "answer": 2,
+          "explanation": "Resistance is measured in Ohms (\u03a9)."
+        }
+      ]
+    },
+    {
+      "id": "set2",
+      "title": "Set 2 (Sample)",
+      "topic": "Ch 11: Electricity \u2014 Board Level",
+      "questions": [
+        {
+          "q": "Which formula represents Ohm's Law?",
+          "options": [
+            "V = I / R",
+            "V = I \u00d7 R",
+            "I = V \u00d7 R",
+            "R = V \u00d7 I"
+          ],
+          "answer": 1,
+          "explanation": "According to Ohm's Law, V = IR."
+        }
+      ]
+    }
+  ]
+}
