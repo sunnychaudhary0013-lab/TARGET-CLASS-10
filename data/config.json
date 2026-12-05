@@ -1,6 +1,8 @@
 {
-  "app_title": "Class 10 Daily Quiz",
+  "app_title": "Target Class 10th",
   "question_seconds": 30,
   "break_minutes": 5,
-  "announcement": "Roz naya chapter, roz 2 sets (25+25 MCQs)!"
+  "live_mode": true,
+  "live_start_time": "20:30",
+  "custom_topic": ""
 }
