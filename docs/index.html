@@ -5,513 +5,169 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Target Class 10th</title>
   <style>
-    :root {
-      --bg: #eef2ff;
-      --card: #ffffff;
-      --primary: #4f46e5;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --success: #16a34a;
-      --success-bg: #dcfce7;
-      --error: #dc2626;
-      --error-bg: #fee2e2;
-      --warn: #d97706;
-      --warn-bg: #fef3c7;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    body {
-      background: linear-gradient(180deg, #eef2ff 0%, #fdf2f8 100%);
-      color: var(--text);
-      min-height: 100vh;
-      padding-bottom: 40px;
-    }
-    @keyframes gradShift {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-    @keyframes slideUp {
-      from { opacity: 0; transform: translateY(24px) scale(0.97); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    @keyframes popIn {
-      0% { transform: scale(0.92); }
-      60% { transform: scale(1.03); }
-      100% { transform: scale(1); }
-    }
-    @keyframes shake {
-      0%, 100% { transform: translateX(0); }
-      25% { transform: translateX(-6px); }
-      75% { transform: translateX(6px); }
-    }
-    .dev-tagline {
-      text-align: center;
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: 0.6px;
-      color: #fde047;
-      background: rgba(15, 23, 42, 0.35);
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-      text-shadow: 0 1px 4px rgba(0,0,0,0.35);
-      font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
-    }
-    header {
-      background: linear-gradient(120deg, #4f46e5, #9333ea, #ec4899);
-      background-size: 200% 200%;
-      animation: gradShift 8s ease infinite;
-      color: white;
-      padding: 14px 16px 20px;
-      border-bottom-left-radius: 24px;
-      border-bottom-right-radius: 24px;
-      box-shadow: 0 8px 24px rgba(99, 102, 241, 0.3);
-    }
-    .header-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .brand-wrap { display: flex; align-items: center; gap: 10px; }
-    .brand-avatar {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2.5px solid #fde047;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.25);
-      background: #fff;
-    }
-    .app-title { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
-    .icon-btn {
-      background: rgba(255,255,255,0.22);
-      border: 1px solid rgba(255,255,255,0.3);
-      color: white;
-      padding: 6px 10px;
-      border-radius: 12px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .chapter-banner {
-      margin-top: 10px;
-      background: rgba(255,255,255,0.18);
-      border: 1px solid rgba(255,255,255,0.25);
-      border-radius: 14px;
-      padding: 10px 12px;
-    }
-    .chapter-banner small { display: block; font-size: 11px; opacity: 0.9; text-transform: uppercase; letter-spacing: 0.5px; }
-    .chapter-banner b { font-size: 14.5px; display: block; margin-top: 2px; }
-    .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
-    .badge {
-      background: rgba(255,255,255,0.25);
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      font-weight: 700;
-    }
-    .live-dot { background: #ef4444; color: #fff; animation: popIn 0.8s infinite alternate; }
-    .container { max-width: 680px; margin: 16px auto; padding: 0 14px; }
-    .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-    .tab-btn {
-      padding: 12px;
-      border: 2px solid transparent;
-      background: var(--card);
-      border-radius: 14px;
-      font-weight: 800;
-      font-size: 14px;
-      color: var(--muted);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-      cursor: pointer;
-    }
-    .tab-btn.active { border-color: var(--primary); background: #eef2ff; color: var(--primary); }
-    .status-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: var(--card);
-      padding: 10px 14px;
-      border-radius: 14px;
-      margin-bottom: 12px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-      font-size: 13.5px;
-      font-weight: 700;
-    }
-    .timer-pill {
-      background: linear-gradient(135deg, #6366f1, #8b5cf6);
-      color: white;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-weight: 800;
-    }
-    .timer-pill.danger {
-      background: linear-gradient(135deg, #ef4444, #dc2626);
-      animation: popIn 0.4s ease infinite alternate;
-    }
-    .progress-wrap { background: #e2e8f0; height: 8px; border-radius: 99px; overflow: hidden; margin-bottom: 14px; }
-    .progress-fill {
-      background: linear-gradient(90deg, #4f46e5, #ec4899);
-      height: 100%;
-      width: 0%;
-      border-radius: 99px;
-      transition: width 0.35s ease;
-    }
-    .card {
-      background: var(--card);
-      border-radius: 20px;
-      padding: 18px;
-      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.08);
-      animation: slideUp 0.3s ease;
-    }
-    .topic-label {
-      display: inline-block;
-      background: #f5f3ff;
-      color: #7c3aed;
-      padding: 4px 10px;
-      border-radius: 8px;
-      font-size: 11.5px;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-    .q-text { font-size: 17px; font-weight: 700; line-height: 1.45; margin-bottom: 16px; }
-    .options { display: flex; flex-direction: column; gap: 10px; }
-    .opt-btn {
-      text-align: left;
-      padding: 14px;
-      border: 2px solid #e2e8f0;
-      background: #f8fafc;
-      border-radius: 14px;
-      font-size: 15px;
-      font-weight: 500;
-      line-height: 1.35;
-      color: var(--text);
-      cursor: pointer;
-    }
-    .opt-btn.correct { background: var(--success-bg); border-color: var(--success); color: #14532d; font-weight: 700; animation: popIn 0.25s ease; }
-    .opt-btn.wrong { background: var(--error-bg); border-color: var(--error); color: #7f1d1d; animation: shake 0.3s ease; }
-    .opt-btn:disabled { cursor: default; }
-    .exp-box {
-      margin-top: 14px;
-      padding: 12px 14px;
-      background: linear-gradient(135deg, #eef2ff, #f8fafc);
-      border-left: 4px solid var(--primary);
-      border-radius: 10px;
-      font-size: 13.5px;
-      line-height: 1.45;
-      display: none;
-      animation: slideUp 0.2s ease;
-    }
-    .timeout-banner {
-      margin-top: 10px;
-      padding: 8px 12px;
-      background: var(--warn-bg);
-      color: var(--warn);
-      border-radius: 10px;
-      font-size: 13px;
-      font-weight: 700;
-      display: none;
-    }
-    .nav-row { display: flex; gap: 10px; margin-top: 16px; }
-    .btn {
-      flex: 1;
-      padding: 13px;
-      border: none;
-      border-radius: 14px;
-      font-size: 15px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .btn-primary { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; }
-    .btn-secondary { background: #e2e8f0; color: var(--text); }
-    .btn-wa { background: linear-gradient(135deg, #22c55e, #16a34a); color: white; margin-top: 10px; width: 100%; }
-    .result-box { text-align: center; padding: 20px 14px; }
-    .score-big {
-      font-size: 42px;
-      font-weight: 900;
-      background: linear-gradient(135deg, #4f46e5, #ec4899);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin: 8px 0;
-    }
-    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 16px; }
-    .stat-pill { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 10px 6px; }
-    .stat-pill b { display: block; font-size: 18px; }
-    .stat-pill span { font-size: 11.5px; color: var(--muted); }
-    .lb-header { display: flex; justify-content: space-between; align-items: center; margin: 18px 0 8px; }
-    .lb-title { font-size: 15px; font-weight: 800; }
-    .lb-refresh { background: #eef2ff; color: var(--primary); border: none; padding: 6px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
-    .lb-table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
-    .lb-table th, .lb-table td { padding: 9px 6px; border-bottom: 1px solid var(--border); }
-    .lb-table th { color: var(--muted); font-weight: 700; font-size: 12px; }
-    .lb-status { font-size: 11.5px; color: var(--muted); text-align: left; margin-bottom: 6px; }
-    .cooldown-card { text-align: center; padding: 30px 18px; }
-    .cooldown-clock { font-size: 40px; font-weight: 900; color: var(--primary); margin: 14px 0; }
-    .modal {
-      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55);
-      backdrop-filter: blur(4px);
-      display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50;
-    }
-    .modal-card { background: white; width: 100%; max-width: 420px; border-radius: 20px; padding: 20px; animation: slideUp 0.2s ease; }
-    .modal-card h3 { margin-bottom: 10px; font-size: 18px; }
-    .modal-card p { font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
-    .modal-card input {
-      width: 100%; padding: 10px 12px; border: 1.5px solid var(--border);
-      border-radius: 10px; font-size: 14px; margin-bottom: 10px;
-    }
-    canvas#confetti { position: fixed; inset: 0; pointer-events: none; z-index: 100; }
+    :root{--primary:#4f46e5;--text:#0f172a;--muted:#64748b;--border:#e2e8f0;--ok:#16a34a;--okbg:#dcfce7;--err:#dc2626;--errbg:#fee2e2}
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+    body{background:linear-gradient(180deg,#eef2ff 0%,#fdf2f8 100%);color:var(--text);min-height:100vh;padding-bottom:40px}
+    @keyframes grad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+    @keyframes slideUp{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @keyframes pop{0%{transform:scale(.93)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
+    @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+    .dev-tag{text-align:center;font-size:13px;font-weight:900;letter-spacing:.6px;color:#fde047;background:rgba(15,23,42,.35);padding:6px 12px;border-radius:999px;margin-bottom:10px;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+    header{background:linear-gradient(120deg,#4f46e5,#9333ea,#ec4899);background-size:200% 200%;animation:grad 8s ease infinite;color:#fff;padding:14px 16px 18px;border-radius:0 0 24px 24px;box-shadow:0 8px 24px rgba(99,102,241,.3)}
+    .htop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .bwrap{display:flex;align-items:center;gap:10px}
+    .bimg{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2.5px solid #fde047;background:#fff}
+    .title{font-size:20px;font-weight:800}
+    .ibtn{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.3);color:#fff;padding:6px 10px;border-radius:12px;font-size:12px;font-weight:700;cursor:pointer}
+    .cbanner{margin-top:10px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:9px 12px}
+    .cbanner small{display:block;font-size:11px;opacity:.9;text-transform:uppercase}
+    .cbanner b{font-size:14.5px;display:block;margin-top:2px}
+    .mrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+    .badge{background:rgba(255,255,255,.25);padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:700}
+    .ldot{background:#ef4444;animation:pop .8s infinite alternate}
+    .box{max-width:680px;margin:16px auto;padding:0 14px}
+    .tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+    .tbtn{padding:12px;border:2px solid transparent;background:#fff;border-radius:14px;font-weight:800;font-size:14px;color:var(--muted);cursor:pointer}
+    .tbtn.active{border-color:var(--primary);background:#eef2ff;color:var(--primary)}
+    .sbar{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:10px 14px;border-radius:14px;margin-bottom:12px;font-size:13.5px;font-weight:700}
+    .tpill{background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;padding:5px 12px;border-radius:999px;font-weight:800}
+    .tpill.danger{background:#dc2626;animation:pop .4s infinite alternate}
+    .pwrap{background:#e2e8f0;height:8px;border-radius:99px;overflow:hidden;margin-bottom:14px}
+    .pfill{background:linear-gradient(90deg,#4f46e5,#ec4899);height:100%;width:0%;transition:width .35s ease}
+    .card{background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 25px rgba(79,70,229,.08);animation:slideUp .3s ease}
+    .tlabel{display:inline-block;background:#f5f3ff;color:#7c3aed;padding:4px 10px;border-radius:8px;font-size:11.5px;font-weight:800;margin-bottom:10px}
+    .qtxt{font-size:17px;font-weight:700;line-height:1.45;margin-bottom:16px}
+    .opts{display:flex;flex-direction:column;gap:10px}
+    .obtn{text-align:left;padding:14px;border:2px solid var(--border);background:#f8fafc;border-radius:14px;font-size:15px;font-weight:500;color:var(--text);cursor:pointer}
+    .obtn.correct{background:var(--okbg);border-color:var(--ok);color:#14532d;font-weight:700;animation:pop .25s ease}
+    .obtn.wrong{background:var(--errbg);border-color:var(--err);color:#7f1d1d;animation:shake .3s ease}
+    .exp{margin-top:14px;padding:12px;background:#eef2ff;border-left:4px solid var(--primary);border-radius:10px;font-size:13.5px;display:none}
+    .tout{margin-top:10px;padding:8px 12px;background:#fef3c7;color:#d97706;border-radius:10px;font-size:13px;font-weight:700;display:none}
+    .btn{width:100%;padding:13px;border:none;border-radius:14px;font-size:15px;font-weight:800;cursor:pointer;margin-top:10px}
+    .bp{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff}
+    .bs{background:#e2e8f0;color:var(--text)}
+    .bwa{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff}
+    .rbox{text-align:center}
+    .sbig{font-size:40px;font-weight:900;color:var(--primary);margin:8px 0}
+    .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+    .spill{background:#f8fafc;border:1px solid var(--border);border-radius:12px;padding:10px 6px}
+    .spill b{display:block;font-size:18px}.spill span{font-size:11.5px;color:var(--muted)}
+    .lbh{display:flex;justify-content:space-between;align-items:center;margin:18px 0 6px}
+    .lbt{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+    .lbt th,.lbt td{padding:8px 6px;border-bottom:1px solid var(--border)}
+    .clk{font-size:40px;font-weight:900;color:var(--primary);margin:14px 0}
+    .modal{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+    .mcard{background:#fff;width:100%;max-width:400px;border-radius:20px;padding:20px}
+    .mcard input{width:100%;padding:10px;border:1.5px solid var(--border);border-radius:10px;margin:10px 0}
+    canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:100}
   </style>
 </head>
 <body>
-  <canvas id="confetti"></canvas>
-  <header>
-    <div class="dev-tagline">Developed by Sunny 😎 Chaudhary</div>
-    <div class="header-top">
-      <div class="brand-wrap">
-        <img class="brand-avatar" src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" alt="Logo" onerror="this.style.display='none'" />
-        <div class="app-title" id="appTitle">Target Class 10th</div>
-      </div>
-      <div>
-        <button class="icon-btn" onclick="refreshQuiz()">Refresh</button>
-        <button class="icon-btn" onclick="openSettings()">Name</button>
-      </div>
+<canvas id="confetti"></canvas>
+<header>
+  <div class="dev-tag">Developed by Sunny 😎 Chaudhary</div>
+  <div class="htop">
+    <div class="bwrap">
+      <img class="bimg" src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" alt="Logo" onerror="this.style.display='none'" />
+      <div class="title" id="appTitle">Target Class 10th</div>
     </div>
-    <div class="chapter-banner">
-      <small id="subjectBadge">Today's Subject</small>
-      <b id="chapterBadge">Loading today's chapter...</b>
-    </div>
-    <div class="meta-row">
-      <span class="badge live-dot" id="liveBadge" style="display:none;">LIVE</span>
-      <span class="badge" id="dateBadge">Today</span>
-      <span class="badge" id="playerBadge">Student</span>
-    </div>
-  </header>
-
-  <div class="container">
-    <div class="tabs" id="tabsRow">
-      <button class="tab-btn active" id="tab0" onclick="manualSwitchSet(0)">Set 1 (25 Qs)</button>
-      <button class="tab-btn" id="tab1" onclick="manualSwitchSet(1)">Set 2 (25 Qs)</button>
-    </div>
-
-    <div class="status-bar" id="statusBar" style="display:none;">
-      <span id="qCounter">Q 1 / 25</span>
-      <span class="timer-pill" id="qTimer">30s</span>
-      <span id="scoreText">Right: 0</span>
-    </div>
-
-    <div class="progress-wrap" id="progressWrap" style="display:none;"><div class="progress-fill" id="progressFill"></div></div>
-
-    <div class="card cooldown-card" id="waitCard" style="display:none;">
-      <h3 id="waitTitle">Live Quiz Starts Soon!</h3>
-      <p id="waitSub" style="color:var(--muted); margin-top:6px;">Get ready! Sabhi ke phone par ek saath shuru hoga:</p>
-      <div class="cooldown-clock" id="waitClock">00:00:00</div>
-      <p style="font-size:13px; color:var(--muted);">Har sawal 30 second chalega aur apne aap aage badhega.</p>
-    </div>
-
-    <div class="card" id="quizCard" style="display:none;">
-      <div class="topic-label" id="topicLabel">Class 10 Practice</div>
-      <div class="q-text" id="qText">Loading questions...</div>
-      <div class="options" id="optionsBox"></div>
-      <div class="timeout-banner" id="timeoutBanner">Time's up! Next question coming...</div>
-      <div class="exp-box" id="expBox"></div>
-    </div>
-
-    <div class="card result-box" id="resultCard" style="display:none;">
-      <h2 id="resultTitle">Set Completed!</h2>
-      <div class="score-big" id="finalScore">0 / 25</div>
-      <div class="stats-grid">
-        <div class="stat-pill"><b style="color:var(--success)" id="statRight">0</b><span>Right</span></div>
-        <div class="stat-pill"><b style="color:var(--error)" id="statWrong">0</b><span>Wrong</span></div>
-        <div class="stat-pill"><b style="color:var(--primary)" id="statTime">0s</b><span>Time Taken</span></div>
-      </div>
-      <p id="resultMsg" style="color: var(--muted); font-size: 13.5px; margin-bottom: 12px;"></p>
-      <button class="btn btn-primary" id="practiceBtn" style="width:100%;" onclick="startPracticeMode()">Practice Mode (Auto-Play)</button>
-      <button class="btn btn-wa" onclick="shareWhatsApp()">Share Score on WhatsApp</button>
-
-      <div class="lb-header">
-        <div class="lb-title">Live Online Leaderboard</div>
-        <button class="lb-refresh" onclick="fetchOnlineLeaderboard()">Refresh Rank</button>
-      </div>
-      <div class="lb-status" id="lbStatus">Loading live ranks...</div>
-      <table class="lb-table">
-        <thead>
-          <tr><th>#</th><th>Name</th><th>Right / Wrong</th><th>Time</th></tr>
-        </thead>
-        <tbody id="lbBody"></tbody>
-      </table>
-    </div>
+    <div><button class="ibtn" onclick="refreshQuiz()">Refresh</button> <button class="ibtn" onclick="openSettings()">Name</button></div>
   </div>
-
-  <div class="modal" id="settingsModal">
-    <div class="modal-card">
-      <h3>Apna Naam Daalein</h3>
-      <p><b>Student Name</b> (Live Leaderboard par dikhega):</p>
-      <input type="text" id="nameInput" placeholder="e.g. Rahul" />
-      <div class="nav-row">
-        <button class="btn btn-secondary" onclick="closeSettings()">Cancel</button>
-        <button class="btn btn-primary" onclick="saveSettings()">Save & Start</button>
-      </div>
-    </div>
+  <div class="cbanner"><small id="subjectBadge">Today's Subject</small><b id="chapterBadge">Loading today's chapter...</b></div>
+  <div class="mrow"><span class="badge ldot" id="liveBadge" style="display:none">LIVE</span><span class="badge" id="dateBadge">Today</span><span class="badge" id="playerBadge">Student</span></div>
+</header>
+<div class="box">
+  <div class="tabs" id="tabsRow"><button class="tbtn active" id="tab0" onclick="manualSwitchSet(0)">Set 1 (25 Qs)</button><button class="tbtn" id="tab1" onclick="manualSwitchSet(1)">Set 2 (25 Qs)</button></div>
+  <div class="sbar" id="statusBar" style="display:none"><span id="qCounter">Q 1 / 25</span><span class="tpill" id="qTimer">30s</span><span id="scoreText">Right: 0</span></div>
+  <div class="pwrap" id="progressWrap" style="display:none"><div class="pfill" id="progressFill"></div></div>
+  <div class="card rbox" id="waitCard" style="display:none"><h3 id="waitTitle">Live Quiz Starts Soon!</h3><p style="color:var(--muted);margin-top:6px">Sabhi ke phone par ek saath shuru hoga:</p><div class="clk" id="waitClock">00:00:00</div><p style="font-size:13px;color:var(--muted)">Har sawal 30 second chalega aur apne aap aage badhega.</p></div>
+  <div class="card" id="quizCard" style="display:none"><div class="tlabel" id="topicLabel">Practice</div><div class="qtxt" id="qText"></div><div class="opts" id="optionsBox"></div><div class="tout" id="timeoutBanner">Time's up! Next question coming...</div><div class="exp" id="expBox"></div></div>
+  <div class="card rbox" id="resultCard" style="display:none">
+    <h2 id="resultTitle">Set Completed!</h2><div class="sbig" id="finalScore">0 / 25</div>
+    <div class="sgrid"><div class="spill"><b style="color:var(--ok)" id="statRight">0</b><span>Right</span></div><div class="spill"><b style="color:var(--err)" id="statWrong">0</b><span>Wrong</span></div><div class="spill"><b style="color:var(--primary)" id="statTime">0s</b><span>Time</span></div></div>
+    <p id="resultMsg" style="color:var(--muted);font-size:13.5px"></p>
+    <button class="btn bp" id="practiceBtn" onclick="startPracticeMode()">Practice Mode (Auto-Play)</button>
+    <button class="btn bwa" onclick="shareWhatsApp()">Share Score on WhatsApp</button>
+    <div class="lbh"><b>Live Online Leaderboard</b><button class="ibtn" style="background:#eef2ff;color:var(--primary)" onclick="fetchOnlineLeaderboard()">Refresh</button></div>
+    <div id="lbStatus" style="font-size:11.5px;color:var(--muted);text-align:left;margin-bottom:6px">Loading...</div>
+    <table class="lbt"><thead><tr><th>#</th><th>Name</th><th>R / W</th><th>Time</th></tr></thead><tbody id="lbBody"></tbody></table>
   </div>
-
-  <script>
-    const REPO = "sunnychaudhary0013-lab/TARGET-CLASS-10";
-    const FIREBASE_URL = "https://target-class-10-9cd13-default-rtdb.firebaseio.com";
-
-    let appConfig = {
-      app_title: "Target Class 10th",
-      question_seconds: 30,
-      break_minutes: 5,
-      live_mode: true,
-      live_start_time: "20:30"
-    };
-
-    let quizData = {
-      date: "sample",
-      display_date: "Today",
-      subject: "Class 10",
-      chapter: "Loading...",
-      sets: [
-        { id: "set1", title: "Set 1", topic: "Set 1", questions: [] },
-        { id: "set2", title: "Set 2", topic: "Set 2", questions: [] }
-      ]
-    };
-
-    let currentSetIdx = 0;
-    let currentQIdx = 0;
-    let lastRenderedKey = "";
-    let userAnswers = [[], []];
-    let timeTaken = [[], []];
-    let submittedSets = [false, false];
-    let forcePracticeMode = false;
-    let mainLoop = null;
-    let practiceAdvanceTimer = null;
-    let timeLeft = 30;
-
-    function getPlayer() { return localStorage.getItem("player_name") || "Student"; }
-
-    function getISTSecondsToday() {
-      const ist = new Date(Date.now() + 5.5 * 3600 * 1000);
-      return ist.getUTCHours() * 3600 + ist.getUTCMinutes() * 60 + ist.getUTCSeconds();
-    }
-
-    function getLiveStartSeconds() {
-      const parts = (appConfig.live_start_time || "20:30").split(":");
-      return (parseInt(parts[0], 10) || 20) * 3600 + (parseInt(parts[1], 10) || 30) * 60;
-    }
-
-    function formatHMS(sec) {
-      const h = Math.floor(sec / 3600);
-      const m = Math.floor((sec % 3600) / 60);
-      const s = sec % 60;
-      return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-    }
-
-    async function loadConfigAndQuiz() {
-      try {
-        const cfgRes = await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`);
-        if (cfgRes.ok) {
-          appConfig = { ...appConfig, ...(await cfgRes.json()) };
-          document.getElementById("appTitle").innerText = appConfig.app_title;
-        }
-      } catch (e) {}
-
-      try {
-        const res = await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/daily_quiz.json?t=${Date.now()}`);
-        if (res.ok) {
-          const json = await res.json();
-          if (json && json.sets && json.sets.length > 0) {
-            quizData = json;
-            localStorage.setItem("cached_quiz", JSON.stringify(json));
-          }
-        }
-      } catch (e) {
-        const cached = localStorage.getItem("cached_quiz");
-        if (cached) quizData = JSON.parse(cached);
-      }
-
-      userAnswers = quizData.sets.map(s => new Array(s.questions.length).fill(null));
-      timeTaken = quizData.sets.map(s => new Array(s.questions.length).fill(0));
-      submittedSets = [false, false];
-      lastRenderedKey = "";
-
-      document.getElementById("subjectBadge").innerText = quizData.subject || "Class 10";
-      document.getElementById("chapterBadge").innerText = quizData.chapter || "Daily Chapter";
-      document.getElementById("dateBadge").innerText = quizData.display_date || "Today";
-      document.getElementById("playerBadge").innerText = getPlayer();
-
-      if (!localStorage.getItem("player_name")) openSettings();
-
-      if (mainLoop) clearInterval(mainLoop);
-      if (practiceAdvanceTimer) clearTimeout(practiceAdvanceTimer);
-      if (appConfig.live_mode && !forcePracticeMode) {
-        document.getElementById("liveBadge").style.display = "inline-block";
-        document.getElementById("tabsRow").style.display = "none";
-        tickLive();
-        mainLoop = setInterval(tickLive, 1000);
-      } else {
-        startPracticeMode();
-      }
-    }
-
-    function refreshQuiz() { forcePracticeMode = false; loadConfigAndQuiz(); }
-
-    function showOnly(id) {
-      ["waitCard", "quizCard", "resultCard"].forEach(cid => {
-        document.getElementById(cid).style.display = (cid === id) ? "block" : "none";
-      });
-      const showQuizBar = (id === "quizCard");
-      document.getElementById("statusBar").style.display = showQuizBar ? "flex" : "none";
-      document.getElementById("progressWrap").style.display = showQuizBar ? "block" : "none";
-    }
-
-    function tickLive() {
-      const qSecs = appConfig.question_seconds || 30;
-      const breakSecs = (appConfig.break_minutes || 5) * 60;
-      const set1Len = quizData.sets[0]?.questions?.length || 0;
-      const set2Len = quizData.sets[1]?.questions?.length || 0;
-      if (set1Len === 0) return;
-
-      const elapsed = getISTSecondsToday() - getLiveStartSeconds();
-      const set1Dur = set1Len * qSecs;
-      const set2Start = set1Dur + breakSecs;
-      const set2Dur = set2Len * qSecs;
-
-      if (elapsed < 0) {
-        showOnly("waitCard");
-        document.getElementById("waitTitle").innerText = `Live Quiz Starts at ${appConfig.live_start_time} IST`;
-        document.getElementById("waitSub").innerText = "Sabhi ke phone par ek saath shuru hoga:";
-        document.getElementById("waitClock").innerText = formatHMS(Math.abs(elapsed));
-        return;
-      }
-
-      if (elapsed < set1Dur) {
-        currentSetIdx = 0;
-        currentQIdx = Math.floor(elapsed / qSecs);
-        timeLeft = qSecs - (elapsed % qSecs);
-        renderQuestion(true);
-        return;
-      }
-
-      if (elapsed < set2Start) {
-        currentSetIdx = 0;
-        if (!submittedSets[0]) {
-          submittedSets[0] = true;
-          finishSet(0, false);
-        }
-        showOnly("resultCard");
-        const rem = set2Start - elapsed;
-        document.getElementById("resultTitle").innerText = `Set 1 Complete! Set 2 in ${formatHMS(rem).slice(3)}`;
-        document.getElementById("practiceBtn").style.display = "none";
-        return;
-      }
-
-      if (elapsed < set2Start + set2Dur) {
-        currentSetIdx = 1;
-        const s2Elapsed = elapsed - set2Start;
-        currentQIdx = Math.floor(s2Elapsed / qSecs);
-        timeLeft = qSecs - (s2Elapsed % qSecs);
-        renderQuestion(true);
-        return;
-      }
-
-      currentSetIdx = 1;
-      if (!submittedSets[1]) {
-        submittedSets[1] = true;
-        finishSet(1, t
+</div>
+<div class="modal" id="settingsModal"><div class="mcard"><h3>Apna Naam Daalein</h3><input id="nameInput" placeholder="e.g. Rahul" /><button class="btn bp" onclick="saveSettings()">Save & Start</button><button class="btn bs" onclick="closeSettings()">Cancel</button></div></div>
+<script>
+const REPO="sunnychaudhary0013-lab/TARGET-CLASS-10",FB="https://target-class-10-9cd13-default-rtdb.firebaseio.com";
+let cfg={app_title:"Target Class 10th",question_seconds:30,break_minutes:5,live_mode:true,live_start_time:"20:30"};
+let qd={date:"sample",display_date:"Today",subject:"Class 10",chapter:"Loading...",sets:[{questions:[]},{questions:[]}]};
+let sIdx=0,qIdx=0,lastKey="",ans=[[],[]],tTaken=[[],[]],sub=[false,false],prac=false,loop=null,pTimer=null,tLeft=30;
+const $=id=>document.getElementById(id),getP=()=>localStorage.getItem("player_name")||"Student";
+const istSec=()=>{const d=new Date(Date.now()+198e5);return d.getUTCHours()*3600+d.getUTCMinutes()*60+d.getUTCSeconds()};
+const startSec=()=>{const p=(cfg.live_start_time||"20:30").split(":");return(+p[0]||20)*3600+(+p[1]||30)*60};
+const fmt=s=>[Math.floor(s/3600),Math.floor((s%3600)/60),s%60].map(v=>String(v).padStart(2,"0")).join(":");
+async function loadAll(){
+  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`);if(r.ok)cfg={...cfg,...(await r.json())};$("appTitle").innerText=cfg.app_title}catch(e){}
+  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/daily_quiz.json?t=${Date.now()}`);if(r.ok){qd=await r.json();localStorage.setItem("cq",JSON.stringify(qd))}}catch(e){const c=localStorage.getItem("cq");if(c)qd=JSON.parse(c)}
+  ans=qd.sets.map(s=>Array(s.questions.length).fill(null));tTaken=qd.sets.map(s=>Array(s.questions.length).fill(0));sub=[false,false];lastKey="";
+  $("subjectBadge").innerText=qd.subject||"Class 10";$("chapterBadge").innerText=qd.chapter||"Daily Chapter";$("dateBadge").innerText=qd.display_date||"Today";$("playerBadge").innerText=getP();
+  if(!localStorage.getItem("player_name"))openSettings();
+  clearInterval(loop);clearTimeout(pTimer);
+  if(cfg.live_mode&&!prac){$("liveBadge").style.display="inline-block";$("tabsRow").style.display="none";tick();loop=setInterval(tick,1000)}else startPracticeMode();
+}
+function refreshQuiz(){prac=false;loadAll()}
+function showOnly(id){["waitCard","quizCard","resultCard"].forEach(x=>$(x).style.display=x===id?"block":"none");const q=id==="quizCard";$("statusBar").style.display=q?"flex":"none";$("progressWrap").style.display=q?"block":"none"}
+function tick(){
+  const qs=cfg.question_seconds||30,bs=(cfg.break_minutes||5)*60,l1=qd.sets[0]?.questions?.length||0,l2=qd.sets[1]?.questions?.length||0;if(!l1)return;
+  const el=istSec()-startSec(),d1=l1*qs,s2=d1+bs,d2=l2*qs;
+  if(el<0){showOnly("waitCard");$("waitTitle").innerText=`Live Quiz Starts at ${cfg.live_start_time} IST`;$("waitClock").innerText=fmt(-el);return}
+  if(el<d1){sIdx=0;qIdx=Math.floor(el/qs);tLeft=qs-(el%qs);renderQ(true);return}
+  if(el<s2){sIdx=0;if(!sub[0]){sub[0]=true;finishSet(0,false)}showOnly("resultCard");$("resultTitle").innerText=`Set 1 Complete! Set 2 in ${fmt(s2-el).slice(3)}`;$("practiceBtn").style.display="none";return}
+  if(el<s2+d2){sIdx=1;const e2=el-s2;qIdx=Math.floor(e2/qs);tLeft=qs-(e2%qs);renderQ(true);return}
+  sIdx=1;if(!sub[1]){sub[1]=true;finishSet(1,true)}showOnly("resultCard");$("resultTitle").innerText="Today's Live Quiz Complete!";$("practiceBtn").style.display="block";
+}
+function startPracticeMode(){
+  prac=true;clearInterval(loop);clearTimeout(pTimer);$("liveBadge").style.display="none";$("tabsRow").style.display="grid";
+  ans=qd.sets.map(s=>Array(s.questions.length).fill(null));tTaken=qd.sets.map(s=>Array(s.questions.length).fill(0));sIdx=0;qIdx=0;lastKey="";startPTimer();renderQ(false);
+}
+function manualSwitchSet(i){clearTimeout(pTimer);sIdx=i;qIdx=0;lastKey="";$("tab0").classList.toggle("active",i===0);$("tab1").classList.toggle("active",i===1);startPTimer();renderQ(false)}
+function startPTimer(){
+  clearInterval(loop);const qs=cfg.question_seconds||30;tLeft=qs;
+  loop=setInterval(()=>{if(ans[sIdx][qIdx]===null){tLeft--;$("qTimer").innerText=tLeft+"s";$("qTimer").classList.toggle("danger",tLeft<=10);if(tLeft<=0){ans[sIdx][qIdx]=-1;tTaken[sIdx][qIdx]=qs;lastKey="";renderQ(false);adv()}}},1000);
+}
+function adv(){clearTimeout(pTimer);pTimer=setTimeout(()=>{if(qIdx<qd.sets[sIdx].questions.length-1){qIdx++;tLeft=cfg.question_seconds||30;lastKey="";renderQ(false)}else{clearInterval(loop);finishSet(sIdx,true)}},2000)}
+function statsOf(si){let r=0,w=0,t=0;qd.sets[si].questions.forEach((q,i)=>{if(ans[si][i]===q.answer)r++;else if(ans[si][i]!==null)w++;t+=tTaken[si][i]||0});return{r,w,t}}
+function renderQ(live){
+  showOnly("quizCard");$("qTimer").innerText=tLeft+"s";$("qTimer").classList.toggle("danger",tLeft<=10);
+  const k=`${sIdx}-${qIdx}-${ans[sIdx][qIdx]}`;if(k===lastKey)return;lastKey=k;
+  const c=$("quizCard");c.style.animation="none";void c.offsetWidth;c.style.animation="slideUp .3s ease";
+  const so=qd.sets[sIdx],qs=so.questions,q=qs[qIdx],ch=ans[sIdx][qIdx],st=statsOf(sIdx);
+  $("topicLabel").innerText=`${live?"LIVE • ":""}Set ${sIdx+1} • ${so.topic||""}`;$("qCounter").innerText=`Q ${qIdx+1} / ${qs.length}`;$("scoreText").innerText=`Right: ${st.r}`;
+  $("progressFill").style.width=`${((qIdx+1)/qs.length)*100}%`;$("qText").innerText=`${qIdx+1}. ${q.q}`;
+  const b=$("optionsBox");b.innerHTML="";
+  q.options.forEach((o,i)=>{const bt=document.createElement("button");bt.className="obtn";bt.innerText=`${String.fromCharCode(65+i)}. ${o}`;if(ch!==null){bt.disabled=true;if(i===q.answer)bt.classList.add("correct");else if(i===ch)bt.classList.add("wrong")}else bt.onclick=()=>{ans[sIdx][qIdx]=i;tTaken[sIdx][qIdx]=Math.max(1,(cfg.question_seconds||30)-tLeft);lastKey="";renderQ(live);if(!live)adv()};b.appendChild(bt)});
+  $("timeoutBanner").style.display=ch===-1?"block":"none";
+  if(ch!==null&&q.explanation){$("expBox").style.display="block";$("expBox").innerHTML=`<b>Explanation:</b> ${q.explanation}`}else $("expBox").style.display="none";
+}
+function finishSet(si,pb){
+  const qs=qd.sets[si].questions,sec=cfg.question_seconds||30;
+  ans[si].forEach((a,i)=>{if(a===null){ans[si][i]=-1;tTaken[si][i]=sec}});
+  const st=statsOf(si);showOnly("resultCard");$("practiceBtn").style.display=pb?"block":"none";
+  $("finalScore").innerText=`${st.r} / ${qs.length}`;$("statRight").innerText=st.r;$("statWrong").innerText=st.w;$("statTime").innerText=st.t+"s";
+  $("resultMsg").innerText=st.r/qs.length>=.8?"Shaandaar! Board exam ki taiyari solid hai!":"Achha prayas!";
+  submitScore({name:getP(),date:qd.date||"today",set:si+1,right:st.r,wrong:st.w,totalSec:st.t,ts:Date.now()},si);
+}
+async function submitScore(e,si){
+  try{$("lbStatus").innerText="Uploading & loading live ranks...";await fetch(`${FB}/leaderboard/${qd.date||"today"}/set${si+1}.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e)});await fetchOnlineLeaderboard(si)}catch(x){$("lbStatus").innerText="Offline"}
+}
+async function fetchOnlineLeaderboard(si=sIdx){
+  try{const r=await fetch(`${FB}/leaderboard/${qd.date||"today"}/set${si+1}.json?t=${Date.now()}`),d=await r.json(),arr=d?Object.values(d):[];
+  arr.sort((a,b)=>(b.right-a.right)||(a.totalSec-b.totalSec));const tb=$("lbBody");tb.innerHTML="";
+  arr.slice(0,25).forEach((e,i)=>{const m=i===0?"🥇 ":i===1?"🥈 ":i===2?"🥉 ":"";const tr=document.createElement("tr");tr.innerHTML=`<td><b>${m}#${i+1}</b></td><td>${e.name}</td><td>${e.right}R / ${e.wrong}W</td><td>${e.totalSec}s</td>`;tb.appendChild(tr)});
+  $("lbStatus").innerText=`Live Online Ranks (${arr.length} players)`}catch(x){$("lbStatus").innerText="Refresh failed"}
+}
+function shareWhatsApp(){const st=statsOf(sIdx);window.location.href=`https://wa.me/?text=Target Class 10th (${qd.chapter} - Set ${sIdx+1})%0APlayer: ${getP()}%0ARight: ${st.r}/${qd.sets[sIdx].questions.length} | Time: ${st.t}s`}
+function openSettings(){$("nameInput").value=localStorage.getItem("player_name")||"";$("settingsModal").style.display="flex"}
+function closeSettings(){$("settingsModal").style.display="none"}
+function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);closeSettings();$("playerBadge").innerText=getP()}
+loadAll();
+</script>
+</body>
+</html>
