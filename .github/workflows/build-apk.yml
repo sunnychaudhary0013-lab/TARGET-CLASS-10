@@ -20,7 +20,8 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      - name: Accept Android SDK Licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
@@ -29,4 +30,3 @@ jobs:
         with:
           name: Class10-Daily-Quiz-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
