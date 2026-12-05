@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-04",
-  "display_date": "04 Dec 2026 (Friday)",
-  "subject": "Physics",
-  "chapter": "Ch 9: Light - Reflection and Refraction",
+  "date": "2026-12-05",
+  "display_date": "05 Dec 2026 (Saturday)",
+  "subject": "SST (History)",
+  "chapter": "Ch 1: The Rise of Nationalism in Europe",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 9: Light - Reflection and Refraction — Core Concepts",
+      "topic": "Ch 1: The Rise of Nationalism in Europe — Core Concepts",
       "questions": [
         {
-          "q": "According to the first law of reflection, the angle of incidence is always:",
+          "q": "What was the main theme of Frédéric Sorrieu's first print in his four-print series of 1848?",
           "options": [
-            "Greater than angle of reflection",
-            "Less than angle of reflection",
-            "Equal to angle of reflection",
-            "Zero"
-          ],
-          "answer": 2,
-          "explanation": "The law of reflection states that the angle of incidence is always equal to the angle of reflection."
-        },
-        {
-          "q": "What is the relationship between the radius of curvature (R) and focal length (f) of a spherical mirror?",
-          "options": [
-            "R = f",
-            "R = 2f",
-            "f = 2R",
-            "R = f / 2"
+            "Monarchical superiority",
+            "Democratic and social republics",
+            "Industrial revolution",
+            "Colonial expansion"
           ],
           "answer": 1,
-          "explanation": "For spherical mirrors of small apertures, the radius of curvature is twice the focal length (R = 2f)."
+          "explanation": "Frédéric Sorrieu visualized a world made up of 'democratic and social Republics' in his 1848 prints."
         },
         {
-          "q": "The image formed by a plane mirror is always:",
+          "q": "What did the French revolutionaries introduce to create a sense of collective identity among the French people?",
           "options": [
-            "Real and inverted",
-            "Virtual and inverted",
-            "Virtual and erect",
-            "Real and erect"
-          ],
-          "answer": 2,
-          "explanation": "A plane mirror always forms a virtual, erect, and laterally inverted image of the same size as the object."
-        },
-        {
-          "q": "Which type of mirror is commonly used as a rear-view mirror in vehicles?",
-          "options": [
-            "Concave mirror",
-            "Convex mirror",
-            "Plane mirror",
-            "Cylindrical mirror"
-          ],
-          "answer": 1,
-          "explanation": "Convex mirrors give a wider field of view and always produce an erect, though diminished, image."
-        },
-        {
-          "q": "Where should an object be placed in front of a concave mirror to obtain a virtual and erect image?",
-          "options": [
-            "At the focus",
-            "Between focus and centre of curvature",
-            "Between pole and focus",
-            "Beyond centre of curvature"
-          ],
-          "answer": 2,
-          "explanation": "When an object is placed between the pole (P) and principal focus (F), a concave mirror forms a virtual, erect, and enlarged image."
-        },
-        {
-          "q": "Dentists use which type of mirror to see large images of patients' teeth?",
-          "options": [
-            "Concave mirror",
-            "Convex mirror",
-            "Plane mirror",
-            "Bifocal mirror"
+            "The concepts of la patrie and le citoyen",
+            "Feudal taxes",
+            "Regional dialects over French",
+            "Absolute monarchy"
           ],
           "answer": 0,
-          "explanation": "Concave mirrors produce an enlarged image when the object is held close, within the focal length."
+          "explanation": "The ideas of la patrie (the fatherland) and le citoyen (the citizen) emphasized the notion of a united community."
         },
         {
-          "q": "What is the correct mirror formula?",
+          "q": "The Civil Code of 1804 in France is usually known as the:",
           "options": [
-            "1/v - 1/u = 1/f",
-            "1/v + 1/u = 1/f",
-            "1/v + 1/u = 2f",
-            "v + u = f"
+            "Metternich Code",
+            "Napoleonic Code",
+            "Bourbon Code",
+            "Jacobin Code"
           ],
           "answer": 1,
-          "explanation": "The spherical mirror formula is expressed as 1/v + 1/u = 1/f."
+          "explanation": "The Civil Code of 1804, introduced by Napoleon, abolished privileges based on birth and established equality before law."
         },
         {
-          "q": "The magnification (m) produced by a spherical mirror in terms of image distance (v) and object distance (u) is:",
+          "q": "What was the primary purpose of the 'Zollverein' formed in 1834?",
           "options": [
-            "m = v / u",
-            "m = -v / u",
-            "m = -u / v",
-            "m = u / v"
+            "To re-establish absolute monarchies",
+            "To create a customs union and abolish tariff barriers",
+            "To suppress liberal revolts across Italy",
+            "To divide German territories into 39 states"
           ],
           "answer": 1,
-          "explanation": "Magnification for a spherical mirror is given by m = -v / u."
+          "explanation": "Zollverein was a customs union formed at the initiative of Prussia that abolished tariff barriers and reduced currencies."
         },
         {
-          "q": "A negative value of magnification indicates that the image is:",
+          "q": "The term 'Liberalism' derives from the Latin root 'liber', which means:",
           "options": [
-            "Real and inverted",
-            "Virtual and erect",
-            "Real and erect",
-            "Virtual and inverted"
+            "Equal",
+            "Free",
+            "Brotherhood",
+            "Authority"
+          ],
+          "answer": 1,
+          "explanation": "The Latin root 'liber' means free, signifying freedom for individual and equality before law for liberals."
+        },
+        {
+          "q": "Who hosted the Congress of Vienna in 1815?",
+          "options": [
+            "Duke Metternich",
+            "Otto von Bismarck",
+            "Giuseppe Mazzini",
+            "Napoleon Bonaparte"
           ],
           "answer": 0,
-          "explanation": "A negative sign in magnification signifies that the image is inverted and real."
+          "explanation": "The Austrian Chancellor Duke Metternich hosted the Congress of Vienna in 1815."
         },
         {
-          "q": "What is the SI unit of power of a lens?",
+          "q": "Which dynasty was restored to power in France by the Treaty of Vienna in 1815?",
           "options": [
-            "Metre",
-            "Watt",
-            "Dioptre",
-            "Candela"
-          ],
-          "answer": 2,
-          "explanation": "The SI unit of lens power is the dioptre, denoted by the symbol D."
-        },
-        {
-          "q": "When a ray of light travels from an optically rarer medium to a denser medium, it bends:",
-          "options": [
-            "Away from the normal",
-            "Towards the normal",
-            "Without any deviation",
-            "Back into the same medium"
+            "Habsburg dynasty",
+            "Bourbon dynasty",
+            "Romanov dynasty",
+            "Bonaparte dynasty"
           ],
           "answer": 1,
-          "explanation": "Light slows down upon entering an optically denser medium and bends towards the normal."
+          "explanation": "The Bourbon dynasty, deposed during the French Revolution, was restored to power after Napoleon's defeat in 1815."
         },
         {
-          "q": "Snell's law of refraction relates the angle of incidence (i) and angle of refraction (r) as:",
+          "q": "Giuseppe Mazzini founded the secret society called 'Young Europe' in:",
           "options": [
-            "sin i / sin r = constant",
-            "cos i / cos r = constant",
-            "sin i × sin r = constant",
-            "tan i / tan r = constant"
+            "Marseilles",
+            "Berne",
+            "Vienna",
+            "Paris"
+          ],
+          "answer": 1,
+          "explanation": "Mazzini founded Young Italy in Marseilles and Young Europe in Berne."
+        },
+        {
+          "q": "Who described Giuseppe Mazzini as 'the most dangerous enemy of our social order'?",
+          "options": [
+            "Napoleon Bonaparte",
+            "Duke Metternich",
+            "Friedrich Wilhelm IV",
+            "Lord Byron"
+          ],
+          "answer": 1,
+          "explanation": "Austrian Chancellor Metternich regarded Mazzini's relentless opposition to monarchies as extremely dangerous."
+        },
+        {
+          "q": "Which treaty recognized Greece as an independent nation in 1832?",
+          "options": [
+            "Treaty of Versailles",
+            "Treaty of Vienna",
+            "Treaty of Constantinople",
+            "Treaty of Paris"
+          ],
+          "answer": 2,
+          "explanation": "The Treaty of Constantinople of 1832 recognized Greece as an independent nation."
+        },
+        {
+          "q": "Which English poet organized funds and fought in the Greek War of Independence?",
+          "options": [
+            "Lord Byron",
+            "William Wordsworth",
+            "John Keats",
+            "Percy Shelley"
           ],
           "answer": 0,
-          "explanation": "Snell's law states that the ratio of the sine of incidence to the sine of refraction is constant for a given pair of media."
+          "explanation": "Lord Byron organized funds and went to fight in Greece, where he died of fever in 1824."
         },
         {
-          "q": "What is the speed of light in vacuum?",
+          "q": "Romanticism was a cultural movement that primarily sought to develop:",
           "options": [
-            "3 × 10^6 m/s",
-            "3 × 10^8 m/s",
-            "3 × 10^10 m/s",
-            "3 × 10^5 m/s"
+            "Scientific and rational thinking",
+            "A particular form of nationalist sentiment through emotions and art",
+            "Economic markets across borders",
+            "Military dominance of central Europe"
           ],
           "answer": 1,
-          "explanation": "The speed of light in vacuum is approximately 3 × 10^8 m/s."
+          "explanation": "Romantic artists and poets focused on emotions, intuition, and mystical feelings to create a shared nationalist identity."
         },
         {
-          "q": "Which of the following substances has the highest optical density and refractive index among common media?",
+          "q": "The German philosopher Johann Gottfried von Herder claimed that true German culture was to be discovered among:",
           "options": [
-            "Water",
-            "Crown glass",
-            "Diamond",
-            "Kerosene"
+            "The ruling aristocracy",
+            "The common people (das Volk)",
+            "The clergy",
+            "The military elites"
+          ],
+          "answer": 1,
+          "explanation": "Herder claimed that genuine folk spirit (volksgeist) was preserved among the common people, 'das Volk'."
+        },
+        {
+          "q": "In Germany, what was the 'elle' used to measure?",
+          "options": [
+            "Grain weight",
+            "Land area",
+            "Cloth length",
+            "Liquid volume"
           ],
           "answer": 2,
-          "explanation": "Diamond has the highest refractive index among these, with a value of 2.42."
+          "explanation": "The 'elle' was a standard unit for measuring cloth, differing in length across German states."
         },
         {
-          "q": "What is the correct lens formula?",
+          "q": "Where did the 831 elected representatives assemble to convene the Frankfurt Parliament in 1848?",
           "options": [
-            "1/v + 1/u = 1/f",
-            "1/v - 1/u = 1/f",
-            "1/f - 1/v = 1/u",
-            "v - u = f"
+            "Palace of Versailles",
+            "Reichstag building",
+            "Church of St. Paul",
+            "Brandenburg Gate"
+          ],
+          "answer": 2,
+          "explanation": "On 18 May 1848, the Frankfurt Parliament convened in the Church of St. Paul."
+        },
+        {
+          "q": "Who was the chief architect of the German unification process?",
+          "options": [
+            "Kaiser William I",
+            "Otto von Bismarck",
+            "Count Cavour",
+            "Giuseppe Garibaldi"
           ],
           "answer": 1,
-          "explanation": "The lens formula relating object distance (u), image distance (v), and focal length (f) is 1/v - 1/u = 1/f."
+          "explanation": "Otto von Bismarck used the Prussian bureaucracy and army to achieve German unification."
         },
         {
-          "q": "A concave lens always forms an image that is:",
+          "q": "In January 1871, who was proclaimed the German Emperor at Versailles?",
           "options": [
-            "Virtual, erect, and magnified",
-            "Virtual, erect, and diminished",
-            "Real, inverted, and diminished",
-            "Real, inverted, and magnified"
+            "Friedrich Wilhelm IV",
+            "Kaiser William I",
+            "Otto von Bismarck",
+            "Francis II"
           ],
           "answer": 1,
-          "explanation": "A concave lens is a diverging lens and always forms a virtual, erect, and diminished image."
+          "explanation": "Kaiser William I of Prussia was proclaimed German Emperor in the Hall of Mirrors at Versailles in January 1871."
         },
         {
-          "q": "The power of a lens of focal length 1 metre is:",
+          "q": "Before its unification in 1861, which was the only Italian state ruled by an Italian princely house?",
           "options": [
-            "0.1 D",
-            "1 D",
-            "10 D",
-            "100 D"
+            "Kingdom of the Two Sicilies",
+            "Lombardy-Venetia",
+            "Papal States",
+            "Sardinia-Piedmont"
+          ],
+          "answer": 3,
+          "explanation": "Sardinia-Piedmont, ruled by King Victor Emmanuel II, was the only state led by an Italian ruling dynasty."
+        },
+        {
+          "q": "Who led the famous armed expedition of the 'Thousand' (Red Shirts) into South Italy in 1860?",
+          "options": [
+            "Giuseppe Mazzini",
+            "Giuseppe Garibaldi",
+            "Count Cavour",
+            "Victor Emmanuel II"
           ],
           "answer": 1,
-          "explanation": "Power is defined as P = 1 / f(in metres); hence, for f = 1 m, P = 1 D."
+          "explanation": "Giuseppe Garibaldi led the expedition of the Red Shirts to liberate Southern Italy and Sicily."
         },
         {
-          "q": "By sign convention, the focal length of a concave mirror is taken as:",
+          "q": "Which Act led to the formation of the 'United Kingdom of Great Britain' in 1707?",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Can be positive or negative"
+            "Act of Settlement",
+            "Act of Supremacy",
+            "Act of Union",
+            "Treaty of Utrecht"
+          ],
+          "answer": 2,
+          "explanation": "The Act of Union (1707) between England and Scotland formed the United Kingdom of Great Britain."
+        },
+        {
+          "q": "In France, the female allegory chosen to represent the nation was named:",
+          "options": [
+            "Germania",
+            "Marianne",
+            "Britannia",
+            "Victoria"
           ],
           "answer": 1,
-          "explanation": "According to the New Cartesian Sign Convention, the focus of a concave mirror lies in front of it (to the left), so f is negative."
+          "explanation": "Marianne was the popular Christian name given to the French national allegory representing liberty and republic."
         },
         {
-          "q": "The focal length of a convex lens is considered:",
+          "q": "What does the crown of oak leaves worn by the allegory 'Germania' symbolize?",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Undefined"
+            "Peace",
+            "Heroism",
+            "Readiness to fight",
+            "Liberty"
+          ],
+          "answer": 1,
+          "explanation": "Germania wears an oak leaf crown because the German oak stands for heroism."
+        },
+        {
+          "q": "The primary explosive geopolitical region of nationalist tension in Europe after 1871 was:",
+          "options": [
+            "The Iberian Peninsula",
+            "The Balkans",
+            "Scandinavia",
+            "The Baltic States"
+          ],
+          "answer": 1,
+          "explanation": "The Balkans, under Ottoman disintegration, became the hotbed of intense nationalist rivalry after 1871."
+        },
+        {
+          "q": "The inhabitants of the Balkan region were broadly known as:",
+          "options": [
+            "Slavs",
+            "Celts",
+            "Nordics",
+            "Gauls"
           ],
           "answer": 0,
-          "explanation": "A convex lens converges rays on the side opposite to the object (right side), making its focal length positive."
+          "explanation": "The diverse ethnic inhabitants of the Balkan territories were collectively called the Slavs."
         },
         {
-          "q": "The central point of the reflecting surface of a spherical mirror is called its:",
+          "q": "A vision of society that is so ideal that it is unlikely to actually exist is known as:",
           "options": [
-            "Centre of curvature",
-            "Principal focus",
-            "Pole",
-            "Aperture"
-          ],
-          "answer": 2,
-          "explanation": "The centre of the reflecting surface of a spherical mirror is called the pole (P)."
-        },
-        {
-          "q": "The point on the principal axis of a lens through which a ray of light passes without any deviation is the:",
-          "options": [
-            "Principal focus",
-            "Optical centre",
-            "Centre of curvature",
-            "Aperture"
+            "Plebiscite",
+            "Utopian",
+            "Absolutist",
+            "Conservatism"
           ],
           "answer": 1,
-          "explanation": "A ray of light passing through the optical centre of a lens emerges without suffering any deviation."
-        },
-        {
-          "q": "If the magnification produced by a lens is +1, what type of mirror or lens could this be?",
-          "options": [
-            "Concave lens",
-            "Plane mirror",
-            "Convex mirror",
-            "Concave mirror"
-          ],
-          "answer": 1,
-          "explanation": "A magnification of +1 signifies a virtual, erect image of the exact same size as the object, produced by a plane mirror."
-        },
-        {
-          "q": "Where must an object be placed in front of a convex lens to get a real image of the same size?",
-          "options": [
-            "At the principal focus F1",
-            "At 2F1",
-            "Between F1 and 2F1",
-            "At infinity"
-          ],
-          "answer": 1,
-          "explanation": "When an object is placed at twice the focal length (2F1), the convex lens forms a real, inverted image of the same size at 2F2."
-        },
-        {
-          "q": "The net power (P) of two thin lenses of powers P1 and P2 placed in contact is:",
-          "options": [
-            "P = P1 × P2",
-            "P = P1 / P2",
-            "P = P1 + P2",
-            "P = P1 - P2"
-          ],
-          "answer": 2,
-          "explanation": "When thin lenses are in contact, the total power is the algebraic sum of individual powers: P = P1 + P2."
-        },
-        {
-          "q": "Absolute refractive index of any transparent medium with respect to vacuum is always:",
-          "options": [
-            "Less than 1",
-            "Equal to 1",
-            "Greater than 1",
-            "Zero"
-          ],
-          "answer": 2,
-          "explanation": "Since the speed of light is maximum in vacuum, the ratio n = c / v is always greater than 1 for any material medium."
+          "explanation": "A 'Utopian' vision refers to an idealized society that is too perfect to exist in practical reality."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 9: Light - Reflection and Refraction — Board Level",
+      "topic": "Ch 1: The Rise of Nationalism in Europe — Board Level",
       "questions": [
         {
-          "q": "A concave mirror produces a real, inverted image of magnification -3 for an object placed 10 cm in front of it. What is the image distance?",
+          "q": "In Frédéric Sorrieu's 1848 print, which two nations had already passed the Statue of Liberty, signifying that they were already nation-states?",
           "options": [
-            "-30 cm",
-            "+30 cm",
-            "-20 cm",
-            "+20 cm"
+            "France and Germany",
+            "United States and Switzerland",
+            "Britain and France",
+            "Austria and Prussia"
+          ],
+          "answer": 1,
+          "explanation": "By the time depicted in Sorrieu's print, the United States and Switzerland were already established nation-states."
+        },
+        {
+          "q": "The Zollverein, formed in 1834 at the initiative of Prussia, reduced the number of currencies circulating in the German states from over thirty to:",
+          "options": [
+            "Two",
+            "Five",
+            "Ten",
+            "Twelve"
           ],
           "answer": 0,
-          "explanation": "Since m = -v/u, -3 = -v/(-10) which gives v = -30 cm."
+          "explanation": "The customs union abolished tariff barriers and drastically reduced the number of currencies from over thirty to two."
         },
         {
-          "q": "A convex mirror used for rear-view on an automobile has a radius of curvature of 3.0 m. If a bus is located at 5.0 m from this mirror, what is the image distance?",
+          "q": "Which of the following territories was NOT awarded to Prussia under the territorial rearrangements finalized at the Congress of Vienna (1815)?",
           "options": [
-            "+0.87 m",
-            "+1.15 m",
-            "-1.15 m",
-            "+1.50 m"
+            "A portion of Saxony",
+            "New territories on its western frontiers",
+            "Northern Italy (Lombardy and Venetia)",
+            "Parts of Pomerania"
           ],
-          "answer": 1,
-          "explanation": "Using f = +1.5 m and u = -5 m, 1/v = 1/1.5 - (-1/5) = 13/15, so v = +1.15 m."
+          "answer": 2,
+          "explanation": "Control over northern Italy (Lombardy and Venetia) was given to Austria, not Prussia."
         },
         {
-          "q": "The absolute refractive indices of water and glass are 4/3 and 3/2 respectively. What is the refractive index of glass with respect to water?",
+          "q": "Consider the following events: (1) Treaty of Constantinople, (2) Greek War of Independence begins, (3) Vienna Peace Settlement, (4) July Revolution in France. What is their correct chronological order?",
           "options": [
-            "8/9",
-            "9/8",
-            "2/1",
-            "1/2"
-          ],
-          "answer": 1,
-          "explanation": "Refractive index of glass w.r.t water = n_glass / n_water = (3/2) / (4/3) = 9/8."
-        },
-        {
-          "q": "Two thin lenses of power +3.5 D and -1.5 D are placed in contact. What is the focal length of the combination?",
-          "options": [
-            "+50 cm",
-            "-50 cm",
-            "+20 cm",
-            "-20 cm"
+            "3 - 2 - 4 - 1",
+            "3 - 4 - 2 - 1",
+            "2 - 3 - 1 - 4",
+            "1 - 3 - 2 - 4"
           ],
           "answer": 0,
-          "explanation": "Net power P = 3.5 - 1.5 = +2.0 D, so f = 1/P = 1/2 m = +0.5 m = +50 cm."
+          "explanation": "The Vienna Settlement occurred in 1815, Greek independence struggle began in 1821, July Revolution in 1830, and Treaty of Constantinople in 1832."
         },
         {
-          "q": "What happens to the image formed by a convex lens when the lower half of the lens is covered with black paper?",
+          "q": "Case: A merchant traveling in 1833 from Hamburg to Nuremberg had to pass through how many customs barriers to sell his goods?",
           "options": [
-            "Lower half of image vanishes",
-            "Upper half of image vanishes",
-            "Full image forms with less brightness",
-            "No image is formed"
+            "7",
+            "11",
+            "15",
+            "21"
+          ],
+          "answer": 1,
+          "explanation": "In 1833, a merchant had to cross 11 customs barriers, paying a duty of about 5% at each."
+        },
+        {
+          "q": "In the Habsburg Empire, what percentage of the population in Hungary spoke the Magyar language?",
+          "options": [
+            "Exactly 25%",
+            "Half (50%)",
+            "Three-fourths (75%)",
+            "Nearly 90%"
+          ],
+          "answer": 1,
+          "explanation": "In Hungary, roughly half the population spoke Magyar, while the other half spoke a variety of dialects."
+        },
+        {
+          "q": "Which treaty recognized Greece as an independent nation in 1832?",
+          "options": [
+            "Treaty of Vienna",
+            "Treaty of Versailles",
+            "Treaty of Constantinople",
+            "Treaty of Paris"
           ],
           "answer": 2,
-          "explanation": "Every part of the lens forms a full image, so covering half merely reduces the light intensity."
+          "explanation": "The Treaty of Constantinople of 1832 formally recognized Greece as an independent nation."
         },
         {
-          "q": "Light travels from medium A into medium B. If the refractive index of medium A is 1.5 and medium B is 2.0, what is the ratio of the speed of light in medium A to medium B?",
+          "q": "How many elected representatives marched in the procession to take their places in the Frankfurt Parliament on 18 May 1848?",
           "options": [
-            "3 : 4",
-            "4 : 3",
-            "1 : 2",
-            "2 : 1"
+            "500",
+            "631",
+            "831",
+            "1000"
+          ],
+          "answer": 2,
+          "explanation": "On 18 May 1848, 831 elected representatives marched to assemble at Church of St. Paul in Frankfurt."
+        },
+        {
+          "q": "Who among the following was condemned to death in 1831 for attempting a revolution in Liguria?",
+          "options": [
+            "Giuseppe Garibaldi",
+            "Giuseppe Mazzini",
+            "Count Camillo de Cavour",
+            "Victor Emmanuel II"
           ],
           "answer": 1,
-          "explanation": "The ratio of speeds v_A / v_B is equal to n_B / n_A = 2.0 / 1.5 = 4/3."
+          "explanation": "In 1831, Giuseppe Mazzini was sent into exile for attempting a revolution in Liguria."
         },
         {
-          "q": "A concave lens has a focal length of 15 cm. At what distance should an object be placed so that it forms an image 10 cm from the lens?",
+          "q": "Which Habsburg province's aristocracy was predominantly Polish-speaking?",
           "options": [
-            "-20 cm",
-            "-30 cm",
-            "-10 cm",
-            "-60 cm"
-          ],
-          "answer": 1,
-          "explanation": "With f = -15 cm and v = -10 cm, 1/u = 1/v - 1/f = -1/10 - (-1/15) = -1/30, so u = -30 cm."
-        },
-        {
-          "q": "A student projects a real, inverted image of the same size as an object onto a screen located 40 cm on the other side of a lens. The lens type and focal length are:",
-          "options": [
-            "Convex lens, f = +20 cm",
-            "Concave lens, f = -20 cm",
-            "Convex lens, f = +40 cm",
-            "Concave lens, f = -40 cm"
+            "Galicia",
+            "Bohemia",
+            "Lombardy",
+            "Venetia"
           ],
           "answer": 0,
-          "explanation": "Same size real image occurs when object is at 2f (so 2f = 40 cm), giving f = +20 cm for a convex lens."
+          "explanation": "In the Austrian province of Galicia, the aristocracy spoke the Polish language."
         },
         {
-          "q": "The magnification produced by a rear-view mirror fitted in vehicles is always:",
+          "q": "What specific measure did the French National Convention take regarding the measure of cloth ('elle'), which created confusion across the German Confederation?",
           "options": [
-            "Equal to 1",
-            "More than 1",
-            "Less than 1",
-            "Can be more or less than 1"
+            "It varied in length depending on the town",
+            "It was strictly banned from use",
+            "It remained uniform throughout the Rhineland",
+            "It was only allowed for wool"
+          ],
+          "answer": 0,
+          "explanation": "An 'elle' of textile material varied across regions; for example, in Frankfurt it was 54.7 cm, but in Mainz it was 55.1 cm."
+        },
+        {
+          "q": "During the unification of Germany, Prussia fought three wars over seven years against which three countries?",
+          "options": [
+            "France, Spain, and Russia",
+            "Austria, Denmark, and France",
+            "Britain, Austria, and Russia",
+            "Denmark, Sweden, and Austria"
+          ],
+          "answer": 1,
+          "explanation": "Prussia engaged in three successful wars over seven years with Austria, Denmark, and France."
+        },
+        {
+          "q": "On 18 January 1871, where was Kaiser William I proclaimed the German Emperor?",
+          "options": [
+            "Frankfurt Parliament, St. Paul",
+            "Reichstag in Berlin",
+            "Hall of Mirrors at Versailles",
+            "Brandenburg Gate"
           ],
           "answer": 2,
-          "explanation": "A convex mirror always forms a diminished, virtual image, so |m| < 1."
+          "explanation": "An assembly gathered in the unheated Hall of Mirrors in the Palace of Versailles to proclaim William I emperor."
         },
         {
-          "q": "A ray of light is incident normally on a rectangular glass slab. What is its angle of refraction?",
+          "q": "In the mid-19th century, how many states was Italy divided into, and how many were ruled by an Italian princely house?",
           "options": [
-            "90°",
-            "45°",
-            "0°",
-            "180°"
+            "5 states; 2 ruled by Italians",
+            "7 states; 1 ruled by Italians",
+            "9 states; 3 ruled by Italians",
+            "12 states; 1 ruled by Italians"
+          ],
+          "answer": 1,
+          "explanation": "Italy was divided into seven states, of which only Sardinia-Piedmont was ruled by an Italian princely house."
+        },
+        {
+          "q": "The Act of Union 1707 was an agreement between which two political entities that formed the 'United Kingdom of Great Britain'?",
+          "options": [
+            "England and Ireland",
+            "England and Wales",
+            "England and Scotland",
+            "Scotland and Ireland"
           ],
           "answer": 2,
-          "explanation": "For normal incidence, angle of incidence i = 0°, so by Snell's law, angle of refraction r = 0°."
+          "explanation": "The Act of Union (1707) between England and Scotland resulted in the formation of the United Kingdom of Great Britain."
         },
         {
-          "q": "To get a virtual, erect, and magnified image using a concave mirror, where should the object be placed?",
+          "q": "Following the failed revolt of 1845 in Silesia, how many weavers were shot dead by the army during confrontations at the contractor's mansion?",
           "options": [
-            "At C",
-            "Between C and F",
-            "At F",
-            "Between pole and focus"
+            "Eleven",
+            "Four",
+            "Twenty-five",
+            "Fifty"
+          ],
+          "answer": 0,
+          "explanation": "According to journalist Wilhelm Wolff's account, eleven weavers were shot dead in the ensuing clash with troops."
+        },
+        {
+          "q": "In the context of liberal democracy in 19th-century France under the Napoleonic Code, which group was reduced to the status of a minor?",
+          "options": [
+            "Peasants without property",
+            "Religious minorities",
+            "Women",
+            "Factory wage laborers"
+          ],
+          "answer": 2,
+          "explanation": "The Civil Code reduced women to the status of a minor, subject to the authority of fathers and husbands."
+        },
+        {
+          "q": "The famous phrase 'When France sneezes, the rest of Europe catches cold' was famously remarked by:",
+          "options": [
+            "Napoleon Bonaparte",
+            "Duke Metternich",
+            "Otto von Bismarck",
+            "Friedrich Wilhelm IV"
+          ],
+          "answer": 1,
+          "explanation": "Austrian Chancellor Duke Metternich coined this remark during the era of the 1830s revolutions."
+        },
+        {
+          "q": "What attribute was distinctly associated with the French national allegory 'Marianne'?",
+          "options": [
+            "Crown of oak leaves",
+            "Red cap, tricolour, and cockade",
+            "Broken chains and sword only",
+            "Scale of justice in right hand only"
+          ],
+          "answer": 1,
+          "explanation": "Marianne's characteristics were drawn from those of Liberty and Republic: the red cap, tricolour, and cockade."
+        },
+        {
+          "q": "Germania wears a crown of oak leaves because the German oak stands as an allegory for:",
+          "options": [
+            "Heroism",
+            "Peace",
+            "Willingness to make peace",
+            "Readiness to fight"
+          ],
+          "answer": 0,
+          "explanation": "Germania wears a crown of oak leaves because the German oak symbolizes heroism."
+        },
+        {
+          "q": "In 1860, Giuseppe Garibaldi led the 'Expedition of the Thousand' into South Italy to drive out which rulers?",
+          "options": [
+            "Austrian Habsburgs",
+            "Spanish Bourbon rulers",
+            "Papal authorities",
+            "Prussian governors"
+          ],
+          "answer": 1,
+          "explanation": "Garibaldi marched into South Italy and the Kingdom of the Two Sicilies to overthrow the Spanish Bourbon kings."
+        },
+        {
+          "q": "Who was the Prussian king who rejected the crown offered by the Frankfurt Parliament in 1848?",
+          "options": [
+            "Kaiser William I",
+            "Friedrich Wilhelm IV",
+            "Otto von Bismarck",
+            "Wilhelm II"
+          ],
+          "answer": 1,
+          "explanation": "Friedrich Wilhelm IV, King of Prussia, rejected the crown offered by the elected assembly and joined other monarchs."
+        },
+        {
+          "q": "Why was the German Confederation of 39 states created by Napoleon left untouched by the Congress of Vienna?",
+          "options": [
+            "It served as a neutral buffer zone between Russia and Britain",
+            "The conservative powers chose to preserve this administrative unit",
+            "Prussia strongly opposed integrating these states into its territory",
+            "Metternich was unable to find monarchs to rule those territories"
+          ],
+          "answer": 1,
+          "explanation": "The Congress of Vienna restored conservative orders but deliberately left the Confederation of 39 states intact."
+        },
+        {
+          "q": "Lord Byron, the English poet who organized funds and went to fight in the Greek War of Independence, died in 1824 of:",
+          "options": [
+            "Battlefield injury",
+            "Shipwreck",
+            "Fever",
+            "Tuberculosis"
+          ],
+          "answer": 2,
+          "explanation": "Lord Byron died of fever at Missolonghi in 1824 while supporting the Greek cause."
+        },
+        {
+          "q": "Which ethnic group was NOT primarily part of the diverse inhabitants of the Balkan region under the Ottoman Empire?",
+          "options": [
+            "Serbs and Croats",
+            "Bosniaks and Slovenes",
+            "Bulgarians and Macedonians",
+            "Flemings and Walloons"
           ],
           "answer": 3,
-          "explanation": "A concave mirror produces a virtual, erect, and enlarged image only when the object lies between P and F."
-        },
-        {
-          "q": "A doctor prescribes a corrective lens of power -2.5 D. The focal length and nature of the lens are:",
-          "options": [
-            "-40 cm, concave",
-            "+40 cm, convex",
-            "-25 cm, concave",
-            "+25 cm, convex"
-          ],
-          "answer": 0,
-          "explanation": "f = 1/P = 1/(-2.5) m = -0.4 m = -40 cm, and the negative sign indicates a concave (diverging) lens."
-        },
-        {
-          "q": "The magnification of a plane mirror is +1. The plus sign indicates that the image is:",
-          "options": [
-            "Real and inverted",
-            "Virtual and erect",
-            "Smaller than object",
-            "Inverted and magnified"
-          ],
-          "answer": 1,
-          "explanation": "A positive magnification value denotes an erect and virtual image."
-        },
-        {
-          "q": "A ray of light passes from water into glass. How does its speed and direction change relative to the normal?",
-          "options": [
-            "Speed increases, bends toward normal",
-            "Speed decreases, bends toward normal",
-            "Speed decreases, bends away from normal",
-            "Speed increases, bends away from normal"
-          ],
-          "answer": 1,
-          "explanation": "Glass is optically denser than water, so the speed decreases and the ray bends toward the normal."
-        },
-        {
-          "q": "An object is placed 20 cm in front of a concave mirror of focal length 20 cm. What is the position and nature of the image?",
-          "options": [
-            "At infinity, real and inverted",
-            "At 20 cm, virtual and erect",
-            "At 40 cm, real and inverted",
-            "At infinity, virtual and erect"
-          ],
-          "answer": 0,
-          "explanation": "When an object is placed at the principal focus (u = -f), the image is formed at infinity and is real and inverted."
-        },
-        {
-          "q": "Which of the following optical media has the highest optical density according to NCERT?",
-          "options": [
-            "Water",
-            "Crown glass",
-            "Dense flint glass",
-            "Diamond"
-          ],
-          "answer": 3,
-          "explanation": "Diamond has the highest refractive index (2.42), meaning it has the highest optical density."
-        },
-        {
-          "q": "If an object is placed at 2F1 of a convex lens, where is the image formed?",
-          "options": [
-            "At F2",
-            "Between F2 and 2F2",
-            "At 2F2",
-            "Beyond 2F2"
-          ],
-          "answer": 2,
-          "explanation": "An object at 2F1 produces a real, inverted image of the same size at 2F2 on the other side."
-        },
-        {
-          "q": "A 10 mm long needle is placed vertically in front of a concave mirror. A 5 mm long image is formed at 30 cm in front of the mirror. What is its focal length?",
-          "options": [
-            "-15 cm",
-            "-20 cm",
-            "-30 cm",
-            "-40 cm"
-          ],
-          "answer": 1,
-          "explanation": "m = -h'/h = -5/10 = -0.5. Since m = -v/u and v = -30 cm, u = -60 cm. 1/f = 1/(-30) + 1/(-60) = -3/60, so f = -20 cm."
-        },
-        {
-          "q": "When a beam of parallel light is incident on a convex lens, after refraction it converges to a point called the:",
-          "options": [
-            "Optical centre",
-            "Centre of curvature",
-            "Principal focus",
-            "Aperture"
-          ],
-          "answer": 2,
-          "explanation": "Parallel rays incident on a convex lens converge at its principal focus."
-        },
-        {
-          "q": "A ray of light traveling in air enters obliquely into water. Does this ray bend towards the normal or away from the normal?",
-          "options": [
-            "Bends towards the normal",
-            "Bends away from the normal",
-            "Does not bend",
-            "Reflects back entirely"
-          ],
-          "answer": 0,
-          "explanation": "Water is optically denser than air, so light slows down and bends towards the normal."
-        },
-        {
-          "q": "Under which of the following conditions will a convex lens produce an image that is virtual and magnified?",
-          "options": [
-            "Object beyond 2F1",
-            "Object at 2F1",
-            "Object between F1 and 2F1",
-            "Object between F1 and optical centre O"
-          ],
-          "answer": 3,
-          "explanation": "When placed between the optical centre O and principal focus F1, a convex lens acts as a simple magnifier."
-        },
-        {
-          "q": "If the speed of light in a transparent medium is 1.5 × 10^8 m/s, what is the absolute refractive index of the medium?",
-          "options": [
-            "1.33",
-            "1.50",
-            "2.00",
-            "2.42"
-          ],
-          "answer": 2,
-          "explanation": "Refractive index n = c / v = (3.0 × 10^8) / (1.5 × 10^8) = 2.0."
-        },
-        {
-          "q": "A student traces the path of a light ray through a rectangular glass slab. Which of the following is true regarding emergent ray and incident ray?",
-          "options": [
-            "Emergent ray is perpendicular to incident ray",
-            "Emergent ray is parallel to incident ray",
-            "Emergent ray bends towards base",
-            "Emergent ray retraces original path"
-          ],
-          "answer": 1,
-          "explanation": "The emergent ray is parallel to the incident ray because opposite faces of the slab are parallel."
-        },
-        {
-          "q": "The radius of curvature of a spherical mirror is 20 cm. What is its focal length?",
-          "options": [
-            "10 cm",
-            "20 cm",
-            "40 cm",
-            "5 cm"
-          ],
-          "answer": 0,
-          "explanation": "The focal length of a spherical mirror is half of its radius of curvature (f = R/2 = 10 cm)."
-        },
-        {
-          "q": "The SI unit of power of a lens is:",
-          "options": [
-            "Watt",
-            "Dioptre",
-            "Metre",
-            "Centimetre"
-          ],
-          "answer": 1,
-          "explanation": "The SI unit of lens power is the dioptre (D), where 1 D = 1 m^-1."
+          "explanation": "Flemings and Walloons are communities native to Belgium, whereas the others were Slavic groups living in the Balkans."
         }
       ]
     }
