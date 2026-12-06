@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-05",
-  "display_date": "05 Dec 2026 (Saturday)",
-  "subject": "SST (History)",
-  "chapter": "Ch 1: The Rise of Nationalism in Europe",
+  "date": "2026-12-06",
+  "display_date": "06 Dec 2026 (Sunday)",
+  "subject": "Chemistry",
+  "chapter": "Ch 1: Chemical Reactions and Equations",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 1: The Rise of Nationalism in Europe — Core Concepts",
+      "topic": "Ch 1: Chemical Reactions and Equations — Core Concepts",
       "questions": [
         {
-          "q": "What was the main theme of Frédéric Sorrieu's first print in his four-print series of 1848?",
+          "q": "What is the white powder formed when a magnesium ribbon is burnt in air?",
           "options": [
-            "Monarchical superiority",
-            "Democratic and social republics",
-            "Industrial revolution",
-            "Colonial expansion"
-          ],
-          "answer": 1,
-          "explanation": "Frédéric Sorrieu visualized a world made up of 'democratic and social Republics' in his 1848 prints."
-        },
-        {
-          "q": "What did the French revolutionaries introduce to create a sense of collective identity among the French people?",
-          "options": [
-            "The concepts of la patrie and le citoyen",
-            "Feudal taxes",
-            "Regional dialects over French",
-            "Absolute monarchy"
+            "Magnesium oxide",
+            "Magnesium hydroxide",
+            "Magnesium carbonate",
+            "Magnesium nitride"
           ],
           "answer": 0,
-          "explanation": "The ideas of la patrie (the fatherland) and le citoyen (the citizen) emphasized the notion of a united community."
+          "explanation": "Magnesium burns in oxygen with a dazzling white flame to form magnesium oxide."
         },
         {
-          "q": "The Civil Code of 1804 in France is usually known as the:",
+          "q": "Which law states that mass can neither be created nor destroyed in a chemical reaction?",
           "options": [
-            "Metternich Code",
-            "Napoleonic Code",
-            "Bourbon Code",
-            "Jacobin Code"
+            "Law of Definite Proportions",
+            "Law of Conservation of Mass",
+            "Law of Multiple Proportions",
+            "Avogadro's Law"
           ],
           "answer": 1,
-          "explanation": "The Civil Code of 1804, introduced by Napoleon, abolished privileges based on birth and established equality before law."
+          "explanation": "The law of conservation of mass requires the number of atoms of each element to remain the same before and after a reaction."
         },
         {
-          "q": "What was the primary purpose of the 'Zollverein' formed in 1834?",
+          "q": "What is the chemical formula of slaked lime?",
           "options": [
-            "To re-establish absolute monarchies",
-            "To create a customs union and abolish tariff barriers",
-            "To suppress liberal revolts across Italy",
-            "To divide German territories into 39 states"
+            "CaO",
+            "Ca(OH)2",
+            "CaCO3",
+            "CaCl2"
           ],
           "answer": 1,
-          "explanation": "Zollverein was a customs union formed at the initiative of Prussia that abolished tariff barriers and reduced currencies."
+          "explanation": "Slaked lime is calcium hydroxide, formed by reacting quicklime (CaO) with water."
         },
         {
-          "q": "The term 'Liberalism' derives from the Latin root 'liber', which means:",
+          "q": "The reaction CaO + H2O -> Ca(OH)2 + Heat is classified as:",
           "options": [
-            "Equal",
-            "Free",
-            "Brotherhood",
-            "Authority"
+            "Decomposition reaction",
+            "Combination and exothermic reaction",
+            "Endothermic reaction",
+            "Displacement reaction"
           ],
           "answer": 1,
-          "explanation": "The Latin root 'liber' means free, signifying freedom for individual and equality before law for liberals."
+          "explanation": "Two reactants combine to form a single product while releasing heat, making it combination and exothermic."
         },
         {
-          "q": "Who hosted the Congress of Vienna in 1815?",
+          "q": "Why is respiration considered an exothermic reaction?",
           "options": [
-            "Duke Metternich",
-            "Otto von Bismarck",
-            "Giuseppe Mazzini",
-            "Napoleon Bonaparte"
+            "Oxygen is consumed",
+            "Carbon dioxide is absorbed",
+            "Energy is released",
+            "Heat is absorbed"
+          ],
+          "answer": 2,
+          "explanation": "During respiration, glucose combines with oxygen in cells to release energy."
+        },
+        {
+          "q": "What are the gaseous products formed when ferrous sulphate crystals are heated?",
+          "options": [
+            "SO2 and O2",
+            "SO2 and SO3",
+            "SO3 and H2S",
+            "H2S and O2"
+          ],
+          "answer": 1,
+          "explanation": "Ferrous sulphate decomposes to give ferric oxide, sulphur dioxide (SO2), and sulphur trioxide (SO3)."
+        },
+        {
+          "q": "What is the initial colour of ferrous sulphate crystals (FeSO4·7H2O)?",
+          "options": [
+            "White",
+            "Green",
+            "Blue",
+            "Brown"
+          ],
+          "answer": 1,
+          "explanation": "Hydrated ferrous sulphate crystals are green and lose their colour upon heating."
+        },
+        {
+          "q": "The thermal decomposition of limestone produces:",
+          "options": [
+            "Quicklime and carbon dioxide",
+            "Slaked lime and oxygen",
+            "Calcium sulphate and water",
+            "Calcium hydride and carbon dioxide"
           ],
           "answer": 0,
-          "explanation": "The Austrian Chancellor Duke Metternich hosted the Congress of Vienna in 1815."
+          "explanation": "Limestone (CaCO3) decomposes upon heating into quicklime (CaO) and carbon dioxide (CO2)."
         },
         {
-          "q": "Which dynasty was restored to power in France by the Treaty of Vienna in 1815?",
+          "q": "Which brown gas is released during the thermal decomposition of lead nitrate?",
           "options": [
-            "Habsburg dynasty",
-            "Bourbon dynasty",
-            "Romanov dynasty",
-            "Bonaparte dynasty"
-          ],
-          "answer": 1,
-          "explanation": "The Bourbon dynasty, deposed during the French Revolution, was restored to power after Napoleon's defeat in 1815."
-        },
-        {
-          "q": "Giuseppe Mazzini founded the secret society called 'Young Europe' in:",
-          "options": [
-            "Marseilles",
-            "Berne",
-            "Vienna",
-            "Paris"
-          ],
-          "answer": 1,
-          "explanation": "Mazzini founded Young Italy in Marseilles and Young Europe in Berne."
-        },
-        {
-          "q": "Who described Giuseppe Mazzini as 'the most dangerous enemy of our social order'?",
-          "options": [
-            "Napoleon Bonaparte",
-            "Duke Metternich",
-            "Friedrich Wilhelm IV",
-            "Lord Byron"
-          ],
-          "answer": 1,
-          "explanation": "Austrian Chancellor Metternich regarded Mazzini's relentless opposition to monarchies as extremely dangerous."
-        },
-        {
-          "q": "Which treaty recognized Greece as an independent nation in 1832?",
-          "options": [
-            "Treaty of Versailles",
-            "Treaty of Vienna",
-            "Treaty of Constantinople",
-            "Treaty of Paris"
+            "N2O",
+            "NO",
+            "NO2",
+            "N2O5"
           ],
           "answer": 2,
-          "explanation": "The Treaty of Constantinople of 1832 recognized Greece as an independent nation."
+          "explanation": "Heating lead nitrate produces brown fumes of nitrogen dioxide (NO2)."
         },
         {
-          "q": "Which English poet organized funds and fought in the Greek War of Independence?",
+          "q": "During the electrolysis of water, what is the volume ratio of hydrogen to oxygen collected?",
           "options": [
-            "Lord Byron",
-            "William Wordsworth",
-            "John Keats",
-            "Percy Shelley"
+            "1:1",
+            "1:2",
+            "2:1",
+            "3:1"
+          ],
+          "answer": 2,
+          "explanation": "Water contains two hydrogen atoms for every one oxygen atom, giving a 2:1 ratio by volume."
+        },
+        {
+          "q": "White silver chloride turns grey in sunlight due to the formation of:",
+          "options": [
+            "Silver metal",
+            "Silver oxide",
+            "Silver nitrate",
+            "Chlorine gas only"
           ],
           "answer": 0,
-          "explanation": "Lord Byron organized funds and went to fight in Greece, where he died of fever in 1824."
+          "explanation": "Photolytic decomposition of AgCl yields metallic silver, which is grey."
         },
         {
-          "q": "Romanticism was a cultural movement that primarily sought to develop:",
+          "q": "Which compound is commonly used in black and white photography?",
           "options": [
-            "Scientific and rational thinking",
-            "A particular form of nationalist sentiment through emotions and art",
-            "Economic markets across borders",
-            "Military dominance of central Europe"
-          ],
-          "answer": 1,
-          "explanation": "Romantic artists and poets focused on emotions, intuition, and mystical feelings to create a shared nationalist identity."
-        },
-        {
-          "q": "The German philosopher Johann Gottfried von Herder claimed that true German culture was to be discovered among:",
-          "options": [
-            "The ruling aristocracy",
-            "The common people (das Volk)",
-            "The clergy",
-            "The military elites"
-          ],
-          "answer": 1,
-          "explanation": "Herder claimed that genuine folk spirit (volksgeist) was preserved among the common people, 'das Volk'."
-        },
-        {
-          "q": "In Germany, what was the 'elle' used to measure?",
-          "options": [
-            "Grain weight",
-            "Land area",
-            "Cloth length",
-            "Liquid volume"
-          ],
-          "answer": 2,
-          "explanation": "The 'elle' was a standard unit for measuring cloth, differing in length across German states."
-        },
-        {
-          "q": "Where did the 831 elected representatives assemble to convene the Frankfurt Parliament in 1848?",
-          "options": [
-            "Palace of Versailles",
-            "Reichstag building",
-            "Church of St. Paul",
-            "Brandenburg Gate"
-          ],
-          "answer": 2,
-          "explanation": "On 18 May 1848, the Frankfurt Parliament convened in the Church of St. Paul."
-        },
-        {
-          "q": "Who was the chief architect of the German unification process?",
-          "options": [
-            "Kaiser William I",
-            "Otto von Bismarck",
-            "Count Cavour",
-            "Giuseppe Garibaldi"
-          ],
-          "answer": 1,
-          "explanation": "Otto von Bismarck used the Prussian bureaucracy and army to achieve German unification."
-        },
-        {
-          "q": "In January 1871, who was proclaimed the German Emperor at Versailles?",
-          "options": [
-            "Friedrich Wilhelm IV",
-            "Kaiser William I",
-            "Otto von Bismarck",
-            "Francis II"
-          ],
-          "answer": 1,
-          "explanation": "Kaiser William I of Prussia was proclaimed German Emperor in the Hall of Mirrors at Versailles in January 1871."
-        },
-        {
-          "q": "Before its unification in 1861, which was the only Italian state ruled by an Italian princely house?",
-          "options": [
-            "Kingdom of the Two Sicilies",
-            "Lombardy-Venetia",
-            "Papal States",
-            "Sardinia-Piedmont"
-          ],
-          "answer": 3,
-          "explanation": "Sardinia-Piedmont, ruled by King Victor Emmanuel II, was the only state led by an Italian ruling dynasty."
-        },
-        {
-          "q": "Who led the famous armed expedition of the 'Thousand' (Red Shirts) into South Italy in 1860?",
-          "options": [
-            "Giuseppe Mazzini",
-            "Giuseppe Garibaldi",
-            "Count Cavour",
-            "Victor Emmanuel II"
-          ],
-          "answer": 1,
-          "explanation": "Giuseppe Garibaldi led the expedition of the Red Shirts to liberate Southern Italy and Sicily."
-        },
-        {
-          "q": "Which Act led to the formation of the 'United Kingdom of Great Britain' in 1707?",
-          "options": [
-            "Act of Settlement",
-            "Act of Supremacy",
-            "Act of Union",
-            "Treaty of Utrecht"
-          ],
-          "answer": 2,
-          "explanation": "The Act of Union (1707) between England and Scotland formed the United Kingdom of Great Britain."
-        },
-        {
-          "q": "In France, the female allegory chosen to represent the nation was named:",
-          "options": [
-            "Germania",
-            "Marianne",
-            "Britannia",
-            "Victoria"
-          ],
-          "answer": 1,
-          "explanation": "Marianne was the popular Christian name given to the French national allegory representing liberty and republic."
-        },
-        {
-          "q": "What does the crown of oak leaves worn by the allegory 'Germania' symbolize?",
-          "options": [
-            "Peace",
-            "Heroism",
-            "Readiness to fight",
-            "Liberty"
-          ],
-          "answer": 1,
-          "explanation": "Germania wears an oak leaf crown because the German oak stands for heroism."
-        },
-        {
-          "q": "The primary explosive geopolitical region of nationalist tension in Europe after 1871 was:",
-          "options": [
-            "The Iberian Peninsula",
-            "The Balkans",
-            "Scandinavia",
-            "The Baltic States"
-          ],
-          "answer": 1,
-          "explanation": "The Balkans, under Ottoman disintegration, became the hotbed of intense nationalist rivalry after 1871."
-        },
-        {
-          "q": "The inhabitants of the Balkan region were broadly known as:",
-          "options": [
-            "Slavs",
-            "Celts",
-            "Nordics",
-            "Gauls"
+            "Silver chloride and silver bromide",
+            "Calcium carbonate",
+            "Sodium chloride",
+            "Barium sulphate"
           ],
           "answer": 0,
-          "explanation": "The diverse ethnic inhabitants of the Balkan territories were collectively called the Slavs."
+          "explanation": "Silver halides like AgCl and AgBr decompose in light and are used in photography."
         },
         {
-          "q": "A vision of society that is so ideal that it is unlikely to actually exist is known as:",
+          "q": "When an iron nail is placed in copper sulphate solution, the blue colour changes to:",
           "options": [
-            "Plebiscite",
-            "Utopian",
-            "Absolutist",
-            "Conservatism"
+            "Colourless",
+            "Light green",
+            "Dark blue",
+            "Yellow"
           ],
           "answer": 1,
-          "explanation": "A 'Utopian' vision refers to an idealized society that is too perfect to exist in practical reality."
+          "explanation": "Iron displaces copper to form light green ferrous sulphate (FeSO4) solution."
+        },
+        {
+          "q": "The reaction Zn + CuSO4 -> ZnSO4 + Cu is an example of:",
+          "options": [
+            "Combination reaction",
+            "Double displacement reaction",
+            "Displacement reaction",
+            "Neutralization reaction"
+          ],
+          "answer": 2,
+          "explanation": "Zinc is more reactive than copper and displaces it from its salt solution."
+        },
+        {
+          "q": "Mixing sodium sulphate and barium chloride solutions results in the precipitation of:",
+          "options": [
+            "Sodium chloride",
+            "Barium sulphate",
+            "Sodium oxide",
+            "Barium hydroxide"
+          ],
+          "answer": 1,
+          "explanation": "A white precipitate of barium sulphate (BaSO4) is formed by double displacement."
+        },
+        {
+          "q": "What is the colour of the barium sulphate precipitate formed in a double displacement reaction?",
+          "options": [
+            "Yellow",
+            "White",
+            "Black",
+            "Brown"
+          ],
+          "answer": 1,
+          "explanation": "Barium sulphate is an insoluble white solid."
+        },
+        {
+          "q": "Any reaction that produces an insoluble substance is called a:",
+          "options": [
+            "Neutralization reaction",
+            "Precipitation reaction",
+            "Combustion reaction",
+            "Reduction reaction"
+          ],
+          "answer": 1,
+          "explanation": "An insoluble solid that separates out from a solution is called a precipitate."
+        },
+        {
+          "q": "Oxidation is defined as the:",
+          "options": [
+            "Gain of hydrogen",
+            "Loss of oxygen",
+            "Gain of oxygen",
+            "Gain of electrons"
+          ],
+          "answer": 2,
+          "explanation": "Oxidation involves the gain of oxygen or the loss of hydrogen."
+        },
+        {
+          "q": "In the reaction CuO + H2 -> Cu + H2O, which substance is oxidized?",
+          "options": [
+            "CuO",
+            "H2",
+            "Cu",
+            "H2O"
+          ],
+          "answer": 1,
+          "explanation": "Hydrogen gains oxygen to form water, hence H2 is oxidized."
+        },
+        {
+          "q": "In the reaction CuO + H2 -> Cu + H2O, which substance acts as the oxidizing agent?",
+          "options": [
+            "H2",
+            "Cu",
+            "CuO",
+            "H2O"
+          ],
+          "answer": 2,
+          "explanation": "CuO provides oxygen for the oxidation of hydrogen, so it is the oxidizing agent."
+        },
+        {
+          "q": "The black coating formed on silver articles when exposed to air is:",
+          "options": [
+            "Silver oxide",
+            "Silver sulphide",
+            "Silver chloride",
+            "Silver carbonate"
+          ],
+          "answer": 1,
+          "explanation": "Silver reacts with sulphur compounds in the air to form black silver sulphide (Ag2S)."
+        },
+        {
+          "q": "The green coating formed on copper upon exposure to moist air is:",
+          "options": [
+            "Copper sulphate",
+            "Basic copper carbonate",
+            "Copper oxide",
+            "Copper chloride"
+          ],
+          "answer": 1,
+          "explanation": "Copper corrodes to form a green layer of basic copper carbonate."
+        },
+        {
+          "q": "Rancidity in fats and oils is primarily caused by:",
+          "options": [
+            "Reduction",
+            "Oxidation",
+            "Hydrogenation",
+            "Hydration"
+          ],
+          "answer": 1,
+          "explanation": "When fats and oils are oxidized, they become rancid and their smell and taste change."
+        },
+        {
+          "q": "Which inert gas is flushed into bags of potato chips to prevent rancidity?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Chlorine"
+          ],
+          "answer": 2,
+          "explanation": "Nitrogen creates an unreactive atmosphere preventing the oxidation of oils and fats."
+        },
+        {
+          "q": "A chemical reaction in which heat is absorbed is called an:",
+          "options": [
+            "Exothermic reaction",
+            "Endothermic reaction",
+            "Electrolytic reaction",
+            "Oxidizing reaction"
+          ],
+          "answer": 1,
+          "explanation": "Reactions in which energy is absorbed are known as endothermic reactions."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 1: The Rise of Nationalism in Europe — Board Level",
+      "topic": "Ch 1: Chemical Reactions and Equations — Board Level",
       "questions": [
         {
-          "q": "In Frédéric Sorrieu's 1848 print, which two nations had already passed the Statue of Liberty, signifying that they were already nation-states?",
+          "q": "What are the stoichiometric coefficients a, b, c, and d in the balanced equation: a Fe + b H2O -> c Fe3O4 + d H2?",
           "options": [
-            "France and Germany",
-            "United States and Switzerland",
-            "Britain and France",
-            "Austria and Prussia"
-          ],
-          "answer": 1,
-          "explanation": "By the time depicted in Sorrieu's print, the United States and Switzerland were already established nation-states."
-        },
-        {
-          "q": "The Zollverein, formed in 1834 at the initiative of Prussia, reduced the number of currencies circulating in the German states from over thirty to:",
-          "options": [
-            "Two",
-            "Five",
-            "Ten",
-            "Twelve"
+            "3, 4, 1, 4",
+            "1, 4, 3, 4",
+            "3, 2, 1, 2",
+            "2, 4, 1, 4"
           ],
           "answer": 0,
-          "explanation": "The customs union abolished tariff barriers and drastically reduced the number of currencies from over thirty to two."
+          "explanation": "Balancing gives 3Fe + 4H2O -> Fe3O4 + 4H2, so a=3, b=4, c=1, and d=4."
         },
         {
-          "q": "Which of the following territories was NOT awarded to Prussia under the territorial rearrangements finalized at the Congress of Vienna (1815)?",
+          "q": "During the electrolysis of acidified water, what is the ratio of mass of hydrogen to mass of oxygen evolved at the electrodes?",
           "options": [
-            "A portion of Saxony",
-            "New territories on its western frontiers",
-            "Northern Italy (Lombardy and Venetia)",
-            "Parts of Pomerania"
+            "2:1",
+            "1:2",
+            "1:8",
+            "8:1"
           ],
           "answer": 2,
-          "explanation": "Control over northern Italy (Lombardy and Venetia) was given to Austria, not Prussia."
+          "explanation": "Though the volume ratio of H2 to O2 is 2:1, their mass ratio is (2 × 2) : (1 × 32) = 4:32 = 1:8."
         },
         {
-          "q": "Consider the following events: (1) Treaty of Constantinople, (2) Greek War of Independence begins, (3) Vienna Peace Settlement, (4) July Revolution in France. What is their correct chronological order?",
+          "q": "In the reaction: 4 NH3 + 5 O2 -> 4 NO + 6 H2O, which substance acts as the reducing agent?",
           "options": [
-            "3 - 2 - 4 - 1",
-            "3 - 4 - 2 - 1",
-            "2 - 3 - 1 - 4",
-            "1 - 3 - 2 - 4"
+            "O2",
+            "NH3",
+            "NO",
+            "H2O"
+          ],
+          "answer": 1,
+          "explanation": "NH3 gets oxidized to NO by losing hydrogen, hence it acts as the reducing agent."
+        },
+        {
+          "q": "Ferrous sulphate crystals (FeSO4·7H2O) lose water when heated. On further strong heating, what are the characteristic gases evolved?",
+          "options": [
+            "SO2 and O2",
+            "SO2 and SO3",
+            "SO3 and H2S",
+            "H2S and SO2"
+          ],
+          "answer": 1,
+          "explanation": "Anhydrous FeSO4 decomposes into Fe2O3, SO2, and SO3 gases."
+        },
+        {
+          "q": "A student adds dilute HCl to granulated zinc. Which observation correctly describes the chemical reaction?",
+          "options": [
+            "A reddish-brown precipitate forms",
+            "The reaction mixture becomes cold",
+            "A colorless gas evolves that burns with a pop sound",
+            "A pungent yellowish-green gas evolves"
+          ],
+          "answer": 2,
+          "explanation": "Zinc reacts with HCl to release H2 gas, which burns with a characteristic pop sound."
+        },
+        {
+          "q": "In the reaction: MnO2 + 4 HCl -> MnCl2 + 2 H2O + Cl2, which species is oxidized and which is reduced?",
+          "options": [
+            "HCl is oxidized, MnO2 is reduced",
+            "MnO2 is oxidized, HCl is reduced",
+            "HCl is oxidized, Cl2 is reduced",
+            "MnO2 is reduced, H2O is oxidized"
           ],
           "answer": 0,
-          "explanation": "The Vienna Settlement occurred in 1815, Greek independence struggle began in 1821, July Revolution in 1830, and Treaty of Constantinople in 1832."
+          "explanation": "HCl loses hydrogen to form Cl2 (oxidized), while MnO2 loses oxygen to form MnCl2 (reduced)."
         },
         {
-          "q": "Case: A merchant traveling in 1833 from Hamburg to Nuremberg had to pass through how many customs barriers to sell his goods?",
+          "q": "When lead nitrate powder is heated in a dry boiling tube, a brown gas X is evolved and a yellow residue Y is left. Identify X and Y.",
           "options": [
-            "7",
-            "11",
-            "15",
-            "21"
+            "X = N2O, Y = PbO2",
+            "X = NO2, Y = PbO",
+            "X = NO, Y = Pb3O4",
+            "X = NO2, Y = Pb(NO2)2"
           ],
           "answer": 1,
-          "explanation": "In 1833, a merchant had to cross 11 customs barriers, paying a duty of about 5% at each."
+          "explanation": "Lead nitrate decomposes thermally to yield brown nitrogen dioxide (NO2) gas and yellow lead(II) oxide (PbO) residue."
         },
         {
-          "q": "In the Habsburg Empire, what percentage of the population in Hungary spoke the Magyar language?",
+          "q": "Slaked lime is applied to walls during whitewashing. It slowly reacts with component A of air to form a shiny thin layer of B. What are A and B?",
           "options": [
-            "Exactly 25%",
-            "Half (50%)",
-            "Three-fourths (75%)",
-            "Nearly 90%"
-          ],
-          "answer": 1,
-          "explanation": "In Hungary, roughly half the population spoke Magyar, while the other half spoke a variety of dialects."
-        },
-        {
-          "q": "Which treaty recognized Greece as an independent nation in 1832?",
-          "options": [
-            "Treaty of Vienna",
-            "Treaty of Versailles",
-            "Treaty of Constantinople",
-            "Treaty of Paris"
+            "A = O2, B = CaCO3",
+            "A = CO2, B = Ca(HCO3)2",
+            "A = CO2, B = CaCO3",
+            "A = H2O, B = CaO"
           ],
           "answer": 2,
-          "explanation": "The Treaty of Constantinople of 1832 formally recognized Greece as an independent nation."
+          "explanation": "Ca(OH)2 reacts slowly with CO2 in air to form a shiny layer of calcium carbonate (CaCO3)."
         },
         {
-          "q": "How many elected representatives marched in the procession to take their places in the Frankfurt Parliament on 18 May 1848?",
+          "q": "How many moles of oxygen gas (O2) are required for the complete combustion of 1 mole of propane (C3H8)?",
           "options": [
-            "500",
-            "631",
-            "831",
-            "1000"
+            "3 moles",
+            "4 moles",
+            "5 moles",
+            "7 moles"
           ],
           "answer": 2,
-          "explanation": "On 18 May 1848, 831 elected representatives marched to assemble at Church of St. Paul in Frankfurt."
+          "explanation": "The balanced combustion equation is C3H8 + 5 O2 -> 3 CO2 + 4 H2O, requiring 5 moles of O2."
         },
         {
-          "q": "Who among the following was condemned to death in 1831 for attempting a revolution in Liguria?",
+          "q": "Why is a small amount of dilute sulphuric acid added to water before carrying out electrolysis?",
           "options": [
-            "Giuseppe Garibaldi",
-            "Giuseppe Mazzini",
-            "Count Camillo de Cavour",
-            "Victor Emmanuel II"
+            "To slow down the reaction",
+            "To make pure water a better electrical conductor",
+            "To prevent hydrogen gas from catching fire",
+            "To act as an oxidizing agent"
           ],
           "answer": 1,
-          "explanation": "In 1831, Giuseppe Mazzini was sent into exile for attempting a revolution in Liguria."
+          "explanation": "Pure water is a poor conductor of electricity; adding acid provides free ions to conduct electric current."
         },
         {
-          "q": "Which Habsburg province's aristocracy was predominantly Polish-speaking?",
+          "q": "Which of the following reactions is an endothermic process?",
           "options": [
-            "Galicia",
-            "Bohemia",
-            "Lombardy",
-            "Venetia"
+            "Dilution of sulphuric acid",
+            "Respiration in living organisms",
+            "Decomposition of calcium carbonate",
+            "Burning of natural gas"
+          ],
+          "answer": 2,
+          "explanation": "The thermal decomposition of calcium carbonate into CaO and CO2 requires absorption of heat energy."
+        },
+        {
+          "q": "When aqueous barium chloride is mixed with aqueous sodium sulphate, what type of reaction occurs?",
+          "options": [
+            "Combination only",
+            "Double displacement and precipitation",
+            "Displacement and redox",
+            "Thermal decomposition"
+          ],
+          "answer": 1,
+          "explanation": "Exchange of ions forms an insoluble white precipitate of BaSO4, classifying it as double displacement and precipitation."
+        },
+        {
+          "q": "Consider the balanced equation: 2 Pb(NO3)2 -> 2 PbO + x NO2 + y O2. What are the values of x and y?",
+          "options": [
+            "x = 2, y = 2",
+            "x = 4, y = 1",
+            "x = 4, y = 2",
+            "x = 2, y = 1"
+          ],
+          "answer": 1,
+          "explanation": "Balancing the nitrogen and oxygen atoms gives 4 NO2 and 1 O2."
+        },
+        {
+          "q": "An iron nail immersed in copper sulphate solution causes the blue color to fade to light green. This happens because:",
+          "options": [
+            "Cu displaces Fe forming Cu2SO4",
+            "Fe is more reactive than Cu and forms FeSO4",
+            "Fe oxidizes Cu to Cu2+",
+            "Sulphate ions decompose into SO2"
+          ],
+          "answer": 1,
+          "explanation": "Iron is more reactive than copper, displacing it to form light green ferrous sulphate (FeSO4)."
+        },
+        {
+          "q": "What is the black coating formed on silver articles when exposed to air for a prolonged time?",
+          "options": [
+            "Ag2O",
+            "Ag2S",
+            "AgNO3",
+            "Ag2CO3"
+          ],
+          "answer": 1,
+          "explanation": "Silver reacts with sulphur compounds like H2S in air to form a black coating of silver sulphide (Ag2S)."
+        },
+        {
+          "q": "Fatty and oily foods are flushed with nitrogen gas primarily to prevent:",
+          "options": [
+            "Decomposition into water",
+            "Oxidation leading to rancidity",
+            "Corrosion of plastic packaging",
+            "Loss of physical moisture"
+          ],
+          "answer": 1,
+          "explanation": "Nitrogen is an inert gas that creates an unreactive atmosphere, preventing oxidation and rancidity of fats."
+        },
+        {
+          "q": "Which of the following metals will NOT displace copper from an aqueous solution of copper sulphate?",
+          "options": [
+            "Zinc",
+            "Iron",
+            "Silver",
+            "Magnesium"
+          ],
+          "answer": 2,
+          "explanation": "Silver is less reactive than copper in the reactivity series and cannot displace it."
+        },
+        {
+          "q": "Why is a magnesium ribbon cleaned with sandpaper before burning in air?",
+          "options": [
+            "To remove moisture from the surface",
+            "To remove the protective layer of basic magnesium oxide",
+            "To make it burn at a lower temperature",
+            "To reduce the surface area"
+          ],
+          "answer": 1,
+          "explanation": "Magnesium reacts with atmospheric oxygen to form a stable oxide layer that must be removed for proper ignition."
+        },
+        {
+          "q": "In the reaction: CuO + H2 -> Cu + H2O, which substance acts as the oxidizing agent?",
+          "options": [
+            "CuO",
+            "H2",
+            "Cu",
+            "H2O"
           ],
           "answer": 0,
-          "explanation": "In the Austrian province of Galicia, the aristocracy spoke the Polish language."
+          "explanation": "CuO provides oxygen and is reduced to Cu, making it the oxidizing agent."
         },
         {
-          "q": "What specific measure did the French National Convention take regarding the measure of cloth ('elle'), which created confusion across the German Confederation?",
+          "q": "In the thermite reaction: 2 Al + Fe2O3 -> Al2O3 + 2 Fe, how many moles of Fe are produced from 0.5 moles of Fe2O3?",
           "options": [
-            "It varied in length depending on the town",
-            "It was strictly banned from use",
-            "It remained uniform throughout the Rhineland",
-            "It was only allowed for wool"
+            "0.25 mol",
+            "0.5 mol",
+            "1.0 mol",
+            "2.0 mol"
+          ],
+          "answer": 2,
+          "explanation": "From stoichiometry, 1 mole of Fe2O3 yields 2 moles of Fe; thus, 0.5 moles yields 1.0 mole of Fe."
+        },
+        {
+          "q": "Silver chloride turns grey when kept in sunlight. This is an example of which type of chemical reaction?",
+          "options": [
+            "Photolytic decomposition",
+            "Thermal decomposition",
+            "Electrolytic decomposition",
+            "Double displacement"
           ],
           "answer": 0,
-          "explanation": "An 'elle' of textile material varied across regions; for example, in Frankfurt it was 54.7 cm, but in Mainz it was 55.1 cm."
+          "explanation": "Light energy decomposes white AgCl into grey metallic silver and chlorine gas."
         },
         {
-          "q": "During the unification of Germany, Prussia fought three wars over seven years against which three countries?",
+          "q": "Mixing solid barium hydroxide and ammonium chloride in a beaker makes the bottom of the beaker cold. What can be concluded?",
           "options": [
-            "France, Spain, and Russia",
-            "Austria, Denmark, and France",
-            "Britain, Austria, and Russia",
-            "Denmark, Sweden, and Austria"
+            "The reaction is exothermic",
+            "The reaction is endothermic",
+            "A combination reaction occurred",
+            "Gas condensation occurred"
           ],
           "answer": 1,
-          "explanation": "Prussia engaged in three successful wars over seven years with Austria, Denmark, and France."
+          "explanation": "A fall in temperature signifies heat absorption from the surroundings, which defines an endothermic reaction."
         },
         {
-          "q": "On 18 January 1871, where was Kaiser William I proclaimed the German Emperor?",
+          "q": "What is the chemical formula of the green coating formed on copper due to corrosion in moist air?",
           "options": [
-            "Frankfurt Parliament, St. Paul",
-            "Reichstag in Berlin",
-            "Hall of Mirrors at Versailles",
-            "Brandenburg Gate"
+            "CuSO4·5H2O",
+            "CuCO3·Cu(OH)2",
+            "CuCl2·2H2O",
+            "CuO·Cu(OH)2"
+          ],
+          "answer": 1,
+          "explanation": "Moist air containing CO2 and water reacts with copper to form basic copper carbonate [CuCO3·Cu(OH)2]."
+        },
+        {
+          "q": "Which of the following is a redox reaction as well as a displacement reaction?",
+          "options": [
+            "CaCO3 -> CaO + CO2",
+            "2 H2 + O2 -> 2 H2O",
+            "Zn + CuSO4 -> ZnSO4 + Cu",
+            "NaOH + HCl -> NaCl + H2O"
           ],
           "answer": 2,
-          "explanation": "An assembly gathered in the unheated Hall of Mirrors in the Palace of Versailles to proclaim William I emperor."
+          "explanation": "Zn displaces Cu (displacement) while Zn is oxidized (0 to +2) and Cu is reduced (+2 to 0) (redox)."
         },
         {
-          "q": "In the mid-19th century, how many states was Italy divided into, and how many were ruled by an Italian princely house?",
+          "q": "Respiration is considered an exothermic reaction because:",
           "options": [
-            "5 states; 2 ruled by Italians",
-            "7 states; 1 ruled by Italians",
-            "9 states; 3 ruled by Italians",
-            "12 states; 1 ruled by Italians"
+            "Oxygen is consumed during the process",
+            "Glucose combines with oxygen to release heat energy",
+            "Carbon dioxide is absorbed by cells",
+            "It involves a photolytic breakdown"
           ],
           "answer": 1,
-          "explanation": "Italy was divided into seven states, of which only Sardinia-Piedmont was ruled by an Italian princely house."
-        },
-        {
-          "q": "The Act of Union 1707 was an agreement between which two political entities that formed the 'United Kingdom of Great Britain'?",
-          "options": [
-            "England and Ireland",
-            "England and Wales",
-            "England and Scotland",
-            "Scotland and Ireland"
-          ],
-          "answer": 2,
-          "explanation": "The Act of Union (1707) between England and Scotland resulted in the formation of the United Kingdom of Great Britain."
-        },
-        {
-          "q": "Following the failed revolt of 1845 in Silesia, how many weavers were shot dead by the army during confrontations at the contractor's mansion?",
-          "options": [
-            "Eleven",
-            "Four",
-            "Twenty-five",
-            "Fifty"
-          ],
-          "answer": 0,
-          "explanation": "According to journalist Wilhelm Wolff's account, eleven weavers were shot dead in the ensuing clash with troops."
-        },
-        {
-          "q": "In the context of liberal democracy in 19th-century France under the Napoleonic Code, which group was reduced to the status of a minor?",
-          "options": [
-            "Peasants without property",
-            "Religious minorities",
-            "Women",
-            "Factory wage laborers"
-          ],
-          "answer": 2,
-          "explanation": "The Civil Code reduced women to the status of a minor, subject to the authority of fathers and husbands."
-        },
-        {
-          "q": "The famous phrase 'When France sneezes, the rest of Europe catches cold' was famously remarked by:",
-          "options": [
-            "Napoleon Bonaparte",
-            "Duke Metternich",
-            "Otto von Bismarck",
-            "Friedrich Wilhelm IV"
-          ],
-          "answer": 1,
-          "explanation": "Austrian Chancellor Duke Metternich coined this remark during the era of the 1830s revolutions."
-        },
-        {
-          "q": "What attribute was distinctly associated with the French national allegory 'Marianne'?",
-          "options": [
-            "Crown of oak leaves",
-            "Red cap, tricolour, and cockade",
-            "Broken chains and sword only",
-            "Scale of justice in right hand only"
-          ],
-          "answer": 1,
-          "explanation": "Marianne's characteristics were drawn from those of Liberty and Republic: the red cap, tricolour, and cockade."
-        },
-        {
-          "q": "Germania wears a crown of oak leaves because the German oak stands as an allegory for:",
-          "options": [
-            "Heroism",
-            "Peace",
-            "Willingness to make peace",
-            "Readiness to fight"
-          ],
-          "answer": 0,
-          "explanation": "Germania wears a crown of oak leaves because the German oak symbolizes heroism."
-        },
-        {
-          "q": "In 1860, Giuseppe Garibaldi led the 'Expedition of the Thousand' into South Italy to drive out which rulers?",
-          "options": [
-            "Austrian Habsburgs",
-            "Spanish Bourbon rulers",
-            "Papal authorities",
-            "Prussian governors"
-          ],
-          "answer": 1,
-          "explanation": "Garibaldi marched into South Italy and the Kingdom of the Two Sicilies to overthrow the Spanish Bourbon kings."
-        },
-        {
-          "q": "Who was the Prussian king who rejected the crown offered by the Frankfurt Parliament in 1848?",
-          "options": [
-            "Kaiser William I",
-            "Friedrich Wilhelm IV",
-            "Otto von Bismarck",
-            "Wilhelm II"
-          ],
-          "answer": 1,
-          "explanation": "Friedrich Wilhelm IV, King of Prussia, rejected the crown offered by the elected assembly and joined other monarchs."
-        },
-        {
-          "q": "Why was the German Confederation of 39 states created by Napoleon left untouched by the Congress of Vienna?",
-          "options": [
-            "It served as a neutral buffer zone between Russia and Britain",
-            "The conservative powers chose to preserve this administrative unit",
-            "Prussia strongly opposed integrating these states into its territory",
-            "Metternich was unable to find monarchs to rule those territories"
-          ],
-          "answer": 1,
-          "explanation": "The Congress of Vienna restored conservative orders but deliberately left the Confederation of 39 states intact."
-        },
-        {
-          "q": "Lord Byron, the English poet who organized funds and went to fight in the Greek War of Independence, died in 1824 of:",
-          "options": [
-            "Battlefield injury",
-            "Shipwreck",
-            "Fever",
-            "Tuberculosis"
-          ],
-          "answer": 2,
-          "explanation": "Lord Byron died of fever at Missolonghi in 1824 while supporting the Greek cause."
-        },
-        {
-          "q": "Which ethnic group was NOT primarily part of the diverse inhabitants of the Balkan region under the Ottoman Empire?",
-          "options": [
-            "Serbs and Croats",
-            "Bosniaks and Slovenes",
-            "Bulgarians and Macedonians",
-            "Flemings and Walloons"
-          ],
-          "answer": 3,
-          "explanation": "Flemings and Walloons are communities native to Belgium, whereas the others were Slavic groups living in the Balkans."
+          "explanation": "Glucose breaks down in the presence of oxygen producing CO2, water, and releasing energy, making it exothermic."
         }
       ]
     }
