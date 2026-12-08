@@ -35,6 +35,15 @@
     .goal-row{display:flex;align-items:center;gap:10px;padding:11px 12px;background:rgba(15,23,42,.55);border:1px solid rgba(255,255,255,.12);border-radius:14px;margin-bottom:8px;cursor:pointer;font-size:13.5px;font-weight:600}
     .goal-row.done{border-color:var(--ok);background:rgba(34,197,94,.16);text-decoration:line-through;color:#bbf7d0}
     .bbar{display:flex;justify-content:space-between;background:rgba(15,23,42,.65);border:1px solid rgba(34,211,238,.3);border-radius:14px;padding:10px 14px;margin-bottom:12px;font-weight:800;font-size:14px}
+    .hamb{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;width:38px;height:38px;border-radius:12px;font-size:20px;font-weight:900;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+    .drawer{position:fixed;inset:0;background:rgba(2,6,23,.78);backdrop-filter:blur(6px);display:none;z-index:80}
+    .dpanel{width:270px;height:100%;background:linear-gradient(180deg,#1e1b4b,#0f172a);border-right:1px solid rgba(34,211,238,.3);padding:20px 16px;display:flex;flex-direction:column;gap:10px;animation:slideUp .2s ease}
+    .ditem{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;font-weight:800;font-size:14px;text-align:left;cursor:pointer}
+    .ditem.hi{background:linear-gradient(135deg,rgba(99,102,241,.5),rgba(34,211,238,.3));border-color:var(--cyan)}
+    .subj-card{background:rgba(15,23,42,.6);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px;margin-bottom:10px}
+    .subj-head{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:14px;margin-bottom:6px}
+    .ch-item{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.05);margin-top:6px;font-size:12.5px;cursor:pointer}
+    .ch-item.done{background:rgba(34,197,94,.18);color:#86efac;text-decoration:line-through}
     .tabs5{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:14px}
     .tabs5 .tbtn{padding:9px 2px;font-size:11px;border-radius:12px}
     .notice{margin-top:9px;background:rgba(253,224,71,.16);border:1px solid rgba(253,224,71,.4);color:#fef08a;padding:7px 11px;border-radius:12px;font-size:12px;font-weight:700}
@@ -96,7 +105,7 @@
     .rcard img{width:100%;height:140px;object-fit:cover;display:block}
     .rcard p{padding:8px;font-size:12px;font-weight:700;text-align:center;color:#e2e8f0;word-break:break-word}
     #threeWrap{width:100%;height:340px;border-radius:18px;overflow:hidden;border:1.5px solid rgba(34,211,238,.45);background:#020617;position:relative;touch-action:none;user-select:none}
-    body.fs-active header,body.fs-active .tabs4,body.fs-active .tabs5,body.fs-active #gameTabs3,body.fs-active #g3Btn{display:none!important}
+    body.fs-active header,body.fs-active .tabs4,body.fs-active .tabs5,body.fs-active .drawer,body.fs-active #gameTabs3,body.fs-active #g3Btn{display:none!important}
     body.fs-active .box{margin:0;padding:0;max-width:none}
     body.fs-active #game3d{position:fixed;inset:0;width:100vw;height:100vh;padding:0;margin:0;border:none;border-radius:0;background:#020617;transform:none!important;animation:none!important;backdrop-filter:none!important;z-index:9999}
     body.fs-active #threeWrap{width:100vw;height:100vh;border:none;border-radius:0}
@@ -116,6 +125,7 @@
   <div class="dev-tag" onclick="openUsersModal()" style="cursor:pointer">Developed by Sunny 😎 Chaudhary</div>
   <div class="htop">
     <div class="bwrap">
+      <button class="hamb" onclick="toggleDrawer(true)">☰</button>
       <img class="bimg" src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" alt="Logo" onerror="this.style.display='none'" />
       <div class="title" id="appTitle">Target Class 10th</div>
     </div>
@@ -125,6 +135,21 @@
   <div class="notice" id="noticeBar">📢 Sunny's Tip: Roz 8:30 PM Live Quiz zaroor join karein!</div>
   <div class="mrow"><span class="badge ldot" id="liveBadge" style="display:none">LIVE</span><span class="badge" id="dateBadge">Today</span><span class="badge" id="playerBadge">Student</span><span class="badge" id="xpBadge" style="border-color:var(--gold);color:var(--gold)">🔥 0d | ⭐ Rookie</span><span class="badge" id="examBadge" style="border-color:var(--cyan);color:var(--cyan)">⏳ Boards: --d</span></div>
 </header>
+<div class="drawer" id="menuDrawer" onclick="if(event.target===this)toggleDrawer(false)">
+  <div class="dpanel">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+      <b style="font-size:16px;color:var(--gold)">Target Class 10th</b>
+      <button class="ibtn" onclick="toggleDrawer(false)">✕</button>
+    </div>
+    <button class="ditem hi" onclick="toggleDrawer(false);switchMode('tracker')">📊 SC Study Tracker</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('quiz')">📝 Daily Quiz</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('game')">🎮 Games & 1v1</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('study')">📚 Study & Timer</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('res')">📸 Gallery & PYQ</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('chat')">💬 Group Chat</button>
+    <button class="ditem" onclick="toggleDrawer(false);openUsersModal()">👥 Users Joined</button>
+  </div>
+</div>
 <div class="box">
   <div class="tabs5">
     <button class="tbtn active" id="navQuiz" onclick="switchMode('quiz')">📝<br>Quiz</button>
@@ -212,8 +237,12 @@
       </div>
     </div>
     <div class="card rbox" id="focusBox" style="display:none">
-      <h3>⏱️ 25-Min Study Timer</h3>
+      <h3>⏱️ Custom Study Timer</h3>
       <div class="clk" id="pomoClock">25:00</div>
+      <div class="crow" style="margin-bottom:10px">
+        <input id="customSecInp" type="number" min="5" placeholder="Seconds daalein (e.g. 60, 900)" />
+        <button onclick="setCustomPomo()">Set</button>
+      </div>
       <div class="ctrl3d">
         <button class="btn bp" style="margin-top:0" id="pomoBtn" onclick="togglePomo()">Start Focus</button>
         <button class="btn bs" style="margin-top:0" onclick="resetPomo()">Reset</button>
@@ -229,6 +258,19 @@
       <div class="lbh" style="margin-top:0"><b>🎯 Daily Study Targets</b><span id="goalProg" style="font-size:12px;color:var(--cyan);font-weight:800">0 / 4</span></div>
       <div id="goalsList" style="margin-top:10px"></div>
     </div>
+  <div id="trackerSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0">
+        <b style="font-size:17px;color:var(--gold)">📊 SC Study Tracker</b>
+        <span class="badge" id="trkTotalPct" style="border-color:var(--cyan);color:var(--cyan)">0% Done</span>
+      </div>
+      <div class="sbar" style="margin-top:10px;flex-direction:column;align-items:flex-start;gap:4px">
+        <div id="trkCountdown" style="font-size:15px;color:var(--gold)">⏳ Board Exams Countdown...</div>
+        <div id="trkSummary" style="font-size:12px;color:var(--mut)">Loading syllabus...</div>
+      </div>
+      <div id="trkSubjects"></div>
+    </div>
+  </div>
   <div id="resSection" style="display:none">
     <div class="tabs"><button class="tbtn active" id="rTab0" onclick="openRes(0)">📸 Photos</button><button class="tbtn" id="rTab1" onclick="openRes(1)">📄 PYQ Papers</button></div>
     <div class="card" id="photoVault"><div class="lbh" style="margin-top:0"><b>📸 Notes & Photo Gallery</b><button class="ibtn" onclick="loadResources()">Refresh</button></div><div id="resStatus" style="font-size:12.5px;color:var(--mut)">Loading photos...</div><div class="rgrid" id="resGrid"></div></div>
@@ -247,7 +289,7 @@
 </div>
 <div class="modal" id="imgModal" onclick="this.style.display='none'"><img id="zoomImg" style="max-width:95%;max-height:85vh;border-radius:16px;border:2px solid var(--cyan)" /></div>
 <div class="modal" id="usersModal" onclick="if(event.target===this)this.style.display='none'"><div class="mcard"><h3>👥 Total Users Joined: <span id="uCount">0</span></h3><div id="uList" style="max-height:260px;overflow-y:auto;margin:10px 0;font-size:13px;line-height:1.6">Loading...</div><button class="btn bs" onclick="$('usersModal').style.display='none'">Close</button></div></div>
-<div class="modal" id="settingsModal"><div class="mcard"><h3>Apna Naam Daalein</h3><input id="nameInput" placeholder="e.g. Rahul" /><button class="btn bp" onclick="saveSettings()">Save & Start</button><button class="btn bs" onclick="closeSettings()">Cancel</button></div></div>
+<div class="modal" id="settingsModal"><div class="mcard"><h3>Student & Timer Setup</h3><p style="font-size:12px;color:var(--mut)">Aapka Naam:</p><input id="nameInput" placeholder="e.g. Rahul" /><p style="font-size:12px;color:var(--mut)">Practice Quiz Timer (Seconds, e.g. 30, 45, 60):</p><input id="qSecInput" type="number" min="5" placeholder="30" /><button class="btn bp" onclick="saveSettings()">Save & Start</button><button class="btn bs" onclick="closeSettings()">Cancel</button></div></div>
 <script>
 const REPO="sunnychaudhary0013-lab/TARGET-CLASS-10",FB="https://target-class-10-9cd13-default-rtdb.firebaseio.com";
 let cfg={app_title:"Target Class 10th",question_seconds:30,break_minutes:5,live_mode:true,live_start_time:"20:30"};
@@ -259,8 +301,8 @@ const startSec=()=>{const p=(cfg.live_start_time||"20:30").split(":");return(+p[
 const fmt=s=>[Math.floor(s/3600),Math.floor((s%3600)/60),s%60].map(v=>String(v).padStart(2,"0")).join(":");
 let chatPoll=null;
 function switchMode(m){
-  $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";
-  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}
+  $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";$("trackerSection").style.display=m==="tracker"?"block":"none";
+  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}
   clearInterval(chatPoll);
   if(m==="game"){init3D();initFlip()}if(m==="res")loadResources();
   if(m==="chat"){loadChat();chatPoll=setInterval(loadChat,3500)}
@@ -327,7 +369,7 @@ async function loadResources(){
   }catch(e){$("resStatus").innerText="Could not load gallery."}
 }
 async function loadAll(){
-  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`);if(r.ok)cfg={...cfg,...(await r.json())};$("appTitle").innerText=cfg.app_title;if(cfg.announcement)$("noticeBar").innerText="📢 "+cfg.announcement}catch(e){}
+  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`);if(r.ok)cfg={...cfg,...(await r.json())};const cqs=parseInt(localStorage.getItem("custom_qsec"),10);if(cqs>=5)cfg.question_seconds=cqs;$("appTitle").innerText=cfg.app_title;if(cfg.announcement)$("noticeBar").innerText="📢 "+cfg.announcement}catch(e){}
   try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/daily_quiz.json?t=${Date.now()}`);if(r.ok){qd=await r.json();localStorage.setItem("cq",JSON.stringify(qd))}}catch(e){const c=localStorage.getItem("cq");if(c)qd=JSON.parse(c)}
   ans=qd.sets.map(s=>Array(s.questions.length).fill(null));tTaken=qd.sets.map(s=>Array(s.questions.length).fill(0));sub=[false,false];lastKey="";
   $("subjectBadge").innerText=qd.subject||"Class 10";$("chapterBadge").innerText=qd.chapter||"Daily Chapter";$("dateBadge").innerText=qd.display_date||"Today";$("playerBadge").innerText=getP();
@@ -664,9 +706,9 @@ async function openUsersModal(){
     $("uList").innerHTML=list.length?list.map((u,i)=>`<div><b>${i+1}.</b> ${u.name} <span style="opacity:.65;font-size:11px">(${new Date(u.lastSeen).toLocaleDateString()})</span></div>`).join(""):"No users tracked yet.";
   }catch(e){$("uList").innerText="Failed to load users."}
 }
-function openSettings(){$("nameInput").value=localStorage.getItem("player_name")||"";$("settingsModal").style.display="flex"}
+function openSettings(){$("nameInput").value=localStorage.getItem("player_name")||"";$("qSecInput").value=localStorage.getItem("custom_qsec")||(cfg.question_seconds||30);$("settingsModal").style.display="flex"}
 function closeSettings(){$("settingsModal").style.display="none"}
-function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);closeSettings();$("playerBadge").innerText=getP();trackUser()}
+function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);const qs=parseInt($("qSecInput").value,10);if(qs>=5){localStorage.setItem("custom_qsec",qs);cfg.question_seconds=qs}closeSettings();$("playerBadge").innerText=getP();trackUser()}
 
 function addXP(pts){
   if(!pts||pts<=0)return;
@@ -754,6 +796,78 @@ async function pollBattle(){
 function leaveBattle(){clearInterval(bPoll);$("bArena").style.display="none";$("bLobby").style.display="block"}
 function shareBattleWA(){window.location.href=`https://wa.me/?text=Target Class 10th 1v1 Battle Challenge!%0AMera Room Code hai: *${bRoom}*%0AApp kholo → Games → ⚔️ 1v1 → Join par ye code daalo!`}
 
+
+function toggleDrawer(show){$("menuDrawer").style.display=show?"block":"none"}
+const CBSE_SYLLABUS={
+  "Maths":[
+    "1. Real Numbers","2. Polynomials","3. Pair of Linear Equations in Two Variables","4. Quadratic Equations",
+    "5. Arithmetic Progressions","6. Triangles","7. Coordinate Geometry","8. Introduction to Trigonometry",
+    "9. Some Applications of Trigonometry","10. Circles","11. Areas Related to Circles",
+    "12. Surface Areas and Volumes","13. Statistics","14. Probability"
+  ],
+  "Science (Physics, Chem, Bio)":[
+    "1. Chemical Reactions and Equations","2. Acids, Bases and Salts","3. Metals and Non-metals",
+    "4. Carbon and its Compounds","5. Life Processes","6. Control and Coordination",
+    "7. How do Organisms Reproduce?","8. Heredity","9. Light - Reflection and Refraction",
+    "10. The Human Eye and the Colourful World","11. Electricity",
+    "12. Magnetic Effects of Electric Current","13. Our Environment"
+  ],
+  "Social Science (SST)":[
+    "His 1. The Rise of Nationalism in Europe","His 2. Nationalism in India","His 3. The Making of a Global World",
+    "His 4. Print Culture and the Modern World","Geo 1. Resources and Development","Geo 2. Forest and Wildlife Resources",
+    "Geo 3. Water Resources","Geo 4. Agriculture","Geo 5. Minerals and Energy Resources",
+    "Geo 6. Manufacturing Industries","Geo 7. Lifelines of National Economy","Civ 1. Power Sharing",
+    "Civ 2. Federalism","Civ 3. Gender, Religion and Caste","Civ 4. Political Parties","Civ 5. Outcomes of Democracy",
+    "Eco 1. Development","Eco 2. Sectors of the Indian Economy","Eco 3. Money and Credit","Eco 4. Globalisation & Indian Economy"
+  ],
+  "English (First Flight & Footprints)":[
+    "1. A Letter to God","2. Nelson Mandela: Long Walk to Freedom","3. Two Stories about Flying",
+    "4. From the Diary of Anne Frank","5. Glimpses of India","6. Mijbil the Otter","7. Madam Rides the Bus",
+    "8. The Sermon at Benares","9. The Proposal","10. Grammar (Tenses, Modals, Reported Speech, Determiners)"
+  ],
+  "Hindi (क्षितिज व कृतिका)":[
+    "1. सूरदास के पद","2. राम-लक्ष्मण-परशुराम संवाद","3. आत्मकथ्य व उत्साह/अट नहीं रही है",
+    "4. नेताजी का चश्मा व बालगोबिन भगत","5. लखनवी अंदाज़ व एक कहानी यह भी",
+    "6. माता का आँचल व साना-साना हाथ जोड़ि","7. हिंदी व्याकरण (वाक्य भेद, वाच्य, पद परिचय, अलंकार)"
+  ]
+};
+let openSubj="Maths";
+function renderTracker(){
+  const target=new Date((cfg.exam_date||"2027-02-15")+"T00:00:00+05:30").getTime();
+  const diffMs=Math.max(0,target-Date.now());
+  const days=Math.floor(diffMs/864e5),hrs=Math.floor((diffMs%864e5)/36e5);
+  $("trkCountdown").innerText=`⏳ Board Exams: ${days} Days, ${hrs} Hours bache hain!`;
+  const doneMap=JSON.parse(localStorage.getItem("sc_tracker_v1")||"{}");
+  let totalCh=0,doneCh=0;
+  Object.entries(CBSE_SYLLABUS).forEach(([sub,chs])=>{
+    totalCh+=chs.length;
+    chs.forEach((_,idx)=>{if(doneMap[sub+"_"+idx])doneCh++});
+  });
+  const remTotal=totalCh-doneCh;
+  const pctTotal=Math.round((doneCh/totalCh)*100);
+  $("trkTotalPct").innerText=`${pctTotal}% Done`;
+  $("trkSummary").innerText=`Total: ${doneCh}/${totalCh} Chapters poore • ${remTotal} Chapters baaki`;
+  const box=$("trkSubjects");box.innerHTML="";
+  Object.entries(CBSE_SYLLABUS).forEach(([sub,chs])=>{
+    let sDone=0;chs.forEach((_,idx)=>{if(doneMap[sub+"_"+idx])sDone++});
+    const sRem=chs.length-sDone;
+    const daysPerCh=sRem>0?Math.max(0.5,(days/Math.max(1,remTotal)).toFixed(1)):0;
+    const sc=document.createElement("div");sc.className="subj-card";
+    const isOpen=(openSubj===sub);
+    sc.innerHTML=`<div class="subj-head" style="cursor:pointer" onclick="openSubj=(openSubj==='${sub}'?'':'${sub}');renderTracker()"><span>${isOpen?"🔽":"▶️"} ${sub}</span><span style="color:var(--cyan);font-size:12px">${sDone}/${chs.length} (${sRem} baaki)</span></div><div style="font-size:11.5px;color:var(--mut);margin-bottom:6px">${sRem>0?`⏱️ Har chapter ke liye ~${daysPerCh} din ka time hai`:"🎉 Is subject ka poora syllabus complete!"}</div><div class="pwrap" style="margin-bottom:4px;height:6px"><div class="pfill" style="width:${Math.round((sDone/chs.length)*100)}%"></div></div>`;
+    if(isOpen){
+      chs.forEach((ch,idx)=>{
+        const k=sub+"_"+idx,isDone=!!doneMap[k];
+        const row=document.createElement("div");row.className="ch-item"+(isDone?" done":"");
+        row.innerHTML=`<span>${isDone?"✅":"⬜"}</span><span>${ch}</span>`;
+        row.onclick=()=>{doneMap[k]=!doneMap[k];localStorage.setItem("sc_tracker_v1",JSON.stringify(doneMap));if(doneMap[k])addXP(15);renderTracker()};
+        sc.appendChild(row);
+      });
+    }
+    box.appendChild(sc);
+  });
+}
+
 updXPBadge();
 updExamCountdown();
 }
@@ -797,13 +911,15 @@ let fcIdx=0;
 function renderFlash(){$("fcSub").innerText=FLASHCARDS[fcIdx][0].split("•")[0];$("fcCount").innerText=`${fcIdx+1} / ${FLASHCARDS.length}`;$("fcFront").innerText=FLASHCARDS[fcIdx][0];$("fcBack").innerText=FLASHCARDS[fcIdx][1];$("fcBack").style.display="none"}
 function flipFlash(){$("fcBack").style.display=$("fcBack").style.display==="none"?"block":"none"}
 function nextFlash(got){if(got)addXP(5);fcIdx=(fcIdx+1)%FLASHCARDS.length;renderFlash()}
-let pomoSec=1500,pomoInt=null;
+let pomoBase=1500,pomoSec=1500,pomoInt=null;
+function fmtTimer(sec){const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60;return h>0?`${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`:`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`}
+function setCustomPomo(){const v=parseInt($("customSecInp").value,10);if(!v||v<5)return;clearInterval(pomoInt);pomoInt=null;pomoBase=v;pomoSec=v;$("pomoClock").innerText=fmtTimer(pomoSec);$("pomoBtn").innerText="Start Focus"}
 function togglePomo(){
   if(pomoInt){clearInterval(pomoInt);pomoInt=null;$("pomoBtn").innerText="Resume Focus";return}
   $("pomoBtn").innerText="Pause";
-  pomoInt=setInterval(()=>{pomoSec--;const m=Math.floor(pomoSec/60),s=pomoSec%60;$("pomoClock").innerText=`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;if(pomoSec<=0){clearInterval(pomoInt);pomoInt=null;addXP(50);$("pomoBtn").innerText="Done! (+50 XP)"}},1000);
+  pomoInt=setInterval(()=>{pomoSec--;$("pomoClock").innerText=fmtTimer(Math.max(0,pomoSec));if(pomoSec<=0){clearInterval(pomoInt);pomoInt=null;addXP(50);$("pomoBtn").innerText="Done! (+50 XP)"}},1000);
 }
-function resetPomo(){clearInterval(pomoInt);pomoInt=null;pomoSec=1500;$("pomoClock").innerText="25:00";$("pomoBtn").innerText="Start Focus"}
+function resetPomo(){clearInterval(pomoInt);pomoInt=null;pomoSec=pomoBase;$("pomoClock").innerText=fmtTimer(pomoBase);$("pomoBtn").innerText="Start Focus"}
 let rainCtx=null,rainNode=null;
 function toggleRain(){
   if(rainNode){rainNode.stop();rainCtx.close();rainNode=null;rainCtx=null;$("rainBtn").innerText="🌧️ Rain Focus Sound: OFF";return}
