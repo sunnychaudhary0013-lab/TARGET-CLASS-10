@@ -83,7 +83,10 @@
     .rcard img{width:100%;height:140px;object-fit:cover;display:block}
     .rcard p{padding:8px;font-size:12px;font-weight:700;text-align:center;color:#e2e8f0;word-break:break-word}
     #threeWrap{width:100%;height:340px;border-radius:18px;overflow:hidden;border:1.5px solid rgba(34,211,238,.45);background:#020617;position:relative;touch-action:none;user-select:none}
-    #threeWrap.fs{position:fixed;inset:0;width:100vw;height:100vh;border-radius:0;border:none;z-index:9999}
+    body.fs-active header,body.fs-active .tabs4,body.fs-active #gameTabs3,body.fs-active #g3Btn{display:none!important}
+    body.fs-active .box{margin:0;padding:0;max-width:none}
+    body.fs-active #game3d{position:fixed;inset:0;width:100vw;height:100vh;padding:0;margin:0;border:none;border-radius:0;background:#020617;transform:none!important;animation:none!important;backdrop-filter:none!important;z-index:9999}
+    body.fs-active #threeWrap{width:100vw;height:100vh;border:none;border-radius:0}
     .fs-btn{background:rgba(15,23,42,.75);border:1px solid rgba(34,211,238,.5);color:#22d3ee;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800;cursor:pointer;pointer-events:auto}
     .hud3d{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;pointer-events:none;z-index:5}
     .hud-pill{background:rgba(15,23,42,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2);padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff}
@@ -97,7 +100,7 @@
 </head>
 <body>
 <header>
-  <div class="dev-tag">Developed by Sunny 😎 Chaudhary</div>
+  <div class="dev-tag" onclick="openUsersModal()" style="cursor:pointer">Developed by Sunny 😎 Chaudhary</div>
   <div class="htop">
     <div class="bwrap">
       <img class="bimg" src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" alt="Logo" onerror="this.style.display='none'" />
@@ -133,7 +136,7 @@
     </div>
   </div>
   <div id="gameSection" style="display:none">
-    <div class="tabs3">
+    <div class="tabs3" id="gameTabs3">
       <button class="tbtn active" id="gTab0" onclick="openGame(0)">✈️ 3D Jet</button>
       <button class="tbtn" id="gTab1" onclick="openGame(1)">⚡ Math Blitz</button>
       <button class="tbtn" id="gTab2" onclick="openGame(2)">🧠 Flip</button>
@@ -171,6 +174,7 @@
   </div>
 </div>
 <div class="modal" id="imgModal" onclick="this.style.display='none'"><img id="zoomImg" style="max-width:95%;max-height:85vh;border-radius:16px;border:2px solid var(--cyan)" /></div>
+<div class="modal" id="usersModal" onclick="if(event.target===this)this.style.display='none'"><div class="mcard"><h3>👥 Total Users Joined: <span id="uCount">0</span></h3><div id="uList" style="max-height:260px;overflow-y:auto;margin:10px 0;font-size:13px;line-height:1.6">Loading...</div><button class="btn bs" onclick="$('usersModal').style.display='none'">Close</button></div></div>
 <div class="modal" id="settingsModal"><div class="mcard"><h3>Apna Naam Daalein</h3><input id="nameInput" placeholder="e.g. Rahul" /><button class="btn bp" onclick="saveSettings()">Save & Start</button><button class="btn bs" onclick="closeSettings()">Cancel</button></div></div>
 <script>
 const REPO="sunnychaudhary0013-lab/TARGET-CLASS-10",FB="https://target-class-10-9cd13-default-rtdb.firebaseio.com";
@@ -293,8 +297,8 @@ window.addEventListener("resize",resize3D);
 async function toggle3DFS(forceOn){
   const wrap=$("threeWrap");
   isFS3=(typeof forceOn==="boolean")?forceOn:!isFS3;
-  wrap.classList.toggle("fs",isFS3);
-  $("fsBtn").innerText=isFS3?"✕ Exit":"⛶ Full";
+  document.body.classList.toggle("fs-active",isFS3);
+  $("fsBtn").innerText=isFS3?"✕":"⛶ Full";
   if(isFS3){
     try{if(wrap.requestFullscreen)await wrap.requestFullscreen();if(screen.orientation&&screen.orientation.lock)await screen.orientation.lock("landscape")}catch(e){}
   }else{
@@ -304,62 +308,66 @@ async function toggle3DFS(forceOn){
 }
 function buildJet(){
   const g=new THREE.Group();
-  const hull=new THREE.Mesh(new THREE.ConeGeometry(0.28,1.8,6),new THREE.MeshPhongMaterial({color:0xf1f5f9,shininess:110,flatShading:true}));
-  hull.rotation.x=-Math.PI/2;g.add(hull);
-  const canopy=new THREE.Mesh(new THREE.OctahedronGeometry(0.18,1),new THREE.MeshPhongMaterial({color:0x06b6d4,emissive:0x0891b2,shininess:130}));
-  canopy.scale.set(0.75,0.55,1.7);canopy.position.set(0,0.16,-0.18);g.add(canopy);
-  const wingMat=new THREE.MeshPhongMaterial({color:0x4f46e5,emissive:0x1e1b4b,shininess:90});
-  const lw=new THREE.Mesh(new THREE.BoxGeometry(0.95,0.04,0.55),wingMat);lw.position.set(-0.55,-0.02,0.22);lw.rotation.y=0.35;g.add(lw);
-  const rw=new THREE.Mesh(new THREE.BoxGeometry(0.95,0.04,0.55),wingMat);rw.position.set(0.55,-0.02,0.22);rw.rotation.y=-0.35;g.add(rw);
-  const edgeMat=new THREE.MeshBasicMaterial({color:0x22d3ee});
-  const le=new THREE.Mesh(new THREE.BoxGeometry(0.06,0.06,0.45),edgeMat);le.position.set(-0.98,-0.02,0.34);g.add(le);
-  const re=new THREE.Mesh(new THREE.BoxGeometry(0.06,0.06,0.45),edgeMat);re.position.set(0.98,-0.02,0.34);g.add(re);
-  const finMat=new THREE.MeshPhongMaterial({color:0xec4899,emissive:0x9d174d});
-  const lf=new THREE.Mesh(new THREE.BoxGeometry(0.05,0.38,0.32),finMat);lf.position.set(-0.28,0.2,0.55);lf.rotation.z=0.35;g.add(lf);
-  const rf=new THREE.Mesh(new THREE.BoxGeometry(0.05,0.38,0.32),finMat);rf.position.set(0.28,0.2,0.55);rf.rotation.z=-0.35;g.add(rf);
+  const bodyMat=new THREE.MeshPhongMaterial({color:0xf8fafc,shininess:120,flatShading:true});
+  const fus=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.3,1.5,8),bodyMat);fus.rotation.x=-Math.PI/2;g.add(fus);
+  const nose=new THREE.Mesh(new THREE.ConeGeometry(0.16,0.65,8),new THREE.MeshPhongMaterial({color:0x38bdf8,emissive:0x0284c7,shininess:130}));nose.rotation.x=-Math.PI/2;nose.position.z=-1.05;g.add(nose);
+  const canopy=new THREE.Mesh(new THREE.SphereGeometry(0.17,12,10),new THREE.MeshPhongMaterial({color:0x22d3ee,emissive:0x0891b2,shininess:150}));canopy.scale.set(0.8,0.55,1.8);canopy.position.set(0,0.17,-0.25);g.add(canopy);
+  const wMat=new THREE.MeshPhongMaterial({color:0x4f46e5,emissive:0x1e1b4b,shininess:100});
+  const lw=new THREE.Mesh(new THREE.BoxGeometry(1.05,0.04,0.52),wMat);lw.position.set(-0.6,-0.02,0.2);lw.rotation.y=0.38;g.add(lw);
+  const rw=new THREE.Mesh(new THREE.BoxGeometry(1.05,0.04,0.52),wMat);rw.position.set(0.6,-0.02,0.2);rw.rotation.y=-0.38;g.add(rw);
+  const canMat=new THREE.MeshBasicMaterial({color:0x22d3ee});
+  const lc=new THREE.Mesh(new THREE.CylinderGeometry(0.035,0.035,0.7,6),canMat);lc.rotation.x=Math.PI/2;lc.position.set(-0.95,-0.02,0.1);g.add(lc);
+  const rc=new THREE.Mesh(new THREE.CylinderGeometry(0.035,0.035,0.7,6),canMat);rc.rotation.x=Math.PI/2;rc.position.set(0.95,-0.02,0.1);g.add(rc);
+  const fMat=new THREE.MeshPhongMaterial({color:0xec4899,emissive:0x9d174d});
+  const lf=new THREE.Mesh(new THREE.BoxGeometry(0.05,0.42,0.34),fMat);lf.position.set(-0.26,0.22,0.55);lf.rotation.z=0.38;g.add(lf);
+  const rf=new THREE.Mesh(new THREE.BoxGeometry(0.05,0.42,0.34),fMat);rf.position.set(0.26,0.22,0.55);rf.rotation.z=-0.38;g.add(rf);
   flame3=new THREE.Group();
-  const fMat=new THREE.MeshBasicMaterial({color:0x38bdf8});
-  const f1=new THREE.Mesh(new THREE.ConeGeometry(0.11,0.65,6),fMat);f1.rotation.x=Math.PI/2;f1.position.set(-0.14,0,1.08);
-  const f2=new THREE.Mesh(new THREE.ConeGeometry(0.11,0.65,6),fMat);f2.rotation.x=Math.PI/2;f2.position.set(0.14,0,1.08);
-  flame3.add(f1,f2);g.add(flame3);
-  return g;
-}
-function buildAsteroid(type){
-  if(type===2){
-    const grp=new THREE.Group();
-    const core=new THREE.Mesh(new THREE.IcosahedronGeometry(0.45,0),new THREE.MeshPhongMaterial({color:0xef4444,emissive:0x991b1b,flatShading:true}));
-    const ring=new THREE.Mesh(new THREE.TorusGeometry(0.68,0.07,6,18),new THREE.MeshBasicMaterial({color:0xf97316}));
-    ring.rotation.x=1.1;grp.add(core,ring);return grp;
-  }
-  if(type===3){
-    const grp=new THREE.Group();
-    const a1=new THREE.Mesh(new THREE.DodecahedronGeometry(0.48,0),new THREE.MeshPhongMaterial({color:0x0ea5e9,emissive:0x0369a1,flatShading:true,shininess:110}));
-    const a2=new THREE.Mesh(new THREE.DodecahedronGeometry(0.35,0),new THREE.MeshPhongMaterial({color:0xbae6fd,emissive:0x0284c7,flatShading:true}));
-    a2.position.set(0.42,0.2,-0.1);grp.add(a1,a2);return grp;
-  }
-  const cols=[{c:0x451a03,e:0xea580c,r:0.65},{c:0x581c87,e:0xa855f7,r:0.62}][type];
-  const geo=new THREE.IcosahedronGeometry(cols.r,1),pos=geo.attributes.position;
-  for(let i=0;i<pos.count;i++){const v=0.78+((i*13)%6)*0.08;pos.setXYZ(i,pos.getX(i)*v,pos.getY(i)*v,pos.getZ(i)*v)}
-  geo.computeVertexNormals();
-  return new THREE.Mesh(geo,new THREE.MeshPhongMaterial({color:cols.c,emissive:cols.e,flatShading:true,shininess:type===1?120:30}));
+  const flMat=new THREE.MeshBasicMaterial({color:0x38bdf8});
+  const f1=new THREE.Mesh(new THREE.ConeGeometry(0.11,0.7,6),flMat);f1.rotation.x=Math.PI/2;f1.position.set(-0.14,0,1.08);
+  const f2=new THREE.Mesh(new THREE.ConeGeometry(0.11,0.7,6),flMat);f2.rotation.x=Math.PI/2;f2.position.set(0.14,0,1.08);
+  flame3.add(f1,f2);g.add(flame3);return g;
 }
 function buildEnemyJet(){
   const g=new THREE.Group();
-  const body=new THREE.Mesh(new THREE.ConeGeometry(0.28,1.5,6),new THREE.MeshPhongMaterial({color:0xef4444,emissive:0x7f1d1d,flatShading:true}));
-  body.rotation.x=Math.PI/2;g.add(body);
-  const wings=new THREE.Mesh(new THREE.BoxGeometry(1.5,0.05,0.45),new THREE.MeshPhongMaterial({color:0x991b1b,emissive:0x450a0a}));
-  wings.position.set(0,0,-0.1);g.add(wings);
-  const eye=new THREE.Mesh(new THREE.SphereGeometry(0.14,8,6),new THREE.MeshBasicMaterial({color:0xfde047}));
-  eye.position.set(0,0.12,0.2);g.add(eye);
+  const hull=new THREE.Mesh(new THREE.ConeGeometry(0.32,1.65,6),new THREE.MeshPhongMaterial({color:0x1e293b,emissive:0x7f1d1d,shininess:110,flatShading:true}));
+  hull.rotation.x=Math.PI/2;g.add(hull);
+  const core=new THREE.Mesh(new THREE.OctahedronGeometry(0.2,1),new THREE.MeshBasicMaterial({color:0xfacc15}));
+  core.position.set(0,0.14,0.1);g.add(core);
+  const wMat=new THREE.MeshPhongMaterial({color:0xdc2626,emissive:0x450a0a,shininess:90});
+  const lw=new THREE.Mesh(new THREE.BoxGeometry(0.95,0.05,0.46),wMat);lw.position.set(-0.58,0,-0.05);lw.rotation.y=-0.35;g.add(lw);
+  const rw=new THREE.Mesh(new THREE.BoxGeometry(0.95,0.05,0.46),wMat);rw.position.set(0.58,0,-0.05);rw.rotation.y=0.35;g.add(rw);
+  const blMat=new THREE.MeshBasicMaterial({color:0xf97316});
+  const lb=new THREE.Mesh(new THREE.BoxGeometry(0.08,0.34,0.6),blMat);lb.position.set(-1.02,0,-0.1);g.add(lb);
+  const rb=new THREE.Mesh(new THREE.BoxGeometry(0.08,0.34,0.6),blMat);rb.position.set(1.02,0,-0.1);g.add(rb);
   return g;
 }
 function fireLaser(){
   if(!run3||!inited3)return;
-  const now=Date.now();if(now-lastShot3<180)return;lastShot3=now;
-  [-0.38,0.38].forEach(ox=>{
-    const l=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,0.9,6),new THREE.MeshBasicMaterial({color:0x22d3ee}));
-    l.rotation.x=Math.PI/2;l.position.set(jet3.position.x+ox,0,1.8);sc3.add(l);lasers3.push(l);
+  const now=Date.now();if(now-lastShot3<160)return;lastShot3=now;
+  [-0.95,0.95].forEach(ox=>{
+    const l=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,1.0,6),new THREE.MeshBasicMaterial({color:0x22d3ee}));
+    l.rotation.x=Math.PI/2;l.position.set(jet3.position.x+ox,0,1.6);sc3.add(l);lasers3.push(l);
   });
+}
+function buildAsteroid(type){
+  const grp=new THREE.Group();
+  const cfgs=[{c:0x57534e,e:0x292524,r:0.68},{c:0x451a03,e:0xea580c,r:0.65},{c:0x0e7490,e:0x06b6d4,r:0.62},{c:0x581c87,e:0xa855f7,r:0.64}][type];
+  const geo=new THREE.DodecahedronGeometry(cfgs.r,1),pos=geo.attributes.position;
+  for(let i=0;i<pos.count;i++){
+    const noise=0.75+Math.abs(Math.sin(i*12.9898)*0.42);
+    pos.setXYZ(i,pos.getX(i)*noise,pos.getY(i)*noise,pos.getZ(i)*noise);
+  }
+  geo.computeVertexNormals();
+  const rock=new THREE.Mesh(geo,new THREE.MeshPhongMaterial({color:cfgs.c,emissive:cfgs.e,flatShading:true,shininess:type>=2?110:25}));
+  grp.add(rock);
+  if(type===1){
+    const core=new THREE.Mesh(new THREE.IcosahedronGeometry(0.45,0),new THREE.MeshBasicMaterial({color:0xf97316}));
+    grp.add(core);
+  }else if(type===3){
+    const sat=new THREE.Mesh(new THREE.DodecahedronGeometry(0.28,0),new THREE.MeshPhongMaterial({color:0xc084fc,emissive:0x7e22ce,flatShading:true}));
+    sat.position.set(0.65,0.25,0.1);grp.add(sat);
+  }
+  return grp;
 }
 function buildDiamond(){
   const g=new THREE.Group();
@@ -408,15 +416,15 @@ function init3D(){
   wrap.addEventListener("touchend",()=>{steerDir=0});
   wrap.addEventListener("mousedown",e=>{if(run3&&e.target.id!=="fsBtn"&&e.target.id!=="fireBtn"&&!e.target.closest("#fireBtn"))setSteer(e.clientX)});
   window.addEventListener("mouseup",()=>{steerDir=0});
-  if(Math.random()<0.018){
-    const ej=buildEnemyJet();ej.position.set((Math.random()-0.5)*7.5,0,-42);ej.userData={cd:35+Math.floor(Math.random()*30)};sc3.add(ej);enemies3.push(ej);
+  if(enemies3.length<2&&Math.random()<0.035){
+    const ej=buildEnemyJet();ej.position.set((Math.random()-0.5)*7.5,0,-40);ej.userData={cd:20,dx:(Math.random()-0.5)*0.05};sc3.add(ej);enemies3.push(ej);
   }
   for(let i=enemies3.length-1;i>=0;i--){
-    const ej=enemies3[i];ej.position.z+=spd*0.85;ej.userData.cd--;
-    if(ej.userData.cd<=0&&ej.position.z<-6){
-      ej.userData.cd=55;
-      const eb=new THREE.Mesh(new THREE.SphereGeometry(0.16,6,6),new THREE.MeshBasicMaterial({color:0xf97316}));
-      eb.position.set(ej.position.x,0,ej.position.z+0.8);sc3.add(eb);ebullets3.push(eb);
+    const ej=enemies3[i];ej.position.z+=spd*0.72;ej.position.x+=(jet3.position.x-ej.position.x)*0.015;ej.userData.cd--;
+    if(ej.userData.cd<=0&&ej.position.z<-4){
+      ej.userData.cd=42;
+      const eb=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,0.9,6),new THREE.MeshBasicMaterial({color:0xff2a2a}));
+      eb.rotation.x=Math.PI/2;eb.position.set(ej.position.x,0,ej.position.z+0.9);sc3.add(eb);ebullets3.push(eb);
     }
     if(inv3===0&&Math.abs(ej.position.z-2.6)<0.9&&Math.abs(ej.position.x-jet3.position.x)<0.95){
       lives3--;inv3=50;spawnBurst(jet3.position.x,0,2.6,0xef4444);sc3.remove(ej);enemies3.splice(i,1);upd3DHUD();
@@ -547,9 +555,23 @@ function flipCard(i,el){
   if(fOpen.length===2){fMoves++;$("fMoves").innerText="Moves: "+fMoves;const[x,y]=fOpen;if(fCards[x.i].id===fCards[y.i].id){x.el.classList.add("done");y.el.classList.add("done");fDone++;$("fPairs").innerText=`Pairs: ${fDone} / 6`;fOpen=[]}else setTimeout(()=>{x.el.classList.remove("open");y.el.classList.remove("open");x.el.innerText="?";y.el.innerText="?";fOpen=[]},650)}
 }
 function shareWhatsApp(){const st=statsOf(sIdx);window.location.href=`https://wa.me/?text=Target Class 10th (${qd.chapter} - Set ${sIdx+1})%0APlayer: ${getP()}%0ARight: ${st.r}/${qd.sets[sIdx].questions.length} | Time: ${st.t}s`}
+function getUID(){let u=localStorage.getItem("app_uid");if(!u){u="u_"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);localStorage.setItem("app_uid",u)}return u}
+async function trackUser(){
+  try{await fetch(`${FB}/users/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getP(),lastSeen:Date.now()})})}catch(e){}
+}
+async function openUsersModal(){
+  $("usersModal").style.display="flex";$("uList").innerText="Loading...";
+  try{
+    const r=await fetch(`${FB}/users.json?t=${Date.now()}`),d=await r.json();
+    const list=d?Object.values(d).sort((a,b)=>b.lastSeen-a.lastSeen):[];
+    $("uCount").innerText=list.length;
+    $("uList").innerHTML=list.length?list.map((u,i)=>`<div><b>${i+1}.</b> ${u.name} <span style="opacity:.65;font-size:11px">(${new Date(u.lastSeen).toLocaleDateString()})</span></div>`).join(""):"No users tracked yet.";
+  }catch(e){$("uList").innerText="Failed to load users."}
+}
 function openSettings(){$("nameInput").value=localStorage.getItem("player_name")||"";$("settingsModal").style.display="flex"}
 function closeSettings(){$("settingsModal").style.display="none"}
-function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);closeSettings();$("playerBadge").innerText=getP()}
+function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);closeSettings();$("playerBadge").innerText=getP();trackUser()}
+trackUser();
 loadAll();
 </script>
 </body>
