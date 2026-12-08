@@ -33,7 +33,8 @@
     .cmsg{max-width:82%;padding:9px 12px;border-radius:14px;font-size:13.5px;line-height:1.35;word-break:break-word}
     .cmsg.me{align-self:flex-end;background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff;border-bottom-right-radius:4px}
     .cmsg.other{align-self:flex-start;background:rgba(255,255,255,.12);color:#f1f5f9;border-bottom-left-radius:4px}
-    .cmeta{font-size:10.5px;opacity:.8;margin-bottom:3px;font-weight:700}
+    .cmeta{font-size:10.5px;opacity:.8;margin-bottom:3px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .cdel{background:none;border:none;color:#fecaca;font-size:11px;cursor:pointer;padding:0 2px}
     .crow{display:flex;gap:8px}
     .crow input{flex:1;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px}
     .crow button{padding:0 16px;border:none;border-radius:12px;background:linear-gradient(135deg,#22d3ee,#6366f1);color:#fff;font-weight:800;cursor:pointer}
@@ -196,27 +197,36 @@ function switchMode(m){
 async function loadChat(){
   try{
     const r=await fetch(`${FB}/chat/global.json?orderBy="$key"&limitToLast=50&t=${Date.now()}`);
-    const d=await r.json(),box=$("chatBox"),me=getP();
+    const d=await r.json(),box=$("chatBox"),me=getP(),myId=getUID(),isAdmin=/^sunny/i.test(me);
     if(!d){box.innerHTML='<div style="color:var(--mut);font-size:12.5px;text-align:center">Abhi koi message nahi hai. Pehla message bhejo!</div>';return}
-    const items=Object.values(d).sort((a,b)=>a.ts-b.ts);
+    const items=Object.entries(d).sort((a,b)=>a[1].ts-b[1].ts);
     const atBottom=box.scrollHeight-box.scrollTop-box.clientHeight<60;
     box.innerHTML="";
-    items.forEach(m=>{
-      const div=document.createElement("div");div.className="cmsg "+(m.name===me?"me":"other");
+    items.forEach(([key,m])=>{
+      const isMine=(m.uid&&m.uid===myId)||(!m.uid&&m.name===me);
+      const div=document.createElement("div");div.className="cmsg "+(isMine?"me":"other");
       const tm=new Date(m.ts).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
       const badge=/^sunny/i.test(m.name)?" 👑":"";
-      const meta=document.createElement("div");meta.className="cmeta";meta.innerText=`${m.name}${badge} • ${tm}`;
+      const meta=document.createElement("div");meta.className="cmeta";
+      const span=document.createElement("span");span.innerText=`${m.name}${badge} • ${tm}`;meta.appendChild(span);
+      if(isMine||isAdmin){
+        const del=document.createElement("button");del.className="cdel";del.innerText="🗑️";
+        del.onclick=()=>delChat(key);meta.appendChild(del);
+      }
       const txt=document.createElement("div");txt.innerText=m.text;
       div.append(meta,txt);box.appendChild(div);
     });
     if(atBottom||box.children.length<=50)box.scrollTop=box.scrollHeight;
   }catch(e){}
 }
+async function delChat(key){
+  try{await fetch(`${FB}/chat/global/${key}.json`,{method:"DELETE"});loadChat()}catch(e){}
+}
 async function sendChat(){
   const inp=$("chatInput"),txt=inp.value.trim();if(!txt)return;
   inp.value="";
   try{
-    await fetch(`${FB}/chat/global.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getP(),text:txt,ts:Date.now()})});
+    await fetch(`${FB}/chat/global.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({uid:getUID(),name:getP(),text:txt,ts:Date.now()})});
     loadChat();
   }catch(e){}
 }
