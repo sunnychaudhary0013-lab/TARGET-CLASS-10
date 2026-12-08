@@ -44,6 +44,14 @@
     .subj-head{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:14px;margin-bottom:6px}
     .ch-item{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.05);margin-top:6px;font-size:12.5px;cursor:pointer}
     .ch-item.done{background:rgba(34,197,94,.18);color:#86efac;text-decoration:line-through}
+    #toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.95);border:1.5px solid var(--cyan);color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;z-index:200;display:none;box-shadow:0 8px 24px rgba(0,0,0,.5);max-width:90%;text-align:center}
+    .avgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:8px 0}
+    .avbtn{font-size:22px;padding:8px;border-radius:12px;border:1.5px solid rgba(255,255,255,.15);background:rgba(15,23,42,.6);cursor:pointer}
+    .avbtn.sel{border-color:var(--gold);background:rgba(253,224,71,.2)}
+    .bdg-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+    .bdg{padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(15,23,42,.55);font-size:12px;opacity:.45}
+    .bdg.on{opacity:1;border-color:var(--gold);background:rgba(253,224,71,.12)}
+    .tt-row{display:flex;gap:8px;align-items:center;padding:9px;background:rgba(15,23,42,.55);border:1px solid rgba(255,255,255,.12);border-radius:12px;margin-bottom:8px;font-size:12.5px}
     .tabs5{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:14px}
     .tabs5 .tbtn{padding:9px 2px;font-size:11px;border-radius:12px}
     .notice{margin-top:9px;background:rgba(253,224,71,.16);border:1px solid rgba(253,224,71,.4);color:#fef08a;padding:7px 11px;border-radius:12px;font-size:12px;font-weight:700}
@@ -133,7 +141,7 @@
   </div>
   <div class="cbanner"><small id="subjectBadge">Today's Subject</small><b id="chapterBadge">Loading today's chapter...</b></div>
   <div class="notice" id="noticeBar">📢 Sunny's Tip: Roz 8:30 PM Live Quiz zaroor join karein!</div>
-  <div class="mrow"><span class="badge ldot" id="liveBadge" style="display:none">LIVE</span><span class="badge" id="dateBadge">Today</span><span class="badge" id="playerBadge">Student</span><span class="badge" id="xpBadge" style="border-color:var(--gold);color:var(--gold)">🔥 0d | ⭐ Rookie</span><span class="badge" id="examBadge" style="border-color:var(--cyan);color:var(--cyan)">⏳ Boards: --d</span></div>
+  <div class="mrow"><span class="badge ldot" id="liveBadge" style="display:none">LIVE</span><span class="badge" id="dateBadge">Today</span><span class="badge" id="playerBadge">Student</span><span class="badge" id="xpBadge" style="border-color:var(--gold);color:var(--gold)">🔥 0d | ⭐ Rookie</span><span class="badge" id="examBadge" style="border-color:var(--cyan);color:var(--cyan)">⏳ Boards: --d</span><span class="badge" id="coinBadge" style="border-color:var(--pink);color:var(--pink);cursor:pointer" onclick="claimDailyReward()">🪙 0 | 🎁 Claim</span></div>
 </header>
 <div class="drawer" id="menuDrawer" onclick="if(event.target===this)toggleDrawer(false)">
   <div class="dpanel">
@@ -142,6 +150,9 @@
       <button class="ibtn" onclick="toggleDrawer(false)">✕</button>
     </div>
     <button class="ditem hi" onclick="toggleDrawer(false);switchMode('tracker')">📊 SC Study Tracker</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('dash')">📈 Personal Dashboard</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('weekly')">🏆 Weekly Tournament</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('planner')">📅 Study Timetable</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('quiz')">📝 Daily Quiz</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('game')">🎮 Games & 1v1</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('study')">📚 Study & Timer</button>
@@ -258,6 +269,42 @@
       <div class="lbh" style="margin-top:0"><b>🎯 Daily Study Targets</b><span id="goalProg" style="font-size:12px;color:var(--cyan);font-weight:800">0 / 4</span></div>
       <div id="goalsList" style="margin-top:10px"></div>
     </div>
+  <div id="dashSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b>📈 Personal Dashboard</b><span class="badge" id="dashRank" style="color:var(--gold)">Rookie</span></div>
+      <div class="sgrid">
+        <div class="spill"><b style="color:var(--ok)" id="dAcc">0%</b><span>Accuracy</span></div>
+        <div class="spill"><b style="color:var(--cyan)" id="dQuizzes">0</b><span>Quizzes</span></div>
+        <div class="spill"><b style="color:var(--gold)" id="dCoins">0</b><span>Coins</span></div>
+      </div>
+      <b style="font-size:13.5px;color:var(--cyan)">Subject-wise Performance</b>
+      <div id="dSubjList" style="margin:8px 0 12px;font-size:12.5px"></div>
+      <b style="font-size:13.5px;color:var(--pink)">⚠️ Weak Chapters (&lt;60%)</b>
+      <div id="dWeakList" style="margin:6px 0 12px;font-size:12.5px;color:var(--mut)"></div>
+      <b style="font-size:13.5px;color:var(--gold)">🎖️ Badges & Achievements</b>
+      <div class="bdg-grid" id="dBadges"></div>
+      <b style="font-size:13.5px">📜 Recent Quiz History</b>
+      <div id="dHistory" style="margin-top:6px;font-size:12px;color:var(--mut)"></div>
+    </div>
+  </div>
+  <div id="weeklySection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b>🏆 Weekly Quiz Tournament</b><button class="ibtn" onclick="loadWeekly()">Refresh</button></div>
+      <p style="font-size:12px;color:var(--mut);margin:4px 0 10px">Poore hafte ke sabhi quizzes aur games ke XP se Toppers rank hote hain!</p>
+      <table class="lbt"><thead><tr><th>#</th><th>Player</th><th>Weekly XP</th></tr></thead><tbody id="wkBody"></tbody></table>
+    </div>
+  </div>
+  <div id="plannerSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b>📅 Study Timetable</b></div>
+      <div class="crow" style="margin:10px 0">
+        <input id="ttTimeInp" placeholder="Time (e.g. 5:00 PM)" style="max-width:130px" />
+        <input id="ttTaskInp" placeholder="Subject / Task" />
+        <button onclick="addTTItem()">+</button>
+      </div>
+      <div id="ttList" style="margin-top:8px"></div>
+    </div>
+  </div>
   <div id="trackerSection" style="display:none">
     <div class="card">
       <div class="lbh" style="margin-top:0">
@@ -289,7 +336,7 @@
 </div>
 <div class="modal" id="imgModal" onclick="this.style.display='none'"><img id="zoomImg" style="max-width:95%;max-height:85vh;border-radius:16px;border:2px solid var(--cyan)" /></div>
 <div class="modal" id="usersModal" onclick="if(event.target===this)this.style.display='none'"><div class="mcard"><h3>👥 Total Users Joined: <span id="uCount">0</span></h3><div id="uList" style="max-height:260px;overflow-y:auto;margin:10px 0;font-size:13px;line-height:1.6">Loading...</div><button class="btn bs" onclick="$('usersModal').style.display='none'">Close</button></div></div>
-<div class="modal" id="settingsModal"><div class="mcard"><h3>Student & Timer Setup</h3><p style="font-size:12px;color:var(--mut)">Aapka Naam:</p><input id="nameInput" placeholder="e.g. Rahul" /><p style="font-size:12px;color:var(--mut)">Practice Quiz Timer (Seconds, e.g. 30, 45, 60):</p><input id="qSecInput" type="number" min="5" placeholder="30" /><button class="btn bp" onclick="saveSettings()">Save & Start</button><button class="btn bs" onclick="closeSettings()">Cancel</button></div></div>
+<div class="modal" id="settingsModal"><div class="mcard"><h3>👤 Profile & Timer Setup</h3><p style="font-size:12px;color:var(--mut)">Avatar Chuno:</p><div class="avgrid" id="avPicker"></div><p style="font-size:12px;color:var(--mut)">Aapka Naam:</p><input id="nameInput" placeholder="e.g. Rahul" /><p style="font-size:12px;color:var(--mut)">Practice Quiz Timer (Seconds):</p><input id="qSecInput" type="number" min="5" placeholder="30" /><button class="btn bp" onclick="saveSettings()">Save & Start</button><button class="btn bs" onclick="closeSettings()">Cancel</button></div></div>
 <script>
 const REPO="sunnychaudhary0013-lab/TARGET-CLASS-10",FB="https://target-class-10-9cd13-default-rtdb.firebaseio.com";
 let cfg={app_title:"Target Class 10th",question_seconds:30,break_minutes:5,live_mode:true,live_start_time:"20:30"};
@@ -301,8 +348,8 @@ const startSec=()=>{const p=(cfg.live_start_time||"20:30").split(":");return(+p[
 const fmt=s=>[Math.floor(s/3600),Math.floor((s%3600)/60),s%60].map(v=>String(v).padStart(2,"0")).join(":");
 let chatPoll=null;
 function switchMode(m){
-  $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";$("trackerSection").style.display=m==="tracker"?"block":"none";
-  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}
+  $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";$("trackerSection").style.display=m==="tracker"?"block":"none";$("dashSection").style.display=m==="dash"?"block":"none";$("weeklySection").style.display=m==="weekly"?"block":"none";$("plannerSection").style.display=m==="planner"?"block":"none";
+  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}if(m==="dash"){renderDashboard();}if(m==="weekly"){loadWeekly();}if(m==="planner"){renderPlanner();}
   clearInterval(chatPoll);
   if(m==="game"){init3D();initFlip()}if(m==="res")loadResources();
   if(m==="chat"){loadChat();chatPoll=setInterval(loadChat,3500)}
@@ -315,13 +362,19 @@ async function loadChat(){
     const items=Object.entries(d).sort((a,b)=>a[1].ts-b[1].ts);
     const atBottom=box.scrollHeight-box.scrollTop-box.clientHeight<60;
     box.innerHTML="";
+    const blocked=JSON.parse(localStorage.getItem("blocked_uids")||"[]");
     items.forEach(([key,m])=>{
+      if(blocked.includes(m.uid||m.name))return;
       const isMine=(m.uid&&m.uid===myId)||(!m.uid&&m.name===me);
       const div=document.createElement("div");div.className="cmsg "+(isMine?"me":"other");
       const tm=new Date(m.ts).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
       const badge=/^sunny/i.test(m.name)?" 👑":"";
       const meta=document.createElement("div");meta.className="cmeta";
       const span=document.createElement("span");span.innerText=`${m.name}${badge} • ${tm}`;meta.appendChild(span);
+      if(!isMine){
+        const blk=document.createElement("button");blk.className="cdel";blk.innerText="🚩";blk.title="Block/Report";
+        blk.onclick=()=>blockOrReport(m.uid||m.name,m.name,m.text);meta.appendChild(blk);
+      }
       if(isMine||isAdmin){
         const del=document.createElement("button");del.className="cdel";del.innerText="🗑️";
         del.onclick=()=>delChat(key);meta.appendChild(del);
@@ -372,7 +425,7 @@ async function loadAll(){
   try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`);if(r.ok)cfg={...cfg,...(await r.json())};const cqs=parseInt(localStorage.getItem("custom_qsec"),10);if(cqs>=5)cfg.question_seconds=cqs;$("appTitle").innerText=cfg.app_title;if(cfg.announcement)$("noticeBar").innerText="📢 "+cfg.announcement}catch(e){}
   try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/daily_quiz.json?t=${Date.now()}`);if(r.ok){qd=await r.json();localStorage.setItem("cq",JSON.stringify(qd))}}catch(e){const c=localStorage.getItem("cq");if(c)qd=JSON.parse(c)}
   ans=qd.sets.map(s=>Array(s.questions.length).fill(null));tTaken=qd.sets.map(s=>Array(s.questions.length).fill(0));sub=[false,false];lastKey="";
-  $("subjectBadge").innerText=qd.subject||"Class 10";$("chapterBadge").innerText=qd.chapter||"Daily Chapter";$("dateBadge").innerText=qd.display_date||"Today";$("playerBadge").innerText=getP();
+  $("subjectBadge").innerText=qd.subject||"Class 10";$("chapterBadge").innerText=qd.chapter||"Daily Chapter";$("dateBadge").innerText=qd.display_date||"Today";$("playerBadge").innerText=getAvatar()+" "+getP();
   if(!localStorage.getItem("player_name"))openSettings();
   clearInterval(loop);clearTimeout(pTimer);
   if(cfg.live_mode&&!prac){$("liveBadge").style.display="inline-block";$("tabsRow").style.display="none";tick();loop=setInterval(tick,1000)}else startPracticeMode();
@@ -410,7 +463,7 @@ function finishSet(si,pb){
   const st=statsOf(si);showOnly("resultCard");$("practiceBtn").style.display=pb?"block":"none";
   $("finalScore").innerText=`${st.r} / ${qs.length}`;$("statRight").innerText=st.r;$("statWrong").innerText=st.w;$("statTime").innerText=st.t+"s";
   $("resultMsg").innerText=st.r/qs.length>=.8?"Shaandaar! Board exam ki taiyari solid hai!":"Achha prayas!";
-  addXP(st.r*10);markDailyStreak();saveMistakesFromSet(si);
+  addXP(st.r*10);addCoins(st.r*2);markDailyStreak();saveMistakesFromSet(si);recordQuizStats(qd.subject||"General",qd.chapter||"Chapter",st.r,qs.length);
   submitScore({name:getP(),date:qd.date||"today",set:si+1,right:st.r,wrong:st.w,totalSec:st.t,ts:Date.now()},si);
 }
 async function submitScore(e,si){try{$("lbStatus").innerText="Uploading & loading live ranks...";await fetch(`${FB}/leaderboard/${qd.date||"today"}/set${si+1}.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e)});await fetchOnlineLeaderboard(si)}catch(x){$("lbStatus").innerText="Offline"}}
@@ -706,170 +759,14 @@ async function openUsersModal(){
     $("uList").innerHTML=list.length?list.map((u,i)=>`<div><b>${i+1}.</b> ${u.name} <span style="opacity:.65;font-size:11px">(${new Date(u.lastSeen).toLocaleDateString()})</span></div>`).join(""):"No users tracked yet.";
   }catch(e){$("uList").innerText="Failed to load users."}
 }
-function openSettings(){$("nameInput").value=localStorage.getItem("player_name")||"";$("qSecInput").value=localStorage.getItem("custom_qsec")||(cfg.question_seconds||30);$("settingsModal").style.display="flex"}
+function openSettings(){renderAvPicker();$("nameInput").value=localStorage.getItem("player_name")||"";$("qSecInput").value=localStorage.getItem("custom_qsec")||(cfg.question_seconds||30);$("settingsModal").style.display="flex"}
 function closeSettings(){$("settingsModal").style.display="none"}
-function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);const qs=parseInt($("qSecInput").value,10);if(qs>=5){localStorage.setItem("custom_qsec",qs);cfg.question_seconds=qs}closeSettings();$("playerBadge").innerText=getP();trackUser()}
+function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.setItem("player_name",v);const qs=parseInt($("qSecInput").value,10);if(qs>=5){localStorage.setItem("custom_qsec",qs);cfg.question_seconds=qs}closeSettings();$("playerBadge").innerText=getAvatar()+" "+getP();trackUser()}
 
 function addXP(pts){
   if(!pts||pts<=0)return;
   const xp=(+localStorage.getItem("xp_pts")||0)+pts;
-  localStorage.setItem("xp_pts",xp);
-function updExamCountdown(){
-  const target=new Date((cfg.exam_date||"2027-02-15")+"T00:00:00+05:30").getTime();
-  const days=Math.max(0,Math.ceil((target-Date.now())/864e5));
-  $("examBadge").innerText=`⏳ Boards: ${days}d`;
-}
-function speakCurrentQ(){
-  if(!("speechSynthesis"in window))return;
-  window.speechSynthesis.cancel();
-  const q=qd.sets[sIdx]?.questions[qIdx];if(!q)return;
-  let txt=q.q+". Options: "+q.options.map((o,i)=>`Option ${String.fromCharCode(65+i)}: ${o}`).join(". ");
-  if(ans[sIdx][qIdx]!==null&&q.explanation)txt+=". Explanation: "+q.explanation;
-  const u=new SpeechSynthesisUtterance(txt);
-  u.lang=/[\u0900-\u097F]/.test(q.q)?"hi-IN":"en-IN";
-  window.speechSynthesis.speak(u);
-}
-function toggleHint(){
-  const hb=$("hintBox"),q=qd.sets[sIdx]?.questions[qIdx];if(!q)return;
-  if(hb.style.display==="block"){hb.style.display="none";return}
-  hb.style.display="block";
-  hb.innerHTML=`<b>💡 Simple Hinglish Hint:</b> Yeh sawal <b>${qd.chapter||qd.subject}</b> se hai. ${q.explanation?("Concept yaad rakho: "+q.explanation.split(".")[0]+"."):"Options ko eliminate karke best NCERT concept chuno!"}`;
-}
-const DAILY_GOALS=["1 Daily Quiz Set Complete Karna","5 Formula Flashcards Revise Karna","15 Min Focus Timer Chalana","1 Dost ke Saath 1v1 Battle"];
-function renderGoals(){
-  const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
-  const saved=JSON.parse(localStorage.getItem("goals_"+today)||"[false,false,false,false]");
-  const box=$("goalsList");box.innerHTML="";
-  let cnt=0;
-  DAILY_GOALS.forEach((g,i)=>{
-    if(saved[i])cnt++;
-    const d=document.createElement("div");d.className="goal-row"+(saved[i]?" done":"");
-    d.innerHTML=`<span>${saved[i]?"✅":"⬜"}</span><span>${g}</span>`;
-    d.onclick=()=>{saved[i]=!saved[i];localStorage.setItem("goals_"+today,JSON.stringify(saved));if(saved[i])addXP(10);renderGoals()};
-    box.appendChild(d);
-  });
-  $("goalProg").innerText=`${cnt} / ${DAILY_GOALS.length}`;
-}
-let bRoom="",bQs=[],bIdx=0,bMyScore=0,bPoll=null;
-async function createBattle(){
-  const all=[...(qd.sets[0]?.questions||[]),...(qd.sets[1]?.questions||[])];
-  if(!all.length){alert("Quiz load hone do pehle!");return}
-  bQs=all.sort(()=>Math.random()-.5).slice(0,10);
-  bRoom=String(Math.floor(1000+Math.random()*9000));
-  bIdx=0;bMyScore=0;
-  await fetch(`${FB}/battles/${bRoom}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({qs:bQs,players:{[getUID()]:{name:getP(),score:0}},ts:Date.now()})});
-  startBattleArena();
-}
-async function joinBattle(){
-  const code=$("bCodeInp").value.trim();if(code.length!==4)return;
-  const r=await fetch(`${FB}/battles/${code}.json?t=${Date.now()}`),d=await r.json();
-  if(!d||!d.qs){alert("Room nahi mila!");return}
-  bRoom=code;bQs=d.qs;bIdx=0;bMyScore=0;
-  await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getP(),score:0})});
-  startBattleArena();
-}
-function startBattleArena(){
-  $("bLobby").style.display="none";$("bArena").style.display="block";$("bRoomLbl").innerText="Room: #"+bRoom;
-  renderBattleQ();clearInterval(bPoll);bPoll=setInterval(pollBattle,2000);pollBattle();
-}
-function renderBattleQ(){
-  if(bIdx>=bQs.length){$("bQText").innerText=`Battle Over! Tumhara Score: ${bMyScore}/100`;$("bOpts").innerHTML="";addXP(bMyScore);return}
-  const q=bQs[bIdx];$("bQText").innerText=`${bIdx+1}/10. ${q.q}`;
-  const b=$("bOpts");b.innerHTML="";
-  q.options.forEach((o,i)=>{
-    const bt=document.createElement("button");bt.className="obtn";bt.innerHTML=`<span class="okey">${String.fromCharCode(65+i)}</span><span>${o}</span>`;
-    bt.onclick=async()=>{
-      if(i===q.answer){bt.classList.add("correct");bMyScore+=10}else bt.classList.add("wrong");
-      await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getP(),score:bMyScore})});
-      setTimeout(()=>{bIdx++;renderBattleQ()},700);
-    };
-    b.appendChild(bt);
-  });
-}
-async function pollBattle(){
-  try{
-    const r=await fetch(`${FB}/battles/${bRoom}/players.json?t=${Date.now()}`),d=await r.json();
-    if(!d)return;const txt=Object.values(d).map(p=>`${p.name}: ${p.score}`).join(" | ");
-    $("bScores").innerText=txt||`You: ${bMyScore}`;
-  }catch(e){}
-}
-function leaveBattle(){clearInterval(bPoll);$("bArena").style.display="none";$("bLobby").style.display="block"}
-function shareBattleWA(){window.location.href=`https://wa.me/?text=Target Class 10th 1v1 Battle Challenge!%0AMera Room Code hai: *${bRoom}*%0AApp kholo → Games → ⚔️ 1v1 → Join par ye code daalo!`}
-
-
-function toggleDrawer(show){$("menuDrawer").style.display=show?"block":"none"}
-const CBSE_SYLLABUS={
-  "Maths":[
-    "1. Real Numbers","2. Polynomials","3. Pair of Linear Equations in Two Variables","4. Quadratic Equations",
-    "5. Arithmetic Progressions","6. Triangles","7. Coordinate Geometry","8. Introduction to Trigonometry",
-    "9. Some Applications of Trigonometry","10. Circles","11. Areas Related to Circles",
-    "12. Surface Areas and Volumes","13. Statistics","14. Probability"
-  ],
-  "Science (Physics, Chem, Bio)":[
-    "1. Chemical Reactions and Equations","2. Acids, Bases and Salts","3. Metals and Non-metals",
-    "4. Carbon and its Compounds","5. Life Processes","6. Control and Coordination",
-    "7. How do Organisms Reproduce?","8. Heredity","9. Light - Reflection and Refraction",
-    "10. The Human Eye and the Colourful World","11. Electricity",
-    "12. Magnetic Effects of Electric Current","13. Our Environment"
-  ],
-  "Social Science (SST)":[
-    "His 1. The Rise of Nationalism in Europe","His 2. Nationalism in India","His 3. The Making of a Global World",
-    "His 4. Print Culture and the Modern World","Geo 1. Resources and Development","Geo 2. Forest and Wildlife Resources",
-    "Geo 3. Water Resources","Geo 4. Agriculture","Geo 5. Minerals and Energy Resources",
-    "Geo 6. Manufacturing Industries","Geo 7. Lifelines of National Economy","Civ 1. Power Sharing",
-    "Civ 2. Federalism","Civ 3. Gender, Religion and Caste","Civ 4. Political Parties","Civ 5. Outcomes of Democracy",
-    "Eco 1. Development","Eco 2. Sectors of the Indian Economy","Eco 3. Money and Credit","Eco 4. Globalisation & Indian Economy"
-  ],
-  "English (First Flight & Footprints)":[
-    "1. A Letter to God","2. Nelson Mandela: Long Walk to Freedom","3. Two Stories about Flying",
-    "4. From the Diary of Anne Frank","5. Glimpses of India","6. Mijbil the Otter","7. Madam Rides the Bus",
-    "8. The Sermon at Benares","9. The Proposal","10. Grammar (Tenses, Modals, Reported Speech, Determiners)"
-  ],
-  "Hindi (क्षितिज व कृतिका)":[
-    "1. सूरदास के पद","2. राम-लक्ष्मण-परशुराम संवाद","3. आत्मकथ्य व उत्साह/अट नहीं रही है",
-    "4. नेताजी का चश्मा व बालगोबिन भगत","5. लखनवी अंदाज़ व एक कहानी यह भी",
-    "6. माता का आँचल व साना-साना हाथ जोड़ि","7. हिंदी व्याकरण (वाक्य भेद, वाच्य, पद परिचय, अलंकार)"
-  ]
-};
-let openSubj="Maths";
-function renderTracker(){
-  const target=new Date((cfg.exam_date||"2027-02-15")+"T00:00:00+05:30").getTime();
-  const diffMs=Math.max(0,target-Date.now());
-  const days=Math.floor(diffMs/864e5),hrs=Math.floor((diffMs%864e5)/36e5);
-  $("trkCountdown").innerText=`⏳ Board Exams: ${days} Days, ${hrs} Hours bache hain!`;
-  const doneMap=JSON.parse(localStorage.getItem("sc_tracker_v1")||"{}");
-  let totalCh=0,doneCh=0;
-  Object.entries(CBSE_SYLLABUS).forEach(([sub,chs])=>{
-    totalCh+=chs.length;
-    chs.forEach((_,idx)=>{if(doneMap[sub+"_"+idx])doneCh++});
-  });
-  const remTotal=totalCh-doneCh;
-  const pctTotal=Math.round((doneCh/totalCh)*100);
-  $("trkTotalPct").innerText=`${pctTotal}% Done`;
-  $("trkSummary").innerText=`Total: ${doneCh}/${totalCh} Chapters poore • ${remTotal} Chapters baaki`;
-  const box=$("trkSubjects");box.innerHTML="";
-  Object.entries(CBSE_SYLLABUS).forEach(([sub,chs])=>{
-    let sDone=0;chs.forEach((_,idx)=>{if(doneMap[sub+"_"+idx])sDone++});
-    const sRem=chs.length-sDone;
-    const daysPerCh=sRem>0?Math.max(0.5,(days/Math.max(1,remTotal)).toFixed(1)):0;
-    const sc=document.createElement("div");sc.className="subj-card";
-    const isOpen=(openSubj===sub);
-    sc.innerHTML=`<div class="subj-head" style="cursor:pointer" onclick="openSubj=(openSubj==='${sub}'?'':'${sub}');renderTracker()"><span>${isOpen?"🔽":"▶️"} ${sub}</span><span style="color:var(--cyan);font-size:12px">${sDone}/${chs.length} (${sRem} baaki)</span></div><div style="font-size:11.5px;color:var(--mut);margin-bottom:6px">${sRem>0?`⏱️ Har chapter ke liye ~${daysPerCh} din ka time hai`:"🎉 Is subject ka poora syllabus complete!"}</div><div class="pwrap" style="margin-bottom:4px;height:6px"><div class="pfill" style="width:${Math.round((sDone/chs.length)*100)}%"></div></div>`;
-    if(isOpen){
-      chs.forEach((ch,idx)=>{
-        const k=sub+"_"+idx,isDone=!!doneMap[k];
-        const row=document.createElement("div");row.className="ch-item"+(isDone?" done":"");
-        row.innerHTML=`<span>${isDone?"✅":"⬜"}</span><span>${ch}</span>`;
-        row.onclick=()=>{doneMap[k]=!doneMap[k];localStorage.setItem("sc_tracker_v1",JSON.stringify(doneMap));if(doneMap[k])addXP(15);renderTracker()};
-        sc.appendChild(row);
-      });
-    }
-    box.appendChild(sc);
-  });
-}
-
-updXPBadge();
-updExamCountdown();
+  localStorage.setItem("xp_pts",xp);updXPBadge();
 }
 function markDailyStreak(){
   const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
@@ -945,9 +842,278 @@ function renderMistakes(){
 }
 function clearMistakes(){localStorage.removeItem("mistakes_v1");renderMistakes()}
 
+function toggleDrawer(show){$("menuDrawer").style.display=show?"block":"none"}
+const CBSE_SYLLABUS={
+  "Maths":[
+    "1. Real Numbers","2. Polynomials","3. Pair of Linear Equations in Two Variables","4. Quadratic Equations",
+    "5. Arithmetic Progressions","6. Triangles","7. Coordinate Geometry","8. Introduction to Trigonometry",
+    "9. Some Applications of Trigonometry","10. Circles","11. Areas Related to Circles",
+    "12. Surface Areas and Volumes","13. Statistics","14. Probability"
+  ],
+  "Science (Physics, Chem, Bio)":[
+    "1. Chemical Reactions and Equations","2. Acids, Bases and Salts","3. Metals and Non-metals",
+    "4. Carbon and its Compounds","5. Life Processes","6. Control and Coordination",
+    "7. How do Organisms Reproduce?","8. Heredity","9. Light - Reflection and Refraction",
+    "10. The Human Eye and the Colourful World","11. Electricity",
+    "12. Magnetic Effects of Electric Current","13. Our Environment"
+  ],
+  "Social Science (SST)":[
+    "His 1. The Rise of Nationalism in Europe","His 2. Nationalism in India","His 3. The Making of a Global World",
+    "His 4. Print Culture and the Modern World","Geo 1. Resources and Development","Geo 2. Forest and Wildlife Resources",
+    "Geo 3. Water Resources","Geo 4. Agriculture","Geo 5. Minerals and Energy Resources",
+    "Geo 6. Manufacturing Industries","Geo 7. Lifelines of National Economy","Civ 1. Power Sharing",
+    "Civ 2. Federalism","Civ 3. Gender, Religion and Caste","Civ 4. Political Parties","Civ 5. Outcomes of Democracy",
+    "Eco 1. Development","Eco 2. Sectors of the Indian Economy","Eco 3. Money and Credit","Eco 4. Globalisation & Indian Economy"
+  ],
+  "English (First Flight & Footprints)":[
+    "1. A Letter to God","2. Nelson Mandela: Long Walk to Freedom","3. Two Stories about Flying",
+    "4. From the Diary of Anne Frank","5. Glimpses of India","6. Mijbil the Otter","7. Madam Rides the Bus",
+    "8. The Sermon at Benares","9. The Proposal","10. Grammar (Tenses, Modals, Reported Speech, Determiners)"
+  ],
+  "Hindi (क्षितिज व कृतिका)":[
+    "1. सूरदास के पद","2. राम-लक्ष्मण-परशुराम संवाद","3. आत्मकथ्य व उत्साह/अट नहीं रही है",
+    "4. नेताजी का चश्मा व बालगोबिन भगत","5. लखनवी अंदाज़ व एक कहानी यह भी",
+    "6. माता का आँचल व साना-साना हाथ जोड़ि","7. हिंदी व्याकरण (वाक्य भेद, वाच्य, पद परिचय, अलंकार)"
+  ]
+};
+let openSubj="Maths";
+function renderTracker(){
+  const target=new Date((cfg.exam_date||"2027-02-15")+"T00:00:00+05:30").getTime();
+  const diffMs=Math.max(0,target-Date.now());
+  const days=Math.floor(diffMs/864e5),hrs=Math.floor((diffMs%864e5)/36e5);
+  $("trkCountdown").innerText=`⏳ Board Exams: ${days} Days, ${hrs} Hours bache hain!`;
+  const doneMap=JSON.parse(localStorage.getItem("sc_tracker_v1")||"{}");
+  let totalCh=0,doneCh=0;
+  Object.entries(CBSE_SYLLABUS).forEach(([sub,chs])=>{
+    totalCh+=chs.length;
+    chs.forEach((_,idx)=>{if(doneMap[sub+"_"+idx])doneCh++});
+  });
+  const remTotal=totalCh-doneCh;
+  const pctTotal=Math.round((doneCh/totalCh)*100);
+  $("trkTotalPct").innerText=`${pctTotal}% Done`;
+  $("trkSummary").innerText=`Total: ${doneCh}/${totalCh} Chapters poore • ${remTotal} Chapters baaki`;
+  const box=$("trkSubjects");box.innerHTML="";
+  Object.entries(CBSE_SYLLABUS).forEach(([sub,chs])=>{
+    let sDone=0;chs.forEach((_,idx)=>{if(doneMap[sub+"_"+idx])sDone++});
+    const sRem=chs.length-sDone;
+    const daysPerCh=sRem>0?Math.max(0.5,(days/Math.max(1,remTotal)).toFixed(1)):0;
+    const sc=document.createElement("div");sc.className="subj-card";
+    const isOpen=(openSubj===sub);
+    sc.innerHTML=`<div class="subj-head" style="cursor:pointer" onclick="openSubj=(openSubj==='${sub}'?'':'${sub}');renderTracker()"><span>${isOpen?"🔽":"▶️"} ${sub}</span><span style="color:var(--cyan);font-size:12px">${sDone}/${chs.length} (${sRem} baaki)</span></div><div style="font-size:11.5px;color:var(--mut);margin-bottom:6px">${sRem>0?`⏱️ Har chapter ke liye ~${daysPerCh} din ka time hai`:"🎉 Is subject ka poora syllabus complete!"}</div><div class="pwrap" style="margin-bottom:4px;height:6px"><div class="pfill" style="width:${Math.round((sDone/chs.length)*100)}%"></div></div>`;
+    if(isOpen){
+      chs.forEach((ch,idx)=>{
+        const k=sub+"_"+idx,isDone=!!doneMap[k];
+        const row=document.createElement("div");row.className="ch-item"+(isDone?" done":"");
+        row.innerHTML=`<span>${isDone?"✅":"⬜"}</span><span>${ch}</span>`;
+        row.onclick=()=>{doneMap[k]=!doneMap[k];localStorage.setItem("sc_tracker_v1",JSON.stringify(doneMap));if(doneMap[k])addXP(15);renderTracker()};
+        sc.appendChild(row);
+      });
+    }
+    box.appendChild(sc);
+  });
+}
+
+
+
+function updExamCountdown(){
+  const target=new Date((cfg.exam_date||"2027-02-15")+"T00:00:00+05:30").getTime();
+  const days=Math.max(0,Math.ceil((target-Date.now())/864e5));
+  $("examBadge").innerText=`⏳ Boards: ${days}d`;
+}
+function speakCurrentQ(){
+  if(!("speechSynthesis"in window))return;
+  window.speechSynthesis.cancel();
+  const q=qd.sets[sIdx]?.questions[qIdx];if(!q)return;
+  let txt=q.q+". Options: "+q.options.map((o,i)=>`Option ${String.fromCharCode(65+i)}: ${o}`).join(". ");
+  if(ans[sIdx][qIdx]!==null&&q.explanation)txt+=". Explanation: "+q.explanation;
+  const u=new SpeechSynthesisUtterance(txt);
+  u.lang=/[\u0900-\u097F]/.test(q.q)?"hi-IN":"en-IN";
+  window.speechSynthesis.speak(u);
+}
+function toggleHint(){
+  const hb=$("hintBox"),q=qd.sets[sIdx]?.questions[qIdx];if(!q)return;
+  if(hb.style.display==="block"){hb.style.display="none";return}
+  hb.style.display="block";
+  hb.innerHTML=`<b>💡 Simple Hinglish Hint:</b> Yeh sawal <b>${qd.chapter||qd.subject}</b> se hai. ${q.explanation?("Concept yaad rakho: "+q.explanation.split(".")[0]+"."):"Options ko eliminate karke best NCERT concept chuno!"}`;
+}
+const DAILY_GOALS=["1 Daily Quiz Set Complete Karna","5 Formula Flashcards Revise Karna","15 Min Focus Timer Chalana","1 Dost ke Saath 1v1 Battle"];
+function renderGoals(){
+  const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
+  const saved=JSON.parse(localStorage.getItem("goals_"+today)||"[false,false,false,false]");
+  const box=$("goalsList");box.innerHTML="";
+  let cnt=0;
+  DAILY_GOALS.forEach((g,i)=>{
+    if(saved[i])cnt++;
+    const d=document.createElement("div");d.className="goal-row"+(saved[i]?" done":"");
+    d.innerHTML=`<span>${saved[i]?"✅":"⬜"}</span><span>${g}</span>`;
+    d.onclick=()=>{saved[i]=!saved[i];localStorage.setItem("goals_"+today,JSON.stringify(saved));if(saved[i])addXP(10);renderGoals()};
+    box.appendChild(d);
+  });
+  $("goalProg").innerText=`${cnt} / ${DAILY_GOALS.length}`;
+}
+let toastTimer=null;
+function showToast(msg){const t=$("toast");t.innerText=msg;t.style.display="block";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.style.display="none",2800)}
+let bRoom="",bQs=[],bIdx=0,bMyScore=0,bPoll=null;
+async function createBattle(){
+  let all=[...(qd.sets[0]?.questions||[]),...(qd.sets[1]?.questions||[])];
+  if(!all.length){const c=localStorage.getItem("cq");if(c){const parsed=JSON.parse(c);all=[...(parsed.sets[0]?.questions||[]),...(parsed.sets[1]?.questions||[])]}}
+  if(!all.length){showToast("Pehle Quiz load hone do (Internet check karo)!");return}
+  showToast("Creating Battle Room...");
+  bQs=[...all].sort(()=>Math.random()-.5).slice(0,Math.min(10,all.length));
+  bRoom=String(Math.floor(1000+Math.random()*9000));
+  bIdx=0;bMyScore=0;
+  try{
+    const res=await fetch(`${FB}/battles/${bRoom}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({qs:bQs,players:{[getUID()]:{name:getAvatar()+" "+getP(),score:0}},ts:Date.now()})});
+    if(!res.ok)throw new Error("DB error");
+    startBattleArena();
+    showToast("Room #"+bRoom+" Ready! Share code with friends.");
+  }catch(e){showToast("Internet error! Room create nahi ho paya.")}
+}
+async function joinBattle(){
+  const code=$("bCodeInp").value.trim();
+  if(code.length!==4){showToast("4-digit Room Code daalo!");return}
+  showToast("Joining Room #"+code+"...");
+  try{
+    const r=await fetch(`${FB}/battles/${code}.json?t=${Date.now()}`),d=await r.json();
+    if(!d||!d.qs){showToast("Room #"+code+" nahi mila!");return}
+    bRoom=code;bQs=d.qs;bIdx=0;bMyScore=0;
+    await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getAvatar()+" "+getP(),score:0})});
+    startBattleArena();
+  }catch(e){showToast("Network error! Join nahi ho paya.")}
+}
+function startBattleArena(){
+  $("bLobby").style.display="none";$("bArena").style.display="block";$("bRoomLbl").innerText="Room: #"+bRoom;
+  renderBattleQ();clearInterval(bPoll);bPoll=setInterval(pollBattle,2000);pollBattle();
+}
+function renderBattleQ(){
+  if(bIdx>=bQs.length){$("bQText").innerText=`Battle Over! Tumhara Score: ${bMyScore}/100`;$("bOpts").innerHTML="";addXP(bMyScore);return}
+  const q=bQs[bIdx];$("bQText").innerText=`${bIdx+1}/10. ${q.q}`;
+  const b=$("bOpts");b.innerHTML="";
+  q.options.forEach((o,i)=>{
+    const bt=document.createElement("button");bt.className="obtn";bt.innerHTML=`<span class="okey">${String.fromCharCode(65+i)}</span><span>${o}</span>`;
+    bt.onclick=async()=>{
+      if(i===q.answer){bt.classList.add("correct");bMyScore+=10}else bt.classList.add("wrong");
+      await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getAvatar()+" "+getP(),score:bMyScore})});
+      setTimeout(()=>{bIdx++;renderBattleQ()},700);
+    };
+    b.appendChild(bt);
+  });
+}
+async function pollBattle(){
+  try{
+    const r=await fetch(`${FB}/battles/${bRoom}/players.json?t=${Date.now()}`),d=await r.json();
+    if(!d)return;const txt=Object.values(d).map(p=>`${p.name}: ${p.score}`).join(" | ");
+    $("bScores").innerText=txt||`You: ${bMyScore}`;
+  }catch(e){}
+}
+function leaveBattle(){clearInterval(bPoll);$("bArena").style.display="none";$("bLobby").style.display="block"}
+function shareBattleWA(){window.location.href=`https://wa.me/?text=Target Class 10th 1v1 Battle Challenge!%0AMera Room Code hai: *${bRoom}*%0AApp kholo → Games → ⚔️ 1v1 → Join par ye code daalo!`}
+
+const AVATARS=["😎","🦁","🚀","🎓","⚡","🦊","🐼","👑","🎯","🔥"];
+function getAvatar(){return localStorage.getItem("player_avatar")||"😎"}
+function renderAvPicker(){
+  const cur=getAvatar(),box=$("avPicker");box.innerHTML="";
+  AVATARS.forEach(a=>{
+    const b=document.createElement("button");b.className="avbtn"+(a===cur?" sel":"");b.innerText=a;
+    b.onclick=()=>{localStorage.setItem("player_avatar",a);renderAvPicker()};box.appendChild(b);
+  });
+}
+function addCoins(c){if(!c)return;localStorage.setItem("coins_pts",(+localStorage.getItem("coins_pts")||0)+c);updCoinsBadge()}
+function updCoinsBadge(){
+  const c=+localStorage.getItem("coins_pts")||0;
+  const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
+  const claimed=localStorage.getItem("reward_day")===today;
+  $("coinBadge").innerText=claimed?`🪙 ${c}`:`🪙 ${c} | 🎁 Claim`;
+}
+function claimDailyReward(){
+  const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
+  if(localStorage.getItem("reward_day")===today){showToast("Aaj ka Daily Reward already mil chuka hai!");return}
+  localStorage.setItem("reward_day",today);addCoins(50);addXP(25);
+  showToast("🎁 Claimed +50 Coins & +25 XP!");
+}
+function recordQuizStats(subj,chap,right,total){
+  const hist=JSON.parse(localStorage.getItem("quiz_hist_v1")||"[]");
+  hist.unshift({date:new Date(Date.now()+198e5).toISOString().slice(0,10),subj,chap,right,total});
+  localStorage.setItem("quiz_hist_v1",JSON.stringify(hist.slice(0,25)));
+  syncWeeklyXP(right*10);
+}
+function getWeekKey(){
+  const d=new Date(Date.now()+198e5);const oneJan=new Date(d.getUTCFullYear(),0,1);
+  return d.getUTCFullYear()+"-W"+Math.ceil((((d-oneJan)/864e5)+oneJan.getUTCDay()+1)/7);
+}
+async function syncWeeklyXP(addPts){
+  const wk=getWeekKey(),cur=(+localStorage.getItem("wk_xp_"+wk)||0)+addPts;
+  localStorage.setItem("wk_xp_"+wk,cur);
+  try{await fetch(`${FB}/weekly/${wk}/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getAvatar()+" "+getP(),xp:cur})})}catch(e){}
+}
+async function loadWeekly(){
+  const tb=$("wkBody");tb.innerHTML="<tr><td colspan='3'>Loading...</td></tr>";
+  try{
+    const r=await fetch(`${FB}/weekly/${getWeekKey()}.json?t=${Date.now()}`),d=await r.json();
+    const arr=d?Object.values(d).sort((a,b)=>b.xp-a.xp):[];
+    tb.innerHTML=arr.length?arr.slice(0,25).map((e,i)=>`<tr><td><b>${i===0?"🥇 ":i===1?"🥈 ":i===2?"🥉 ":""}#${i+1}</b></td><td>${e.name}</td><td>${e.xp} XP</td></tr>`).join(""):"<tr><td colspan='3'>Is hafte abhi koi entry nahi hai!</td></tr>";
+  }catch(e){tb.innerHTML="<tr><td colspan='3'>Offline</td></tr>"}
+}
+function renderDashboard(){
+  const hist=JSON.parse(localStorage.getItem("quiz_hist_v1")||"[]");
+  let totR=0,totQ=0;const subMap={},chapMap={};
+  hist.forEach(h=>{
+    totR+=h.right;totQ+=h.total;
+    if(!subMap[h.subj])subMap[h.subj]={r:0,q:0};subMap[h.subj].r+=h.right;subMap[h.subj].q+=h.total;
+    if(!chapMap[h.chap])chapMap[h.chap]={r:0,q:0};chapMap[h.chap].r+=h.right;chapMap[h.chap].q+=h.total;
+  });
+  const acc=totQ?Math.round((totR/totQ)*100):0;
+  $("dAcc").innerText=acc+"%";$("dQuizzes").innerText=hist.length;$("dCoins").innerText=+localStorage.getItem("coins_pts")||0;
+  const xp=+localStorage.getItem("xp_pts")||0;
+  $("dashRank").innerText=xp>=700?"Board Topper 🏆":xp>=300?"Pro":xp>=100?"Scholar":"Rookie";
+  $("dSubjList").innerHTML=Object.keys(subMap).length?Object.entries(subMap).map(([s,v])=>`<div>${s}: <b>${Math.round((v.r/v.q)*100)}%</b> (${v.r}/${v.q})</div>`).join(""):"Abhi koi quiz nahi khela.";
+  const weaks=Object.entries(chapMap).filter(([,v])=>(v.r/v.q)<0.6);
+  $("dWeakList").innerHTML=weaks.length?weaks.map(([c,v])=>`<div>• ${c} (${Math.round((v.r/v.q)*100)}%)</div>`).join(""):"Koi weak chapter nahi! Badhiya!";
+  const st=+localStorage.getItem("streak_cnt")||0,b3d=+localStorage.getItem("b3d")||0;
+  const badges=[
+    ["🎯 First Quiz",hist.length>=1],["🔥 3-Day Streak",st>=3],["💯 80%+ Accuracy",acc>=80&&hist.length>=1],
+    ["🚀 3D Ace (50+)",b3d>=50],["🪙 Rich (100+)",(+localStorage.getItem("coins_pts")||0)>=100],["🏆 Board Pro (300 XP)",xp>=300]
+  ];
+  $("dBadges").innerHTML=badges.map(([n,on])=>`<div class="bdg ${on?"on":""}">${n}</div>`).join("");
+  $("dHistory").innerHTML=hist.slice(0,8).map(h=>`<div>• ${h.date} | ${h.subj}: <b>${h.right}/${h.total}</b></div>`).join("")||"No history yet.";
+}
+const DEF_TT=[["06:30 AM","Science Revision (1 Ch)"],["04:30 PM","Maths Practice (20 Qs)"],["07:00 PM","SST / English Reading"],["08:30 PM","Target Class 10th Live Quiz"]];
+function renderPlanner(){
+  const tt=JSON.parse(localStorage.getItem("sc_tt_v1")||"null")||DEF_TT;
+  const box=$("ttList");box.innerHTML="";
+  tt.forEach((row,i)=>{
+    const d=document.createElement("div");d.className="tt-row";
+    d.innerHTML=`<b style="color:var(--cyan);min-width:74px">${row[0]}</b><span style="flex:1">${row[1]}</span><button class="cdel" onclick="delTT(${i})">🗑️</button>`;
+    box.appendChild(d);
+  });
+}
+function addTTItem(){
+  const tm=$("ttTimeInp").value.trim(),tk=$("ttTaskInp").value.trim();
+  if(!tm||!tk){showToast("Time aur Subject dono likho!");return}
+  $("ttTimeInp").value="";$("ttTaskInp").value="";
+  const tt=JSON.parse(localStorage.getItem("sc_tt_v1")||"null")||[...DEF_TT];
+  tt.push([tm,tk]);localStorage.setItem("sc_tt_v1",JSON.stringify(tt));renderPlanner();showToast("Timetable updated!");
+}
+function delTT(i){
+  const tt=JSON.parse(localStorage.getItem("sc_tt_v1")||"null")||[...DEF_TT];
+  tt.splice(i,1);localStorage.setItem("sc_tt_v1",JSON.stringify(tt));renderPlanner();
+}
+async function blockOrReport(uid,name,text){
+  showToast(`${name} blocked & reported!`);
+  const blk=JSON.parse(localStorage.getItem("blocked_uids")||"[]");
+  if(!blk.includes(uid))blk.push(uid);localStorage.setItem("blocked_uids",JSON.stringify(blk));
+  try{await fetch(`${FB}/reports.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({reported:name,text,by:getP(),ts:Date.now()})})}catch(e){}
+  loadChat();
+}
+
+
 updXPBadge();
+updExamCountdown();
+updCoinsBadge();
+updCoinsBadge();
 trackUser();
 loadAll();
 </script>
+<div id="toast"></div>
 </body>
 </html>
