@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Target Class 10th</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -65,7 +68,7 @@
     .cmeta{font-size:10.5px;opacity:.8;margin-bottom:3px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px}
     .cdel{background:none;border:none;color:#fecaca;font-size:11px;cursor:pointer;padding:0 2px}
     .crow{display:flex;gap:8px}
-    .crow input{flex:1;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px}
+    .crow input{flex:1;min-width:0;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px}
     .crow button{padding:0 16px;border:none;border-radius:12px;background:linear-gradient(135deg,#22d3ee,#6366f1);color:#fff;font-weight:800;cursor:pointer}
     .tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
     .tbtn{padding:11px 6px;border:1.5px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);border-radius:14px;font-weight:800;font-size:12.5px;color:var(--mut);cursor:pointer;transition:.2s}
@@ -297,10 +300,10 @@
   <div id="plannerSection" style="display:none">
     <div class="card">
       <div class="lbh" style="margin-top:0"><b>📅 Study Timetable</b></div>
-      <div class="crow" style="margin:10px 0">
-        <input id="ttTimeInp" placeholder="Time (e.g. 5:00 PM)" style="max-width:130px" />
-        <input id="ttTaskInp" placeholder="Subject / Task" />
-        <button onclick="addTTItem()">+</button>
+      <div style="display:flex;flex-direction:column;gap:8px;margin:10px 0">
+        <input id="ttTimeInp" placeholder="Time (e.g. 05:00 PM)" style="width:100%;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px" />
+        <input id="ttTaskInp" placeholder="Subject / Task (e.g. Maths Ch 4)" style="width:100%;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px" />
+        <button class="btn bp" style="margin-top:2px" onclick="addTTItem()">+ Add to Timetable</button>
       </div>
       <div id="ttList" style="margin-top:8px"></div>
     </div>
@@ -953,60 +956,103 @@ function renderGoals(){
 }
 let toastTimer=null;
 function showToast(msg){const t=$("toast");t.innerText=msg;t.style.display="block";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.style.display="none",2800)}
-let bRoom="",bQs=[],bIdx=0,bMyScore=0,bPoll=null;
+let bRoom="",bQs=[],bIdx=0,bMyScore=0,bPoll=null,bExpireTimer=null;
+const BATTLE_TTL=5*60*1000;
 async function createBattle(){
   let all=[...(qd.sets[0]?.questions||[]),...(qd.sets[1]?.questions||[])];
   if(!all.length){const c=localStorage.getItem("cq");if(c){const parsed=JSON.parse(c);all=[...(parsed.sets[0]?.questions||[]),...(parsed.sets[1]?.questions||[])]}}
-  if(!all.length){showToast("Pehle Quiz load hone do (Internet check karo)!");return}
+  if(!all.length){showToast("Pehle Quiz load hone do!");return}
   showToast("Creating Battle Room...");
   bQs=[...all].sort(()=>Math.random()-.5).slice(0,Math.min(10,all.length));
   bRoom=String(Math.floor(1000+Math.random()*9000));
   bIdx=0;bMyScore=0;
+  const now=Date.now();
   try{
-    const res=await fetch(`${FB}/battles/${bRoom}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({qs:bQs,players:{[getUID()]:{name:getAvatar()+" "+getP(),score:0}},ts:Date.now()})});
+    const res=await fetch(`${FB}/battles/${bRoom}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({qs:bQs,players:{[getUID()]:{name:getAvatar()+" "+getP(),score:0}},ts:now,lastActivity:now})});
     if(!res.ok)throw new Error("DB error");
     startBattleArena();
-    showToast("Room #"+bRoom+" Ready! Share code with friends.");
+    showToast("Room #"+bRoom+" Ready! (Valid for 5 min)");
   }catch(e){showToast("Internet error! Room create nahi ho paya.")}
 }
 async function joinBattle(){
   const code=$("bCodeInp").value.trim();
   if(code.length!==4){showToast("4-digit Room Code daalo!");return}
-  showToast("Joining Room #"+code+"...");
+  showToast("Checking Room #"+code+"...");
   try{
     const r=await fetch(`${FB}/battles/${code}.json?t=${Date.now()}`),d=await r.json();
     if(!d||!d.qs){showToast("Room #"+code+" nahi mila!");return}
+    const lastAct=d.lastActivity||d.ts||0;
+    if(Date.now()-lastAct>BATTLE_TTL){
+      await fetch(`${FB}/battles/${code}.json`,{method:"DELETE"}).catch(()=>{});
+      showToast("Room #"+code+" expire ho chuka hai!");return;
+    }
     bRoom=code;bQs=d.qs;bIdx=0;bMyScore=0;
+    await fetch(`${FB}/battles/${bRoom}/lastActivity.json`,{method:"PUT",body:JSON.stringify(Date.now())});
     await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getAvatar()+" "+getP(),score:0})});
     startBattleArena();
   }catch(e){showToast("Network error! Join nahi ho paya.")}
 }
 function startBattleArena(){
   $("bLobby").style.display="none";$("bArena").style.display="block";$("bRoomLbl").innerText="Room: #"+bRoom;
-  renderBattleQ();clearInterval(bPoll);bPoll=setInterval(pollBattle,2000);pollBattle();
+  renderBattleQ();clearInterval(bPoll);bPoll=setInterval(pollBattle,2500);pollBattle();
+  clearTimeout(bExpireTimer);
+  bExpireTimer=setTimeout(()=>expireAndExitBattle("5 min ho gaye — Battle Room band ho gaya!"),BATTLE_TTL);
 }
 function renderBattleQ(){
-  if(bIdx>=bQs.length){$("bQText").innerText=`Battle Over! Tumhara Score: ${bMyScore}/100`;$("bOpts").innerHTML="";addXP(bMyScore);return}
-  const q=bQs[bIdx];$("bQText").innerText=`${bIdx+1}/10. ${q.q}`;
+  if(bIdx>=bQs.length){
+    $("bQText").innerText=`Battle Over! Tumhara Score: ${bMyScore}/${bQs.length*10} (5 min mein room khud band ho jayega)`;
+    $("bOpts").innerHTML="";addXP(bMyScore);
+    clearTimeout(bExpireTimer);
+    bExpireTimer=setTimeout(()=>expireAndExitBattle("Battle complete! Room band ho gaya."),BATTLE_TTL);
+    return;
+  }
+  const q=bQs[bIdx];$("bQText").innerText=`${bIdx+1}/${bQs.length}. ${q.q}`;
   const b=$("bOpts");b.innerHTML="";
   q.options.forEach((o,i)=>{
     const bt=document.createElement("button");bt.className="obtn";bt.innerHTML=`<span class="okey">${String.fromCharCode(65+i)}</span><span>${o}</span>`;
     bt.onclick=async()=>{
       if(i===q.answer){bt.classList.add("correct");bMyScore+=10}else bt.classList.add("wrong");
-      await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getAvatar()+" "+getP(),score:bMyScore})});
+      const now=Date.now();
+      clearTimeout(bExpireTimer);
+      bExpireTimer=setTimeout(()=>expireAndExitBattle("5 min inactive — Battle Room band ho gaya!"),BATTLE_TTL);
+      await fetch(`${FB}/battles/${bRoom}/lastActivity.json`,{method:"PUT",body:JSON.stringify(now)}).catch(()=>{});
+      await fetch(`${FB}/battles/${bRoom}/players/${getUID()}.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:getAvatar()+" "+getP(),score:bMyScore})}).catch(()=>{});
       setTimeout(()=>{bIdx++;renderBattleQ()},700);
     };
     b.appendChild(bt);
   });
 }
 async function pollBattle(){
+  if(!bRoom)return;
   try{
-    const r=await fetch(`${FB}/battles/${bRoom}/players.json?t=${Date.now()}`),d=await r.json();
-    if(!d)return;const txt=Object.values(d).map(p=>`${p.name}: ${p.score}`).join(" | ");
-    $("bScores").innerText=txt||`You: ${bMyScore}`;
+    const r=await fetch(`${FB}/battles/${bRoom}.json?t=${Date.now()}`),d=await r.json();
+    if(!d){leaveBattle(false);showToast("Battle Room band ho chuka hai.");return}
+    const lastAct=d.lastActivity||d.ts||0;
+    if(Date.now()-lastAct>BATTLE_TTL){expireAndExitBattle("5 min inactive — Room expire ho gaya!");return}
+    if(d.players){
+      const txt=Object.values(d.players).map(p=>`${p.name}: ${p.score}`).join(" | ");
+      $("bScores").innerText=txt||`You: ${bMyScore}`;
+    }
   }catch(e){}
 }
-function leaveBattle(){clearInterval(bPoll);$("bArena").style.display="none";$("bLobby").style.display="block"}
+async function expireAndExitBattle(msg){
+  const room=bRoom;
+  leaveBattle(false);
+  if(room){try{await fetch(`${FB}/battles/${room}.json`,{method:"DELETE"})}catch(e){}}
+  if(msg)showToast(msg);
+}
+async function leaveBattle(deleteIfEmpty=true){
+  clearInterval(bPoll);clearTimeout(bExpireTimer);
+  const room=bRoom;bRoom="";$("bCodeInp").value="";
+  $("bArena").style.display="none";$("bLobby").style.display="block";
+  if(deleteIfEmpty&&room){
+    try{
+      await fetch(`${FB}/battles/${room}/players/${getUID()}.json`,{method:"DELETE"});
+      const r=await fetch(`${FB}/battles/${room}/players.json`),p=await r.json();
+      if(!p||Object.keys(p).length===0)await fetch(`${FB}/battles/${room}.json`,{method:"DELETE"});
+    }catch(e){}
+  }
+}
 function shareBattleWA(){window.location.href=`https://wa.me/?text=Target Class 10th 1v1 Battle Challenge!%0AMera Room Code hai: *${bRoom}*%0AApp kholo → Games → ⚔️ 1v1 → Join par ye code daalo!`}
 
 const AVATARS=["😎","🦁","🚀","🎓","⚡","🦊","🐼","👑","🎯","🔥"];
