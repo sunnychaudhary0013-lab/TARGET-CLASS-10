@@ -203,22 +203,25 @@
   <div style="font-size:22px;font-weight:900;background:linear-gradient(90deg,#fff,#fde047);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Target Class 10th</div>
   <div style="font-size:12px;color:var(--cyan);font-weight:700">Board Prep • AI Doubt Solver • Live Quiz</div>
 </div>
-<header>
-  <div class="dev-tag">Developed by Sunny 😎 Chaudhary</div>
+<header style="padding:11px 14px 12px">
   <div class="htop">
     <div class="bwrap">
       <button class="hamb" onclick="toggleDrawer(true)">☰</button>
-      <img class="bimg" src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" alt="Logo" onerror="this.style.display='none'" />
-      <div class="title" id="appTitle">Target Class 10th</div>
+      <img class="bimg" style="width:38px;height:38px" src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" alt="Logo" onerror="this.style.display='none'" />
+      <div class="title" id="appTitle" style="font-size:18px;cursor:pointer" onclick="tapSecretAdmin()">Target Class 10th</div>
     </div>
-    <div><button class="ibtn" onclick="refreshQuiz()">Refresh</button> <button class="ibtn" onclick="openSettings()">Name</button></div>
+    <div style="display:flex;gap:6px">
+      <button class="ibtn" onclick="refreshQuiz()" title="Refresh">🔄</button>
+      <button class="ibtn" onclick="openSettings()" title="Edit Name">✏️</button>
+    </div>
   </div>
-  <div class="cbanner"><small id="subjectBadge">Today's Subject</small><b id="chapterBadge">Loading today's chapter...</b></div>
-  <div class="notice" id="noticeBar">📢 Sunny's Tip: Roz 8:30 PM Live Quiz zaroor join karein!</div>
-  <div class="mrow"><span class="badge ldot" id="liveBadge" style="display:none">LIVE</span><span class="badge" id="dateBadge">Today</span><span class="badge" id="playerBadge">Student</span><span class="badge" id="xpBadge" style="border-color:var(--gold);color:var(--gold)">🔥 0d | ⭐ Rookie</span><span class="badge" id="examBadge" style="border-color:var(--cyan);color:var(--cyan)">⏳ Boards: --d</span><span class="badge" id="coinBadge" style="border-color:var(--pink);color:var(--pink);cursor:pointer" onclick="claimDailyReward()">🪙 0 | 🎁 Claim</span></div>
-  <div class="xp-bar-wrap">
-    <div class="xp-bar-track"><div class="xp-bar-fill" id="hdrXpFill"></div></div>
-    <span class="xp-bar-lbl" id="hdrXpLbl">Rookie • 0 XP</span>
+  <div class="mrow" style="margin-top:8px;gap:6px">
+    <span class="badge ldot" id="liveBadge" style="display:none">LIVE</span>
+    <span class="badge" id="dateBadge">Today</span>
+    <span class="badge" id="xpBadge" style="border-color:var(--gold);color:var(--gold)">🔥 0d | 0 XP</span>
+    <span class="badge" id="examBadge" style="border-color:var(--cyan);color:var(--cyan)">⏳ --d</span>
+    <span class="badge" id="coinBadge" style="border-color:var(--pink);color:var(--pink);cursor:pointer" onclick="claimDailyReward()">🪙 0</span>
+    <span class="badge" id="playerBadge" style="display:none">Student</span>
   </div>
 </header>
 <div class="drawer" id="menuDrawer" onclick="if(event.target===this)toggleDrawer(false)">
@@ -234,7 +237,7 @@
     <button class="ditem" onclick="toggleDrawer(false);switchMode('planner')">📅 Study Timetable</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('dash')">📈 Personal Dashboard</button>
     <button class="ditem" onclick="toggleDrawer(false);openCbseOfficial()">📄 Official CBSE PYQs ↗</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('settings')">⚙️ Settings & Admin</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('settings')">⚙️ Settings</button>
   </div>
 </div>
 <div class="box">
@@ -254,7 +257,7 @@
     <div class="tabs" id="tabsRow" style="display:none"><button class="tbtn active" id="tab0" onclick="manualSwitchSet(0)">Set 1 (25 Qs)</button><button class="tbtn" id="tab1" onclick="manualSwitchSet(1)">Set 2 (25 Qs)</button></div>
     <div class="sbar" id="statusBar" style="display:none"><span id="qCounter">Q 1 / 25</span><span class="tpill" id="qTimer">30s</span><span id="scoreText">Right: 0</span></div>
     <div class="pwrap" id="progressWrap" style="display:none"><div class="pfill" id="progressFill"></div></div>
-    <div class="card rbox" id="waitCard" style="display:none"><h3 id="waitTitle">Live Quiz Starts Soon!</h3><p style="color:var(--mut);margin-top:6px">Sabhi ke phone par ek saath shuru hoga:</p><div class="clk" id="waitClock">00:00:00</div><p style="font-size:13px;color:var(--mut)">Tab tak 🎮 Games (3D Jet!) ya 📸 Gallery enjoy karein!</p></div>
+    <div class="card rbox" id="waitCard" style="display:none"><h3 id="waitTitle">Live Quiz Starts Soon!</h3><p style="color:var(--mut);margin-top:6px">Sabhi ke phone par ek saath shuru hoga:</p><div class="clk" id="waitClock">00:00:00</div><p style="font-size:13px;color:var(--mut)">Tab tak 🤖 Doubt AI ya ❌ Mistake Book dekho!<br><button class="ibtn" style="margin-top:8px" onclick="switchMode('doubt')">🤖 Open Doubt AI</button></p></div>
     <div class="card" id="quizCard" style="display:none"><div class="qtools"><div class="tlabel" id="topicLabel" style="margin-bottom:0">Practice</div><div style="display:flex;gap:6px"><button class="mini-btn" onclick="speakCurrentQ()">🔊 Speak</button><button class="mini-btn" onclick="toggleHint()">💡 Simple Hint</button></div></div><div class="exp" id="hintBox" style="margin-top:0;margin-bottom:12px;border-left-color:var(--gold)"></div><div class="qtxt" id="qText"></div><div class="opts" id="optionsBox"></div><div class="tout" id="timeoutBanner">Time's up! Next question coming...</div><div class="exp" id="expBox"></div></div>
     <div class="card rbox" id="resultCard" style="display:none">
       <h2 id="resultTitle">Set Completed!</h2><div class="sbig" id="finalScore">0 / 25</div>
@@ -265,6 +268,11 @@
       <div class="lbh"><b>Live Online Leaderboard</b><button class="ibtn" onclick="fetchOnlineLeaderboard()">Refresh</button></div>
       <div id="lbStatus" style="font-size:11.5px;color:var(--mut);text-align:left;margin-bottom:6px">Loading...</div>
       <table class="lbt"><thead><tr><th>#</th><th>Name</th><th>R / W</th><th>Time</th></tr></thead><tbody id="lbBody"></tbody></table>
+    </div>
+    <div class="cbanner" style="margin-top:10px">
+      <small id="subjectBadge">Today's Subject</small>
+      <b id="chapterBadge">Loading today's chapter...</b>
+      <div id="noticeBar" style="margin-top:6px;font-size:12px;color:#fef08a">📢 Sunny's Tip: Roz 8:30 PM Live Quiz zaroor join karein!</div>
     </div>
   </div>
   <div id="gameSection" style="display:none">
@@ -475,7 +483,7 @@
   </div>
   <div id="settingsSection" style="display:none">
     <div class="card">
-      <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">⚙️ Personalization & Store</b></div>
+      <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">⚙️ Settings</b></div>
       <div class="tt-row"><span>🌙 Theme Mode</span><button class="ibtn" id="themeBtn" onclick="toggleThemeMode()">Dark</button></div>
       <div class="tt-row"><span>🔔 Daily 8:30 PM Push</span><button class="ibtn" onclick="enableDailyNotif()">Enable</button></div>
       <div class="tt-row"><span>🔠 Font Size</span>
@@ -500,25 +508,7 @@
           <input type="file" id="bkFileInp" accept=".json" style="display:none" onchange="importBackup(this)" />
         </div>
       </div>
-      <div class="lbh" style="margin-top:14px"><b>🛡️ Sunny Admin Panel</b></div>
-      <div style="display:flex;gap:6px;margin-top:8px">
-        <input id="adminPinInp" type="password" placeholder="Enter Admin PIN" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
-        <button class="btn bp" style="margin:0;width:auto;padding:10px 14px" onclick="unlockAdmin()">Unlock</button>
-      </div>
-      <div id="adminBox" style="display:none;margin-top:10px;padding:10px;border-radius:12px;background:rgba(15,23,42,.75);border:1px solid rgba(34,211,238,.3)">
-        <div style="font-size:12.5px;color:var(--cyan);font-weight:800;margin-bottom:6px">📢 Live Announcement (Firebase)</div>
-        <div style="display:flex;gap:6px;margin-bottom:10px">
-          <input id="admAnnInp" placeholder="Type announcement for all students..." style="flex:1;min-width:0;padding:9px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12.5px" />
-          <button class="btn bp" style="margin:0;width:auto;padding:9px 12px;font-size:12px" onclick="postAdminAnn()">Post</button>
-        </div>
-        <div style="display:flex;gap:6px;margin-bottom:8px">
-          <input id="newPinInp" type="password" placeholder="Set New Admin PIN" style="flex:1;min-width:0;padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12px" />
-          <button class="ibtn" style="font-size:12px;padding:8px 10px" onclick="saveNewAdminPin()">Update PIN</button>
-        </div>
-        <button class="ibtn" style="width:100%;margin-bottom:6px" onclick="loadAdminReports()">🚩 View Reported Chat Messages</button>
-        <div id="admReportsList" style="font-size:12px;color:var(--mut);max-height:160px;overflow-y:auto"></div>
-      </div>
-    </div>
+          </div>
   </div>
   <div id="mindmapSection" style="display:none">
     <div class="card">
@@ -688,19 +678,20 @@ async function loadResources(){
   }catch(e){$("resStatus").innerText="Could not load gallery."}
 }
 async function loadAll(){
-  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`);if(r.ok)cfg={...cfg,...(await r.json())};const cqs=parseInt(localStorage.getItem("custom_qsec"),10);if(cqs>=5)cfg.question_seconds=cqs;$("appTitle").innerText=cfg.app_title;if(cfg.announcement)$("noticeBar").innerText="📢 "+cfg.announcement}catch(e){}
-  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/daily_quiz.json?t=${Date.now()}`);if(r.ok){qd=await r.json();localStorage.setItem("cq",JSON.stringify(qd))}}catch(e){const c=localStorage.getItem("cq");if(c)qd=JSON.parse(c)}
+  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/config.json?t=${Date.now()}`,{cache:"no-store"});if(r.ok)cfg={...cfg,...(await r.json())};const cqs=parseInt(localStorage.getItem("custom_qsec"),10);if(cqs>=5)cfg.question_seconds=cqs;$("appTitle").innerText=cfg.app_title;if(cfg.announcement)$("noticeBar").innerText="📢 "+cfg.announcement}catch(e){}
+  try{const r=await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/daily_quiz.json?t=${Date.now()}`,{cache:"no-store"});if(r.ok){qd=await r.json();localStorage.setItem("cq",JSON.stringify(qd))}}catch(e){const c=localStorage.getItem("cq");if(c)qd=JSON.parse(c)}
   ans=qd.sets.map(s=>Array(s.questions.length).fill(null));tTaken=qd.sets.map(s=>Array(s.questions.length).fill(0));sub=[false,false];lastKey="";
-  $("subjectBadge").innerText=qd.subject||"Class 10";$("chapterBadge").innerText=qd.chapter||"Daily Chapter";$("dateBadge").innerText=qd.display_date||"Today";$("playerBadge").innerText=getAvatar()+" "+getP();
+  $("subjectBadge").innerText=qd.subject||"Class 10";$("chapterBadge").innerText=qd.chapter||"Daily Chapter";const _ist=new Date(Date.now()+198e5);const _days=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];const _mons=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];$("dateBadge").innerText=`${String(_ist.getUTCDate()).padStart(2,"0")} ${_mons[_ist.getUTCMonth()]} (${_days[_ist.getUTCDay()]})`;$("playerBadge").innerText=getAvatar()+" "+getP();
   if(!localStorage.getItem("player_name"))openSettings();
   clearInterval(loop);clearTimeout(pTimer);
-  if(cfg.live_mode&&!prac){$("liveBadge").style.display="inline-block";$("tabsRow").style.display="none";tick();loop=setInterval(tick,1000)}else startPracticeMode();
+  if(cfg.live_mode&&!prac){$("liveBadge").style.display="none";$("tabsRow").style.display="none";tick();loop=setInterval(tick,1000)}else startPracticeMode();
 }
 function refreshQuiz(){prac=false;loadAll()}
 function showOnly(id){["waitCard","quizCard","resultCard"].forEach(x=>$(x).style.display=x===id?"block":"none");const q=id==="quizCard";$("statusBar").style.display=q?"flex":"none";$("progressWrap").style.display=q?"block":"none"}
 function tick(){
   const qs=cfg.question_seconds||30,bs=(cfg.break_minutes||5)*60,l1=qd.sets[0]?.questions?.length||0,l2=qd.sets[1]?.questions?.length||0;if(!l1)return;
   const el=istSec()-startSec(),d1=l1*qs,s2=d1+bs,d2=l2*qs;
+  if($("liveBadge"))$("liveBadge").style.display=(el>=0&&el<(d1+bs+d2))?"inline-block":"none";
   if(el<0){showOnly("waitCard");$("waitTitle").innerText=`Live Quiz Starts at ${cfg.live_start_time} IST`;$("waitClock").innerText=fmt(-el);return}
   if(el<d1){sIdx=0;qIdx=Math.floor(el/qs);tLeft=qs-(el%qs);renderQ(true);return}
   if(el<s2){sIdx=0;if(!sub[0]){sub[0]=true;finishSet(0,false)}showOnly("resultCard");$("resultTitle").innerText=`Set 1 Complete! Set 2 in ${fmt(s2-el).slice(3)}`;$("practiceBtn").style.display="none";return}
@@ -1050,9 +1041,6 @@ function updXPBadge(){
   const xp=+localStorage.getItem("xp_pts")||0,st=+localStorage.getItem("streak_cnt")||0;
   const rank=xp>=700?"Board Topper 🏆":xp>=300?"Pro":xp>=100?"Scholar":"Rookie";
   $("xpBadge").innerText=`🔥 ${st}d | ${rank} (${xp} XP)`;
-  const nxt=xp>=700?1000:xp>=300?700:xp>=100?300:100;
-  if($("hdrXpFill"))$("hdrXpFill").style.width=Math.min(100,Math.max(6,Math.round((xp/nxt)*100)))+"%";
-  if($("hdrXpLbl"))$("hdrXpLbl").innerText=`${rank} • ${xp} XP`;
 }
 function saveMistakesFromSet(si){
   const list=JSON.parse(localStorage.getItem("mistakes_v1")||"[]");
@@ -1950,6 +1938,9 @@ async function loadRoomMsgs(){
 }
 async function sendRoomMsg(){
   const t=$("roomInp").value.trim();if(!t)return;
+  if(Date.now()-lastChatTs<5000){showToast("5 second ruko phir message bhejo!");return;}
+  if(hasBadWord(t)){showToast("Gandi bhasha ya links allowed nahi hain!");return;}
+  lastChatTs=Date.now();
   $("roomInp").value="";
   try{
     await fetch(`${FB}/rooms/${curRoom}.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({u:getP(),t,ts:Date.now()})});
@@ -2081,7 +2072,18 @@ const bgParts=[];
 
 let lastChatTs=0;
 const BAD_WORDS=["bc","mc","madarchod","bhenchod","chutiya","gandu","harami","bsdk","fuck","shit","bitch","asshole","bastard","lund","chut"];
-function hasBadWord(t){const w=t.toLowerCase().replace(/[^a-z0-9\s]/g," ").split(/\s+/);return BAD_WORDS.some(b=>w.includes(b));}
+function hasBadWord(t){
+  const low=t.toLowerCase();
+  if(/https?:\/\/|www\.|wa\.me|t\.me|\b\d{10}\b/.test(low))return true;
+  const w=low.replace(/[^a-z0-9\s]/g," ").split(/\s+/);
+  return BAD_WORDS.some(b=>w.includes(b));
+}
+let admTaps=0,admTapT=null;
+function tapSecretAdmin(){
+  admTaps++;clearTimeout(admTapT);
+  admTapT=setTimeout(()=>{admTaps=0;},2500);
+  if(admTaps>=5){admTaps=0;$("secretAdminModal").style.display="flex";}
+}
 function openCbseOfficial(){window.open("https://cbseacademic.nic.in/SQP_CLASSX_2024-25.html","_blank");}
 let quizLang=localStorage.getItem("sc_qlang")||"en";
 function toggleQuizLang(){
@@ -2154,6 +2156,31 @@ loadAll();
     <div style="display:flex;gap:8px">
       <button class="btn bp" style="flex:1;margin:0" onclick="captureLiveCam()">📸 Capture & Solve</button>
       <button class="ibtn" onclick="closeLiveCam()">✕ Close</button>
+    </div>
+  </div>
+</div>
+<div class="cam-modal" id="secretAdminModal" onclick="if(event.target===this)this.style.display='none'">
+  <div style="width:100%;max-width:400px;background:#0f172a;border:1px solid var(--gold);border-radius:18px;padding:16px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <b style="color:var(--gold);font-size:15px">🛡️ Sunny Admin</b>
+      <button class="ibtn" onclick="$('secretAdminModal').style.display='none'">✕</button>
+    </div>
+    <div style="display:flex;gap:6px;margin-bottom:8px">
+      <input id="adminPinInp" type="password" placeholder="Enter Admin PIN" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:13px" />
+      <button class="btn bp" style="margin:0;width:auto;padding:10px 14px" onclick="unlockAdmin()">Unlock</button>
+    </div>
+    <div id="adminBox" style="display:none;margin-top:8px;padding:10px;border-radius:12px;background:rgba(15,23,42,.85);border:1px solid rgba(34,211,238,.3)">
+      <div style="font-size:12.5px;color:var(--cyan);font-weight:800;margin-bottom:6px">📢 Live Announcement</div>
+      <div style="display:flex;gap:6px;margin-bottom:8px">
+        <input id="admAnnInp" placeholder="Type announcement..." style="flex:1;min-width:0;padding:9px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12.5px" />
+        <button class="btn bp" style="margin:0;width:auto;padding:9px 12px;font-size:12px" onclick="postAdminAnn()">Post</button>
+      </div>
+      <div style="display:flex;gap:6px;margin-bottom:8px">
+        <input id="newPinInp" type="password" placeholder="Set New Admin PIN" style="flex:1;min-width:0;padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12px" />
+        <button class="ibtn" style="font-size:12px;padding:8px 10px" onclick="saveNewAdminPin()">Update PIN</button>
+      </div>
+      <button class="ibtn" style="width:100%;margin-bottom:6px" onclick="loadAdminReports()">🚩 View Reported Messages</button>
+      <div id="admReportsList" style="font-size:12px;color:var(--mut);max-height:150px;overflow-y:auto"></div>
     </div>
   </div>
 </div>
