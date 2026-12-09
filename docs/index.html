@@ -459,7 +459,7 @@
       <div id="rewardStoreList" style="margin-top:8px"></div>
       <div class="lbh" style="margin-top:14px"><b>🛡️ Sunny Admin Panel</b></div>
       <div style="display:flex;gap:6px;margin-top:8px">
-        <input id="adminPinInp" type="password" placeholder="Admin PIN (Default: 1010)" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
+        <input id="adminPinInp" type="password" placeholder="Enter Admin PIN" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
         <button class="btn bp" style="margin:0;width:auto;padding:10px 14px" onclick="unlockAdmin()">Unlock</button>
       </div>
       <div id="adminBox" style="display:none;margin-top:10px;padding:10px;border-radius:12px;background:rgba(15,23,42,.75);border:1px solid rgba(34,211,238,.3)">
@@ -467,6 +467,10 @@
         <div style="display:flex;gap:6px;margin-bottom:10px">
           <input id="admAnnInp" placeholder="Type announcement for all students..." style="flex:1;min-width:0;padding:9px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12.5px" />
           <button class="btn bp" style="margin:0;width:auto;padding:9px 12px;font-size:12px" onclick="postAdminAnn()">Post</button>
+        </div>
+        <div style="display:flex;gap:6px;margin-bottom:8px">
+          <input id="newPinInp" type="password" placeholder="Set New Admin PIN" style="flex:1;min-width:0;padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12px" />
+          <button class="ibtn" style="font-size:12px;padding:8px 10px" onclick="saveNewAdminPin()">Update PIN</button>
         </div>
         <button class="ibtn" style="width:100%;margin-bottom:6px" onclick="loadAdminReports()">🚩 View Reported Chat Messages</button>
         <div id="admReportsList" style="font-size:12px;color:var(--mut);max-height:160px;overflow-y:auto"></div>
@@ -1817,11 +1821,23 @@ function buyStoreItem(id){
   owned.push(id);localStorage.setItem("sc_owned_items",JSON.stringify(owned));
   localStorage.setItem("sc_avatar",it.val);updCoinsBadge();renderSettings();showToast(it.name+" unlocked!");
 }
-function unlockAdmin(){
+async function unlockAdmin(){
   const pin=$("adminPinInp").value.trim();
-  if(pin==="1010"||pin==="2026"){
-    $("adminBox").style.display="block";showToast("Sunny Admin unlocked!");
-  }else{showToast("Wrong PIN! (Default: 1010)");}
+  if(!pin){showToast("PIN likho!");return;}
+  let customPin=null;
+  try{const r=await fetch(`${FB}/admin_pin.json`);customPin=await r.json();}catch(e){}
+  const valid=customPin?(pin===String(customPin)):(pin==="1010"||pin==="2026");
+  if(valid){
+    $("adminPinInp").value="";$("adminBox").style.display="block";showToast("Sunny Admin unlocked!");
+  }else{showToast("Wrong Admin PIN!");}
+}
+async function saveNewAdminPin(){
+  const np=$("newPinInp").value.trim();
+  if(np.length<4){showToast("Kam se kam 4 digit ka PIN rakho!");return;}
+  try{
+    await fetch(`${FB}/admin_pin.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(np)});
+    $("newPinInp").value="";showToast("New Admin PIN saved!");
+  }catch(e){showToast("PIN update failed!");}
 }
 async function postAdminAnn(){
   const txt=$("admAnnInp").value.trim();if(!txt)return;
