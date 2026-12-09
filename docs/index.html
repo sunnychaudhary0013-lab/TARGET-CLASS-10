@@ -40,7 +40,7 @@
     .bbar{display:flex;justify-content:space-between;background:rgba(15,23,42,.65);border:1px solid rgba(34,211,238,.3);border-radius:14px;padding:10px 14px;margin-bottom:12px;font-weight:800;font-size:14px}
     .hamb{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;width:38px;height:38px;border-radius:12px;font-size:20px;font-weight:900;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
     .drawer{position:fixed;inset:0;background:rgba(2,6,23,.78);backdrop-filter:blur(6px);display:none;z-index:80}
-    .dpanel{width:270px;height:100%;background:linear-gradient(180deg,#1e1b4b,#0f172a);border-right:1px solid rgba(34,211,238,.3);padding:20px 16px;display:flex;flex-direction:column;gap:10px;animation:slideUp .2s ease}
+    .dpanel{width:270px;height:100%;overflow-y:auto;background:linear-gradient(180deg,#1e1b4b,#0f172a);border-right:1px solid rgba(34,211,238,.3);padding:20px 16px;display:flex;flex-direction:column;gap:10px;animation:slideUp .2s ease}
     .ditem{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;font-weight:800;font-size:14px;text-align:left;cursor:pointer}
     .ditem.hi{background:linear-gradient(135deg,rgba(99,102,241,.5),rgba(34,211,238,.3));border-color:var(--cyan)}
     .subj-card{background:rgba(15,23,42,.6);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px;margin-bottom:10px}
@@ -129,6 +129,39 @@
     .modal{position:fixed;inset:0;background:rgba(2,6,23,.85);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
     .mcard{background:#1e293b;border:1px solid rgba(255,255,255,.15);width:100%;max-width:400px;border-radius:20px;padding:20px;color:#fff}
     .mcard input{width:100%;padding:11px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;border-radius:12px;margin:10px 0}
+  
+    .ds-chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+    .ds-chip{background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.35);color:#e0f2fe;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;cursor:pointer}
+    .ds-chip.active{background:linear-gradient(135deg,#06b6d4,#6366f1);color:#fff;border-color:transparent}
+    .ds-chat{max-height:360px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;margin:10px 0;padding-right:4px}
+    .ds-msg{padding:11px 13px;border-radius:14px;font-size:13.5px;line-height:1.5;word-break:break-word;animation:slideUp .18s ease}
+    .ds-user{align-self:flex-end;max-width:86%;background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff;border-bottom-right-radius:4px;font-weight:600}
+    .ds-bot{align-self:flex-start;max-width:95%;background:rgba(15,23,42,.88);border:1px solid rgba(34,211,238,.28);color:#f1f5f9;border-bottom-left-radius:4px}
+    .ds-act{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+    .ds-abtn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#cbd5e1;padding:4px 9px;border-radius:8px;font-size:11.5px;font-weight:700;cursor:pointer}
+
+  
+    body.light-mode{background:linear-gradient(135deg,#f8fafc,#e0e7ff);color:#0f172a}
+    body.light-mode .card,body.light-mode header{background:rgba(255,255,255,.92);color:#0f172a;border-color:rgba(15,23,42,.12);box-shadow:0 8px 24px rgba(15,23,42,.08)}
+    body.light-mode .title{background:linear-gradient(90deg,#4f46e5,#db2777);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    body.light-mode .tbtn,body.light-mode .ibtn{background:rgba(15,23,42,.07);color:#0f172a;border-color:rgba(15,23,42,.15)}
+    body.light-mode .tbtn.active{background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff}
+    body.light-mode .ds-bot{background:#f1f5f9;color:#0f172a;border-color:rgba(79,70,229,.25)}
+    body.light-mode input,body.light-mode select{background:#fff!important;color:#0f172a!important;border-color:rgba(15,23,42,.25)!important}
+    body.fs-sm{font-size:13px}
+    body.fs-lg{font-size:17px}
+    .ex-pal{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+    .ex-dot{width:30px;height:30px;border-radius:8px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font-size:12px;font-weight:800;cursor:pointer}
+    .ex-dot.ans{background:var(--ok);border-color:var(--ok);color:#022c22}
+    .ex-dot.cur{border:2px solid var(--gold);box-shadow:0 0 8px rgba(253,224,71,.5)}
+    .cam-modal{position:fixed;inset:0;background:rgba(2,6,23,.92);z-index:120;display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+
+  
+    .mm-node{background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.35);border-radius:12px;padding:10px;margin:6px 0}
+    .mm-sub{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .mm-tag{background:rgba(255,255,255,.1);padding:4px 8px;border-radius:8px;font-size:12px}
+    .poll-opt{display:flex;justify-content:space-between;align-items:center;padding:9px 11px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);margin:6px 0;cursor:pointer;font-size:13px}
+
   </style>
 </head>
 <body>
@@ -152,15 +185,16 @@
       <b style="font-size:16px;color:var(--gold)">Target Class 10th</b>
       <button class="ibtn" onclick="toggleDrawer(false)">✕</button>
     </div>
-    <button class="ditem hi" onclick="toggleDrawer(false);switchMode('tracker')">📊 SC Study Tracker</button>
+    <button class="ditem hi" onclick="toggleDrawer(false);switchMode('doubt')">🤖 AI Doubt Solver</button>
+    <button class="ditem hi" onclick="toggleDrawer(false);switchMode('tracker')">📊 AI Study Tracker</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('exam')">📝 Exam Simulator</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('mindmap')">🗺️ Mind Maps & Videos</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('community')">🗳️ Community & Polls</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('missions')">🎯 Daily & Weekly Missions</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('dash')">📈 Personal Dashboard</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('weekly')">🏆 Weekly Tournament</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('planner')">📅 Study Timetable</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('quiz')">📝 Daily Quiz</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('game')">🎮 Games & 1v1</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('study')">📚 Study & Timer</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('res')">📸 Gallery & PYQ</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('chat')">💬 Group Chat</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('settings')">⚙️ Settings, Store & Admin</button>
     <button class="ditem" onclick="toggleDrawer(false);openUsersModal()">👥 Users Joined</button>
   </div>
 </div>
@@ -247,7 +281,7 @@
       </div>
       <div class="ctrl3d">
         <button class="btn bs" style="margin-top:0" onclick="nextFlash(false)">Next ➡️</button>
-        <button class="btn bp" style="margin-top:0" onclick="nextFlash(true)">Got it! (+5 XP)</button>
+        <button class="btn bp" style="margin-top:0" onclick="nextFlash(true)">✓ Got it!</button>
       </div>
     </div>
     <div class="card rbox" id="focusBox" style="display:none">
@@ -308,10 +342,187 @@
       <div id="ttList" style="margin-top:8px"></div>
     </div>
   </div>
+  <div id="doubtSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0">
+        <b style="font-size:17px;color:var(--gold)">🤖 AI Doubt Solver</b>
+        <div style="display:flex;gap:6px">
+          <button class="ibtn" style="padding:5px 9px;font-size:12px" onclick="toggleSavedDoubts()">📌 Saved</button>
+          <button class="ibtn" style="padding:5px 9px;font-size:12px" onclick="toggleDoubtKeyBox()">⚙️</button>
+        </div>
+      </div>
+      <div id="doubtKeyBox" style="display:none;background:rgba(15,23,42,.8);border:1px solid rgba(253,224,71,.3);border-radius:12px;padding:10px;margin:8px 0">
+        <div style="font-size:12px;color:var(--mut);margin-bottom:6px">Optional: Apna free Gemini API Key dalein (sirf aapke phone mein save hoga) full AI mode ke liye. Bina key ke bhi NCERT + Math Solver + Wikipedia 100% kaam karta hai!</div>
+        <div style="display:flex;gap:6px">
+          <input id="doubtKeyInp" type="password" placeholder="Paste Gemini API Key (optional)" style="flex:1;min-width:0;padding:8px 10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12.5px" />
+          <button class="btn bp" style="margin:0;padding:8px 12px;font-size:12px;width:auto" onclick="saveDoubtKey()">Save</button>
+        </div>
+      </div>
+      <div class="ds-chips" id="doubtSubjChips">
+        <button class="ds-chip active" onclick="setDoubtSubj('All',this)">All</button>
+        <button class="ds-chip" onclick="setDoubtSubj('Maths',this)">📐 Maths</button>
+        <button class="ds-chip" onclick="setDoubtSubj('Science',this)">🔬 Science</button>
+        <button class="ds-chip" onclick="setDoubtSubj('SST',this)">🌍 SST</button>
+        <button class="ds-chip" onclick="setDoubtSubj('English',this)">📖 English</button>
+      </div>
+      <div class="ds-chips">
+        <button class="ds-chip" onclick="sendDoubtChip('Solve 2x^2 - 5x + 2 = 0')">2x²-5x+2=0</button>
+        <button class="ds-chip" onclick="sendDoubtChip('Ohm law formula and unit')">Ohm's Law</button>
+        <button class="ds-chip" onclick="sendDoubtChip('Mirror formula and magnification')">Mirror Formula</button>
+        <button class="ds-chip" onclick="sendDoubtChip('Trigonometry table sin cos tan')">Trig Table</button>
+        <button class="ds-chip" onclick="sendDoubtChip('Types of chemical reactions')">Chemical Reactions</button>
+        <button class="ds-chip" onclick="sendDoubtChip('Photosynthesis equation and steps')">Photosynthesis</button>
+      </div>
+      <div id="savedDoubtsBox" style="display:none;background:rgba(15,23,42,.75);border:1px solid rgba(244,114,182,.35);border-radius:14px;padding:10px;margin:8px 0">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+          <b style="font-size:13px;color:var(--pink)">📌 Saved Doubts</b>
+          <button class="ds-abtn" onclick="toggleSavedDoubts()">Close</button>
+        </div>
+        <div id="savedDoubtsList" style="max-height:200px;overflow-y:auto;font-size:12.5px"></div>
+      </div>
+      <div class="ds-chat" id="doubtChat"></div>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-top:6px">
+        <input id="doubtInp" placeholder="Apna Class 10 doubt likho (e.g. Solve x^2-5x+6=0, Snell law...)" onkeydown="if(event.key==='Enter')askDoubt()" style="width:100%;padding:12px;border-radius:12px;border:1.5px solid rgba(34,211,238,.35);background:#0f172a;color:#fff;font-size:14px" />
+        <input type="file" id="doubtCamInp" accept="image/*" capture="environment" style="display:none" onchange="handleDoubtPhoto(this)" />
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <button class="btn bp" style="flex:1;min-width:130px;margin:0" id="doubtSendBtn" onclick="askDoubt()">🚀 Solve Doubt</button>
+          <button class="ibtn" onclick="$('doubtCamInp').click()" title="Scan Question Photo">📷 Photo</button>
+          <button class="ibtn" onclick="openLiveCam()" title="Live Camera">🎥 Cam</button>
+          <button class="ibtn" onclick="clearDoubtChat()" title="Clear Chat">🗑️</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="examSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0">
+        <b style="font-size:17px;color:var(--gold)">📝 CBSE Exam Simulator</b>
+        <span class="badge" id="exTimerBadge">Ready</span>
+      </div>
+      <div id="exSetup">
+        <div style="font-size:13px;color:var(--mut);margin:8px 0">Board pattern mock test chuno. Automatic checking, time analysis aur pichle attempt se comparison milega!</div>
+        <select id="exSubjSel" style="width:100%;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px;margin-bottom:8px">
+          <option value="All">All Subjects (Mixed CBSE)</option>
+          <option value="Maths">📐 Mathematics</option>
+          <option value="Science">🔬 Science</option>
+          <option value="SST">🌍 Social Science</option>
+          <option value="English">📖 English</option>
+        </select>
+        <select id="exModeSel" style="width:100%;padding:11px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:14px;margin-bottom:10px">
+          <option value="quick">⚡ Quick Mock (10 Qs • 15 Min)</option>
+          <option value="board">🏆 Full 80-Mark Simulator (20 Qs × 4 Marks • 3 Hours)</option>
+        </select>
+        <button class="btn bp" onclick="startExamSim()">🚀 Start Mock Exam</button>
+        <div id="exPrevBox" style="margin-top:12px;font-size:12.5px;color:var(--mut)"></div>
+      </div>
+      <div id="exPlay" style="display:none">
+        <div class="sbar"><span id="exQNum">Q 1/10</span><span id="exSubjTag" style="color:var(--cyan)">Maths</span></div>
+        <div id="exQText" style="font-size:15.5px;font-weight:700;margin:10px 0;line-height:1.45"></div>
+        <div id="exOpts" style="display:flex;flex-direction:column;gap:8px"></div>
+        <div class="ex-pal" id="exPalette"></div>
+        <div style="display:flex;gap:8px;margin-top:10px">
+          <button class="ibtn" style="flex:1" onclick="navExam(-1)">⬅️ Prev</button>
+          <button class="ibtn" style="flex:1" onclick="navExam(1)">Next ➡️</button>
+          <button class="btn bp" style="flex:1;margin:0" onclick="submitExamSim()">✅ Submit</button>
+        </div>
+      </div>
+      <div id="exResult" style="display:none"></div>
+    </div>
+  </div>
+  <div id="settingsSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">⚙️ Personalization & Store</b></div>
+      <div class="tt-row"><span>🌙 Theme Mode</span><button class="ibtn" id="themeBtn" onclick="toggleThemeMode()">Dark</button></div>
+      <div class="tt-row"><span>🔠 Font Size</span>
+        <div style="display:flex;gap:4px">
+          <button class="ds-abtn" onclick="setFontSize('sm')">A-</button>
+          <button class="ds-abtn" onclick="setFontSize('md')">A</button>
+          <button class="ds-abtn" onclick="setFontSize('lg')">A+</button>
+        </div>
+      </div>
+      <div class="tt-row"><span>🔔 Daily 8:30 PM Reminder</span><button class="ibtn" id="remBtn" onclick="toggleRemPref()">ON</button></div>
+      <div class="tt-row"><span>🌐 Language</span>
+        <select id="langSel" onchange="setAppLang(this.value)" style="padding:6px 10px;border-radius:8px;background:#0f172a;color:#fff;border:1px solid rgba(255,255,255,.2)">
+          <option value="hinglish">Hinglish</option>
+          <option value="en">English</option>
+          <option value="hi">हिंदी</option>
+        </select>
+      </div>
+      <div class="tt-row"><span>💾 Backup Progress</span>
+        <div style="display:flex;gap:6px">
+          <button class="ds-abtn" onclick="exportBackup()">Export</button>
+          <button class="ds-abtn" onclick="$('bkFileInp').click()">Restore</button>
+          <input type="file" id="bkFileInp" accept=".json" style="display:none" onchange="importBackup(this)" />
+        </div>
+      </div>
+      <div class="lbh" style="margin-top:14px"><b>🛒 Coin Reward Store</b><span class="badge" id="storeCoins">0 🪙</span></div>
+      <div id="rewardStoreList" style="margin-top:8px"></div>
+      <div class="lbh" style="margin-top:14px"><b>🛡️ Sunny Admin Panel</b></div>
+      <div style="display:flex;gap:6px;margin-top:8px">
+        <input id="adminPinInp" type="password" placeholder="Admin PIN (Default: 1010)" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
+        <button class="btn bp" style="margin:0;width:auto;padding:10px 14px" onclick="unlockAdmin()">Unlock</button>
+      </div>
+      <div id="adminBox" style="display:none;margin-top:10px;padding:10px;border-radius:12px;background:rgba(15,23,42,.75);border:1px solid rgba(34,211,238,.3)">
+        <div style="font-size:12.5px;color:var(--cyan);font-weight:800;margin-bottom:6px">📢 Live Announcement (Firebase)</div>
+        <div style="display:flex;gap:6px;margin-bottom:10px">
+          <input id="admAnnInp" placeholder="Type announcement for all students..." style="flex:1;min-width:0;padding:9px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#020617;color:#fff;font-size:12.5px" />
+          <button class="btn bp" style="margin:0;width:auto;padding:9px 12px;font-size:12px" onclick="postAdminAnn()">Post</button>
+        </div>
+        <button class="ibtn" style="width:100%;margin-bottom:6px" onclick="loadAdminReports()">🚩 View Reported Chat Messages</button>
+        <div id="admReportsList" style="font-size:12px;color:var(--mut);max-height:160px;overflow-y:auto"></div>
+      </div>
+    </div>
+  </div>
+  <div id="mindmapSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">🗺️ Mind Maps, Videos & AI Notes</b></div>
+      <div class="ds-chips" id="mmSubjChips">
+        <button class="ds-chip active" onclick="renderMindMaps('Science',this)">🔬 Science</button>
+        <button class="ds-chip" onclick="renderMindMaps('Maths',this)">📐 Maths</button>
+        <button class="ds-chip" onclick="renderMindMaps('SST',this)">🌍 SST</button>
+      </div>
+      <div id="mmList"></div>
+      <div class="lbh" style="margin-top:14px"><b>✨ AI Notes & Mini Quiz Generator</b></div>
+      <div style="display:flex;gap:6px;margin:8px 0">
+        <input id="aiGenInp" placeholder="Topic likho (e.g. Electricity, Quadratic, Carbon)" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
+        <button class="btn bp" style="margin:0;width:auto;padding:10px 12px;font-size:12.5px" onclick="genAINotes()">Generate</button>
+      </div>
+      <div id="aiGenOut" style="font-size:13px;line-height:1.5;color:#e2e8f0"></div>
+    </div>
+  </div>
+  <div id="communitySection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">🗳️ Student Community & Polls</b></div>
+      <div style="font-size:12.5px;color:var(--cyan);font-weight:800;margin:8px 0 4px">📊 Live Community Poll</div>
+      <div id="pollBox" style="background:rgba(15,23,42,.7);padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.12)"></div>
+      <div style="display:flex;gap:6px;margin:8px 0">
+        <input id="pollQInp" placeholder="Naya poll banayein (e.g. Best subject?)" style="flex:1;min-width:0;padding:9px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:12.5px" />
+        <button class="btn bp" style="margin:0;width:auto;padding:9px 12px;font-size:12px" onclick="createPoll()">+ Poll</button>
+      </div>
+      <div style="font-size:12.5px;color:var(--pink);font-weight:800;margin:12px 0 6px">💬 Subject Discussion Rooms</div>
+      <div class="ds-chips" id="roomChips">
+        <button class="ds-chip active" onclick="openRoom('Maths',this)">📐 Maths</button>
+        <button class="ds-chip" onclick="openRoom('Science',this)">🔬 Science</button>
+        <button class="ds-chip" onclick="openRoom('SST',this)">🌍 SST</button>
+        <button class="ds-chip" onclick="openRoom('English',this)">📖 English</button>
+      </div>
+      <div id="roomMsgs" style="max-height:200px;overflow-y:auto;background:rgba(2,6,23,.5);border-radius:12px;padding:8px;margin-bottom:8px;font-size:13px"></div>
+      <div style="display:flex;gap:6px">
+        <input id="roomInp" placeholder="Room mein doubt ya answer share karein..." onkeydown="if(event.key==='Enter')sendRoomMsg()" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
+        <button class="btn bp" style="margin:0;width:auto;padding:10px 14px" onclick="sendRoomMsg()">Send</button>
+      </div>
+    </div>
+  </div>
+  <div id="missionsSection" style="display:none">
+    <div class="card">
+      <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">🎯 Daily & Weekly Missions</b></div>
+      <div id="missionsList" style="margin-top:8px"></div>
+    </div>
+  </div>
   <div id="trackerSection" style="display:none">
     <div class="card">
       <div class="lbh" style="margin-top:0">
-        <b style="font-size:17px;color:var(--gold)">📊 SC Study Tracker</b>
+        <b style="font-size:17px;color:var(--gold)">📊 AI Study Tracker</b>
         <span class="badge" id="trkTotalPct" style="border-color:var(--cyan);color:var(--cyan)">0% Done</span>
       </div>
       <div class="sbar" style="margin-top:10px;flex-direction:column;align-items:flex-start;gap:4px">
@@ -351,8 +562,8 @@ const startSec=()=>{const p=(cfg.live_start_time||"20:30").split(":");return(+p[
 const fmt=s=>[Math.floor(s/3600),Math.floor((s%3600)/60),s%60].map(v=>String(v).padStart(2,"0")).join(":");
 let chatPoll=null;
 function switchMode(m){
-  $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";$("trackerSection").style.display=m==="tracker"?"block":"none";$("dashSection").style.display=m==="dash"?"block":"none";$("weeklySection").style.display=m==="weekly"?"block":"none";$("plannerSection").style.display=m==="planner"?"block":"none";
-  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}if(m==="dash"){renderDashboard();}if(m==="weekly"){loadWeekly();}if(m==="planner"){renderPlanner();}
+  $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";$("trackerSection").style.display=m==="tracker"?"block":"none";$("dashSection").style.display=m==="dash"?"block":"none";$("weeklySection").style.display=m==="weekly"?"block":"none";$("plannerSection").style.display=m==="planner"?"block":"none";$("doubtSection").style.display=m==="doubt"?"block":"none";$("examSection").style.display=m==="exam"?"block":"none";$("settingsSection").style.display=m==="settings"?"block":"none";$("mindmapSection").style.display=m==="mindmap"?"block":"none";$("communitySection").style.display=m==="community"?"block":"none";$("missionsSection").style.display=m==="missions"?"block":"none";
+  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}if(m==="dash"){renderDashboard();}if(m==="weekly"){loadWeekly();}if(m==="planner"){renderPlanner();}if(m!=="doubt"&&typeof closeLiveCam==="function"){closeLiveCam();}if(m==="doubt"){renderDoubtChat();}if(m==="exam"){renderExamPrev();}if(m==="settings"){renderSettings();}if(m==="mindmap"){renderMindMaps("Science");}if(m==="community"){loadPoll();loadRoomMsgs();}if(m==="missions"){renderMissions();}
   clearInterval(chatPoll);
   if(m==="game"){init3D();initFlip()}if(m==="res")loadResources();
   if(m==="chat"){loadChat();chatPoll=setInterval(loadChat,3500)}
@@ -769,7 +980,8 @@ function saveSettings(){const v=$("nameInput").value.trim();if(v)localStorage.se
 function addXP(pts){
   if(!pts||pts<=0)return;
   const xp=(+localStorage.getItem("xp_pts")||0)+pts;
-  localStorage.setItem("xp_pts",xp);updXPBadge();
+  localStorage.setItem("xp_pts",xp);
+updXPBadge();
 }
 function markDailyStreak(){
   const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
@@ -810,7 +1022,7 @@ const FLASHCARDS=[
 let fcIdx=0;
 function renderFlash(){$("fcSub").innerText=FLASHCARDS[fcIdx][0].split("•")[0];$("fcCount").innerText=`${fcIdx+1} / ${FLASHCARDS.length}`;$("fcFront").innerText=FLASHCARDS[fcIdx][0];$("fcBack").innerText=FLASHCARDS[fcIdx][1];$("fcBack").style.display="none"}
 function flipFlash(){$("fcBack").style.display=$("fcBack").style.display==="none"?"block":"none"}
-function nextFlash(got){if(got)addXP(5);fcIdx=(fcIdx+1)%FLASHCARDS.length;renderFlash()}
+function nextFlash(got){fcIdx=(fcIdx+1)%FLASHCARDS.length;renderFlash()}
 let pomoBase=1500,pomoSec=1500,pomoInt=null;
 function fmtTimer(sec){const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60;return h>0?`${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`:`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`}
 function setCustomPomo(){const v=parseInt($("customSecInp").value,10);if(!v||v<5)return;clearInterval(pomoInt);pomoInt=null;pomoBase=v;pomoSec=v;$("pomoClock").innerText=fmtTimer(pomoSec);$("pomoBtn").innerText="Start Focus"}
@@ -908,7 +1120,7 @@ function renderTracker(){
         const k=sub+"_"+idx,isDone=!!doneMap[k];
         const row=document.createElement("div");row.className="ch-item"+(isDone?" done":"");
         row.innerHTML=`<span>${isDone?"✅":"⬜"}</span><span>${ch}</span>`;
-        row.onclick=()=>{doneMap[k]=!doneMap[k];localStorage.setItem("sc_tracker_v1",JSON.stringify(doneMap));if(doneMap[k])addXP(15);renderTracker()};
+        row.onclick=()=>{doneMap[k]=!doneMap[k];localStorage.setItem("sc_tracker_v1",JSON.stringify(doneMap));renderTracker()};
         sc.appendChild(row);
       });
     }
@@ -949,7 +1161,7 @@ function renderGoals(){
     if(saved[i])cnt++;
     const d=document.createElement("div");d.className="goal-row"+(saved[i]?" done":"");
     d.innerHTML=`<span>${saved[i]?"✅":"⬜"}</span><span>${g}</span>`;
-    d.onclick=()=>{saved[i]=!saved[i];localStorage.setItem("goals_"+today,JSON.stringify(saved));if(saved[i])addXP(10);renderGoals()};
+    d.onclick=()=>{saved[i]=!saved[i];localStorage.setItem("goals_"+today,JSON.stringify(saved));renderGoals()};
     box.appendChild(d);
   });
   $("goalProg").innerText=`${cnt} / ${DAILY_GOALS.length}`;
@@ -1111,7 +1323,7 @@ function renderDashboard(){
   const acc=totQ?Math.round((totR/totQ)*100):0;
   $("dAcc").innerText=acc+"%";$("dQuizzes").innerText=hist.length;$("dCoins").innerText=+localStorage.getItem("coins_pts")||0;
   const xp=+localStorage.getItem("xp_pts")||0;
-  $("dashRank").innerText=xp>=700?"Board Topper 🏆":xp>=300?"Pro":xp>=100?"Scholar":"Rookie";
+  const av=localStorage.getItem("sc_avatar")||"";$("dashRank").innerText=(av?av+" ":"")+(xp>=700?"Board Topper 🏆":xp>=300?"Pro":xp>=100?"Scholar":"Rookie");
   $("dSubjList").innerHTML=Object.keys(subMap).length?Object.entries(subMap).map(([s,v])=>`<div>${s}: <b>${Math.round((v.r/v.q)*100)}%</b> (${v.r}/${v.q})</div>`).join(""):"Abhi koi quiz nahi khela.";
   const weaks=Object.entries(chapMap).filter(([,v])=>(v.r/v.q)<0.6);
   $("dWeakList").innerHTML=weaks.length?weaks.map(([c,v])=>`<div>• ${c} (${Math.round((v.r/v.q)*100)}%)</div>`).join(""):"Koi weak chapter nahi! Badhiya!";
@@ -1121,7 +1333,8 @@ function renderDashboard(){
     ["🚀 3D Ace (50+)",b3d>=50],["🪙 Rich (100+)",(+localStorage.getItem("coins_pts")||0)>=100],["🏆 Board Pro (300 XP)",xp>=300]
   ];
   $("dBadges").innerHTML=badges.map(([n,on])=>`<div class="bdg ${on?"on":""}">${n}</div>`).join("");
-  $("dHistory").innerHTML=hist.slice(0,8).map(h=>`<div>• ${h.date} | ${h.subj}: <b>${h.right}/${h.total}</b></div>`).join("")||"No history yet.";
+  const totActM=+localStorage.getItem("sc_act_total_m")||0;
+  $("dHistory").innerHTML=`<div style="color:var(--cyan);margin-bottom:6px">⏱️ Total Active Study Time: <b>${totActM} mins</b> (+2 XP/min)</div>`+(hist.slice(0,8).map(h=>`<div>• ${h.date} | ${h.subj}: <b>${h.right}/${h.total}</b></div>`).join("")||"No history yet.");
 }
 const DEF_TT=[["06:30 AM","Science Revision (1 Ch)"],["04:30 PM","Maths Practice (20 Qs)"],["07:00 PM","SST / English Reading"],["08:30 PM","Target Class 10th Live Quiz"]];
 function renderPlanner(){
@@ -1153,13 +1366,626 @@ async function blockOrReport(uid,name,text){
 }
 
 
+
+function escH(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+let doubtSubj="All";
+let doubtBusy=false;
+const DOUBT_KB=[
+  {s:"Science",k:["ohm","ohms law","v=ir","resistance","current","voltage","niyam"],t:"Ohm's Law (Physics Ch 12)",a:"• <b>Statement:</b> Constant temperature par kisi conductor mein flow hone wala current (I) uske ends ke potential difference (V) ke directly proportional hota hai.<br>• <b>Formula:</b> <code>V = I × R</code> (R = Resistance, SI Unit = Ohm Ω)<br>• <b>1 Ohm:</b> Jab 1 V potential difference par 1 A current flow ho."},
+  {s:"Science",k:["series","parallel","resistor","equivalent resistance","combination"],t:"Series vs Parallel Resistors",a:"• <b>Series:</b> <code>R_s = R₁ + R₂ + R₃</code> (Current same rehta hai, Voltage divide hota hai).<br>• <b>Parallel:</b> <code>1/R_p = 1/R₁ + 1/R₂ + 1/R₃</code> (Voltage same rehta hai, Current divide hota hai). Household circuits parallel mein hote hain."},
+  {s:"Science",k:["joule","heating","electric power","watt","kwh","commercial unit"],t:"Joule's Law & Electric Power",a:"• <b>Heat Produced:</b> <code>H = I²Rt</code> (Joule)<br>• <b>Power:</b> <code>P = V×I = I²R = V²/R</code> (SI Unit: Watt)<br>• <b>Commercial Unit:</b> <code>1 kWh = 3.6 × 10⁶ Joules</code> (1 Unit)."},
+  {s:"Science",k:["mirror","concave","convex","focal","magnification","darpan"],t:"Mirror Formula & Magnification",a:"• <b>Mirror Formula:</b> <code>1/f = 1/v + 1/u</code><br>• <b>Magnification:</b> <code>m = h'/h = -v/u</code><br>• <b>Note:</b> Object distance <code>u</code> hamesha negative hota hai. Concave mirror ki focal length negative (-), Convex ki positive (+) hoti hai."},
+  {s:"Science",k:["lens","power of lens","dioptre","snell","refraction","refractive index"],t:"Lens Formula, Power & Snell's Law",a:"• <b>Lens Formula:</b> <code>1/f = 1/v - 1/u</code> | <code>m = v/u</code><br>• <b>Power:</b> <code>P = 1 / f(in metres)</code>, SI Unit: <b>Dioptre (D)</b><br>• <b>Snell's Law:</b> <code>sin i / sin r = constant (n₂₁)</code> | <code>n = c / v</code>."},
+  {s:"Science",k:["myopia","hypermetropia","presbyopia","eye","defect","nearsighted","farsighted"],t:"Human Eye Defects",a:"• <b>Myopia (Near-sightedness):</b> Door ki cheez dhundhli dikhti hai. Image retina ke aage banti hai. Correction: <b>Concave lens</b>.<br>• <b>Hypermetropia (Far-sightedness):</b> Paas ki cheez dhundhli dikhti hai. Image retina ke peeche banti hai. Correction: <b>Convex lens</b>.<br>• <b>Presbyopia:</b> Budhape mein power of accommodation kam hona. Correction: <b>Bifocal lens</b>."},
+  {s:"Science",k:["fleming","left hand","right hand","magnetic","solenoid","electromagnet"],t:"Magnetic Effects & Fleming's Rules",a:"• <b>Fleming's Left-Hand Rule:</b> Electric Motor mein Force ki direction nikalne ke liye (Thumb = Force, Forefinger = Magnetic Field, Middle = Current).<br>• <b>Solenoid:</b> Ek coil jisme current dene par bar magnet jaisa uniform magnetic field banta hai."},
+  {s:"Science",k:["chemical reaction","combination","decomposition","displacement","redox","oxidation","reduction","rancidity","corrosion"],t:"Types of Chemical Reactions",a:"• <b>Combination:</b> A + B → AB (e.g., <code>CaO + H₂O → Ca(OH)₂</code>)<br>• <b>Decomposition:</b> AB → A + B (Thermal, Electrolytic, Photolytic)<br>• <b>Displacement:</b> Zyada reactive metal kam reactive ko hatata hai (<code>Fe + CuSO₄ → FeSO₄ + Cu</code>)<br>• <b>Double Displacement:</b> Ions exchange hote hain (Precipitate banta hai)<br>• <b>Redox:</b> Oxidation (gain of O / loss of H) aur Reduction (loss of O / gain of H) saath hote hain."},
+  {s:"Science",k:["acid","base","salt","ph","baking soda","washing soda","plaster of paris","pop","bleaching powder"],t:"Acids, Bases & Important Salts",a:"• <b>pH Scale (0–14):</b> <7 Acidic, 7 Neutral, >7 Basic.<br>• <b>Baking Soda:</b> <code>NaHCO₃</code> (Cooking, Antacid, Fire extinguisher)<br>• <b>Washing Soda:</b> <code>Na₂CO₃·10H₂O</code> (Hardness of water hatane mein)<br>• <b>Bleaching Powder:</b> <code>CaOCl₂</code> (Disinfectant)<br>• <b>Plaster of Paris (POP):</b> <code>CaSO₄·½H₂O</code> (Fractured bones set karne mein)."},
+  {s:"Science",k:["reactivity series","metal","non metal","ionic","roasting","calcination","alloy"],t:"Metals, Non-Metals & Extraction",a:"• <b>Reactivity Series (Top to Bottom):</b> K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au.<br>• <b>Calcination:</b> Carbonate ore ko limited air mein heat karna.<br>• <b>Roasting:</b> Sulphide ore ko excess air mein heat karna."},
+  {s:"Science",k:["carbon","homologous","functional group","ethanol","ethanoic","esterification","saponification","soap","micelle"],t:"Carbon & Its Compounds",a:"• <b>Homologous Series:</b> Same functional group, consecutive members mein <code>-CH₂-</code> (14 u) ka difference.<br>• <b>Alkanes:</b> <code>CₙH₂ₙ₊₂</code> | <b>Alkenes:</b> <code>CₙH₂ₙ</code> | <b>Alkynes:</b> <code>CₙH₂ₙ₋₂</code><br>• <b>Esterification:</b> <code>CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O</code> (Sweet smelling ester)."},
+  {s:"Science",k:["photosynthesis","stomata","chlorophyll","autotrophic"],t:"Photosynthesis (Life Processes)",a:"• <b>Equation:</b> <code>6CO₂ + 12H₂O —(Sunlight + Chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O</code><br>• <b>3 Main Steps:</b> (1) Chlorophyll dwara light energy absorb karna, (2) Light energy ko chemical energy mein badalna & water split hona, (3) CO₂ ka carbohydrates mein reduction."},
+  {s:"Science",k:["respiration","aerobic","anaerobic","atp","heart","double circulation","nephron","digestion","enzyme"],t:"Human Physiology Quick Notes",a:"• <b>Aerobic vs Anaerobic:</b> Oxygen ke saath 38 ATP (mitochondria); bina O₂ ke 2 ATP (yeast mein ethanol, muscles mein lactic acid).<br>• <b>Double Circulation:</b> Blood heart se 2 baar guzarta hai (Pulmonary + Systemic) taaki oxygenated aur deoxygenated blood mix na ho.<br>• <b>Nephron:</b> Kidney ki structural & functional unit (Filtration, Reabsorption, Secretion)."},
+  {s:"Science",k:["reflex","neuron","hormone","auxin","gibberellin","cytokinin","abscisic","adrenaline","thyroxine","insulin"],t:"Control & Coordination",a:"• <b>Reflex Arc:</b> Receptor → Sensory Neuron → Spinal Cord → Motor Neuron → Effector.<br>• <b>Plant Hormones:</b> Auxin (cell elongation/phototropism), Gibberellin (stem growth), Cytokinin (cell division), Abscisic Acid (growth inhibitor/wilting).<br>• <b>Human Hormones:</b> Insulin (blood sugar control), Thyroxine (metabolism), Adrenaline (fight-or-flight)."},
+  {s:"Science",k:["mendel","heredity","dominant","recessive","sex determination","monohybrid","dihybrid"],t:"Heredity & Mendel's Laws",a:"• <b>Monohybrid Ratio:</b> Phenotypic = <code>3:1</code>, Genotypic = <code>1:2:1</code>.<br>• <b>Dihybrid Ratio:</b> Phenotypic = <code>9:3:3:1</code>.<br>• <b>Sex Determination:</b> Mother (XX) + Father (XY) → XX (Girl) ya XY (Boy), 50-50% chance father ke chromosome par depend karta hai."},
+  {s:"Science",k:["10% law","food chain","ozone","trophic","ecosystem","biomagnification"],t:"Our Environment",a:"• <b>10% Law (Lindeman):</b> Har trophic level par sirf 10% energy aage transfer hoti hai, baaki 90% heat/life processes mein kharch hoti hai.<br>• <b>Ozone (O₃):</b> Stratosphere mein UV rays se bachata hai; CFCs (Chlorofluorocarbons) isko damage karte hain."},
+  {s:"Maths",k:["hcf","lcm","irrational","real number","fundamental theorem","prime"],t:"Real Numbers (Ch 1)",a:"• <b>Key Formula:</b> <code>HCF(a, b) × LCM(a, b) = a × b</code> (Sirf 2 numbers ke liye valid).<br>• <b>Fundamental Theorem of Arithmetic:</b> Har composite number ko primes ke product ke roop mein uniquely likha ja sakta hai."},
+  {s:"Maths",k:["polynomial","zeroes","alpha","beta","quadratic polynomial","sum of zeroes"],t:"Polynomials (Ch 2)",a:"• <b>Quadratic Polynomial:</b> <code>p(x) = ax² + bx + c</code><br>• <b>Sum of zeroes (α + β):</b> <code>-b / a</code><br>• <b>Product of zeroes (αβ):</b> <code>c / a</code><br>• <b>Form Polynomial:</b> <code>k[x² - (α+β)x + αβ]</code>."},
+  {s:"Maths",k:["linear equation","consistent","inconsistent","parallel","intersecting","coincident"],t:"Pair of Linear Equations (Ch 3)",a:"• <code>a₁/a₂ ≠ b₁/b₂</code> → Intersecting lines (Unique solution, Consistent)<br>• <code>a₁/a₂ = b₁/b₂ = c₁/c₂</code> → Coincident lines (Infinite solutions, Consistent)<br>• <code>a₁/a₂ = b₁/b₂ ≠ c₁/c₂</code> → Parallel lines (No solution, Inconsistent)."},
+  {s:"Maths",k:["quadratic","discriminant","roots","sridharacharya","nature of roots","quadratic formula"],t:"Quadratic Equations (Ch 4)",a:"• <b>Quadratic Formula:</b> <code>x = (-b ± √(b² - 4ac)) / 2a</code><br>• <b>Discriminant (D):</b> <code>D = b² - 4ac</code><br>• D > 0 → 2 distinct real roots | D = 0 → 2 equal real roots | D < 0 → No real roots.<br><i>Tip: Mujhe koi bhi equation type karo jaise <code>2x^2 - 5x + 2 = 0</code>, main step-by-step solve kar dunga!</i>"},
+  {s:"Maths",k:["ap","arithmetic progression","nth term","sn","common difference"],t:"Arithmetic Progressions (Ch 5)",a:"• <b>nth Term:</b> <code>aₙ = a + (n - 1)d</code><br>• <b>Sum of n terms:</b> <code>Sₙ = (n/2)[2a + (n-1)d]</code> ya <code>Sₙ = (n/2)(a + l)</code><br>• <b>Last se nth term:</b> <code>l - (n - 1)d</code>."},
+  {s:"Maths",k:["thales","bpt","triangle","similarity","pythagoras","converse"],t:"Triangles & BPT (Ch 6)",a:"• <b>BPT (Thales Theorem):</b> Agar triangle ki ek side ke parallel line baaki 2 sides ko cut kare, toh wo unhe same ratio mein divide karti hai (<code>AD/DB = AE/EC</code>).<br>• <b>Similarity Criteria:</b> AAA (AA), SAS, SSS."},
+  {s:"Maths",k:["distance formula","section formula","midpoint","coordinate"],t:"Coordinate Geometry (Ch 7)",a:"• <b>Distance Formula:</b> <code>√[(x₂ - x₁)² + (y₂ - y₁)²]</code><br>• <b>Section Formula:</b> <code>((m₁x₂ + m₂x₁)/(m₁+m₂), (m₁y₂ + m₂y₁)/(m₁+m₂))</code><br>• <b>Midpoint:</b> <code>((x₁+x₂)/2, (y₁+y₂)/2)</code>."},
+  {s:"Maths",k:["trig","trigonometry","sin","cos","tan","identity","table","heights","elevation"],t:"Trigonometry Formulas & Table (Ch 8)",a:"• <b>3 Identities:</b> <code>sin²θ + cos²θ = 1</code> | <code>1 + tan²θ = sec²θ</code> | <code>1 + cot²θ = cosec²θ</code><br>• <b>Table (0°, 30°, 45°, 60°, 90°):</b><br>sin: <code>0, 1/2, 1/√2, √3/2, 1</code><br>cos: <code>1, √3/2, 1/√2, 1/2, 0</code><br>tan: <code>0, 1/√3, 1, √3, Not Defined</code>."},
+  {s:"Maths",k:["circle","tangent","secant","sector","segment","arc length"],t:"Circles & Areas Related to Circles",a:"• <b>Tangent Theorem:</b> Point of contact par tangent radius ke perpendicular (90°) hoti hai. External point se drawn 2 tangents ki length equal hoti hai.<br>• <b>Area of Sector:</b> <code>(θ/360°) × πr²</code> | <b>Arc Length:</b> <code>(θ/360°) × 2πr</code>."},
+  {s:"Maths",k:["surface area","volume","cone","cylinder","sphere","hemisphere","cuboid","mensuration"],t:"Surface Areas & Volumes (Ch 12)",a:"• <b>Cylinder:</b> CSA = <code>2πrh</code>, TSA = <code>2πr(r+h)</code>, Vol = <code>πr²h</code><br>• <b>Cone:</b> <code>l = √(r²+h²)</code>, CSA = <code>πrl</code>, TSA = <code>πr(r+l)</code>, Vol = <code>⅓πr²h</code><br>• <b>Sphere:</b> SA = <code>4πr²</code>, Vol = <code>(4/3)πr³</code><br>• <b>Hemisphere:</b> CSA = <code>2πr²</code>, TSA = <code>3πr²</code>, Vol = <code>(2/3)πr³</code>."},
+  {s:"Maths",k:["mean","median","mode","probability","empirical","statistics"],t:"Statistics & Probability",a:"• <b>Empirical Formula:</b> <code>3 Median = Mode + 2 Mean</code><br>• <b>Probability:</b> <code>P(E) = Favourable outcomes / Total outcomes</code> | <code>P(E) + P(not E) = 1</code> | <code>0 ≤ P(E) ≤ 1</code>."},
+  {s:"SST",k:["non cooperation","civil disobedience","dandi","gandhi","jallianwala","nationalism in india","rowlatt"],t:"Nationalism in India (History Ch 2)",a:"• <b>1919:</b> Rowlatt Act & Jallianwala Bagh Massacre (13 April 1919).<br>• <b>1920–22:</b> Non-Cooperation Movement (Chauri Chaura incident ke baad wapas liya gaya).<br>• <b>1930:</b> Dandi March (12 March–6 April, Salt Law toda) → Civil Disobedience Movement."},
+  {s:"SST",k:["nationalism in europe","frederic sorrieu","napoleon","mazzini","bismarck","unification"],t:"Nationalism in Europe (History Ch 1)",a:"• <b>1804:</b> Napoleonic Code (Civil Code).<br>• <b>1815:</b> Treaty of Vienna (Duke Metternich).<br>• <b>Unification:</b> Italy (Mazzini, Cavour, Garibaldi - 1861) | Germany (Otto von Bismarck, Blood & Iron - 1871)."},
+  {s:"SST",k:["soil","alluvial","black soil","laterite","resource","sustainable"],t:"Resources & Soil Types (Geography)",a:"• <b>Alluvial Soil:</b> Sabse fertile (Khadar = new, Bangar = old), Northern Plains mein.<br>• <b>Black Soil (Regur):</b> Cotton ke liye best, Deccan Trap mein.<br>• <b>Laterite Soil:</b> Heavy rainfall leaching se banti hai (Tea/Coffee/Cashew)."},
+  {s:"SST",k:["power sharing","belgium","sri lanka","federalism","panchayati","decentralisation"],t:"Power Sharing & Federalism (Civics)",a:"• <b>Power Sharing Forms:</b> Horizontal (Legislature, Executive, Judiciary), Vertical (Central, State, Local).<br>• <b>73rd Amendment (1992):</b> Panchayati Raj / Local Government ko constitutional status mila."},
+  {s:"SST",k:["gdp","sector","primary","secondary","tertiary","credit","rbi","shg","globalisation","wto"],t:"Economics Core Concepts",a:"• <b>3 Sectors:</b> Primary (Agriculture), Secondary (Manufacturing), Tertiary (Services - highest GDP share in India).<br>• <b>RBI:</b> Formal credit (Banks/Cooperatives) ko supervise karta hai.<br>• <b>SHG:</b> Self Help Groups gareeb mahilaon ko bina collateral loan dilate hain."},
+  {s:"English",k:["letter","formal letter","editor","complaint","order","format","reported speech","tense","modal"],t:"English Grammar & Letter Format",a:"• <b>Formal Letter Format:</b> Sender's Address → Date → Receiver's Address → Subject → Salutation (Sir/Madam) → Body (3 paras) → Complimentary Close (Yours sincerely) → Name.<br>• <b>Reported Speech:</b> Present → Past (is→was, will→would, can→could, today→that day)."}
+];
+function solveMathDoubt(q){
+  const s=q.replace(/²/g,"^2").replace(/×/g,"*").replace(/÷/g,"/").replace(/−/g,"-").trim();
+  const qm=s.match(/([+-]?\d*\.?\d*)\s*x\^2\s*([+-]\s*\d*\.?\d*)\s*x\s*([+-]\s*\d+\.?\d*)\s*=\s*0/i);
+  if(qm){
+    const parseC=(str,def)=>{const c=str.replace(/\s+/g,"");if(c===""||c==="+")return def;if(c==="-")return -def;return parseFloat(c);};
+    const a=parseC(qm[1],1),b=parseC(qm[2],1),c=parseFloat(qm[3].replace(/\s+/g,""));
+    if(!isNaN(a)&&!isNaN(b)&&!isNaN(c)&&a!==0){
+      const D=b*b-4*a*c;
+      let out=`<b>Quadratic Equation Step-by-Step:</b><br>Given: <code>${a}x² ${b>=0?"+ "+b:"- "+Math.abs(b)}x ${c>=0?"+ "+c:"- "+Math.abs(c)} = 0</code><br>`;
+      out+=`• Comparing with ax² + bx + c = 0: <code>a = ${a}, b = ${b}, c = ${c}</code><br>`;
+      out+=`• Discriminant <code>D = b² - 4ac = (${b})² - 4(${a})(${c}) = ${D}</code><br>`;
+      if(D>0){
+        const r1=((-b+Math.sqrt(D))/(2*a)).toFixed(3).replace(/\.?0+$/,"");
+        const r2=((-b-Math.sqrt(D))/(2*a)).toFixed(3).replace(/\.?0+$/,"");
+        out+=`• Since D > 0, <b>2 distinct real roots</b>:<br><code>x = (-b ± √D) / 2a</code><br><b>Answer:</b> <code>x = ${r1}</code> aur <code>x = ${r2}</code>`;
+      }else if(D===0){
+        const r=(-b/(2*a)).toFixed(3).replace(/\.?0+$/,"");
+        out+=`• Since D = 0, <b>2 equal real roots</b>:<br><b>Answer:</b> <code>x = ${r}, ${r}</code>`;
+      }else{
+        out+=`• Since D < 0, <b>No real roots</b> exist (imaginary roots).`;
+      }
+      return {t:"Math Solver • Quadratic Equation",a:out};
+    }
+  }
+  const pm=s.match(/^(\d+(?:\.\d+)?)\s*%\s*(?:of)?\s*(\d+(?:\.\d+)?)$/i);
+  if(pm){
+    const pct=parseFloat(pm[1]),num=parseFloat(pm[2]);
+    return {t:"Percentage Calculation",a:`<code>${pct}% of ${num} = (${pct} / 100) × ${num} = <b>${(pct*num/100).toFixed(4).replace(/\.?0+$/,"")}</b></code>`};
+  }
+  const clean=s.replace(/^(solve|calculate|what is|find|=)\s+/i,"").replace(/\s+/g,"");
+  if(/^[0-9+\-*/().^]+$/.test(clean)&&/[+\-*/^]/.test(clean)){
+    try{
+      const expr=clean.replace(/\^/g,"**");
+      const val=Function('"use strict";return ('+expr+')')();
+      if(typeof val==="number"&&isFinite(val)){
+        return {t:"Instant Math Calculator",a:`Expression: <code>${clean}</code><br><b>Answer:</b> <code>${Number(val.toFixed(6))}</code>`};
+      }
+    }catch(e){}
+  }
+  return null;
+}
+function findLocalDoubt(q){
+  const ql=q.toLowerCase();
+  let best=null,bestScore=0;
+  for(const item of DOUBT_KB){
+    if(doubtSubj!=="All"&&item.s!==doubtSubj)continue;
+    let sc=0;
+    for(const kw of item.k){if(ql.includes(kw))sc+=kw.length+2;}
+    if(sc>bestScore){bestScore=sc;best=item;}
+  }
+  if(!best&&doubtSubj!=="All"){
+    for(const item of DOUBT_KB){
+      let sc=0;
+      for(const kw of item.k){if(ql.includes(kw))sc+=kw.length+2;}
+      if(sc>bestScore){bestScore=sc;best=item;}
+    }
+  }
+  return bestScore>=3?best:null;
+}
+function getDoubtChat(){return JSON.parse(localStorage.getItem("sc_doubt_chat_v1")||"[]");}
+function saveDoubtChat(arr){localStorage.setItem("sc_doubt_chat_v1",JSON.stringify(arr.slice(-30)));}
+function renderDoubtChat(){
+  const list=getDoubtChat(),box=$("doubtChat");
+  if(!list.length){
+    box.innerHTML=`<div class="ds-msg ds-bot">👋 Namaste <b>${getP()}</b>! Main hoon <b>AI Doubt Solver</b>.<br>Class 10 Maths, Science, SST ya English ka koi bhi doubt poocho — formula, equation solve, ya concept!</div>`;
+    return;
+  }
+  box.innerHTML=list.map((m,idx)=>m.r==="u"?`<div class="ds-msg ds-user">${m.txt}</div>`:`<div class="ds-msg ds-bot"><div style="font-size:12px;color:var(--gold);font-weight:800;margin-bottom:4px">${m.title||"AI Doubt Solver"}</div><div>${m.txt}</div><div class="ds-act"><button class="ds-abtn" onclick="speakDoubt(${idx})">🔊 Suno</button><button class="ds-abtn" onclick="saveDoubtItem(${idx})">📌 Save</button></div></div>`).join("");
+  box.scrollTop=box.scrollHeight;
+}
+function setDoubtSubj(s,el){
+  doubtSubj=s;
+  document.querySelectorAll("#doubtSubjChips .ds-chip").forEach(b=>b.classList.remove("active"));
+  if(el)el.classList.add("active");
+}
+function sendDoubtChip(txt){$("doubtInp").value=txt;askDoubt();}
+function clearDoubtChat(){localStorage.removeItem("sc_doubt_chat_v1");renderDoubtChat();showToast("Doubt chat cleared!");}
+function speakDoubt(idx){
+  const list=getDoubtChat(),m=list[idx];if(!m)return;
+  const plain=m.txt.replace(/<[^>]+>/g," ");
+  try{if("speechSynthesis" in window){window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(plain);u.lang="en-IN";window.speechSynthesis.speak(u);}else{showToast("Voice not supported here");}}catch(e){showToast("Voice unavailable");}
+}
+function saveDoubtItem(idx){
+  const list=getDoubtChat(),m=list[idx];if(!m)return;
+  const q=(list[idx-1]&&list[idx-1].r==="u")?list[idx-1].txt:(m.title||"Doubt");
+  const saved=JSON.parse(localStorage.getItem("sc_saved_doubts_v1")||"[]");
+  saved.unshift({q,t:m.title||"Answer",a:m.txt});
+  localStorage.setItem("sc_saved_doubts_v1",JSON.stringify(saved.slice(0,30)));
+  showToast("Doubt saved to 📌 Saved!");
+}
+function toggleSavedDoubts(){
+  const box=$("savedDoubtsBox");
+  const show=box.style.display!=="block";
+  box.style.display=show?"block":"none";
+  if(show)renderSavedDoubts();
+}
+function renderSavedDoubts(){
+  const saved=JSON.parse(localStorage.getItem("sc_saved_doubts_v1")||"[]");
+  const el=$("savedDoubtsList");
+  if(!saved.length){el.innerHTML="<div style='color:var(--mut)'>Abhi koi doubt save nahi kiya hai.</div>";return;}
+  el.innerHTML=saved.map((d,i)=>`<div style="padding:8px;border-bottom:1px solid rgba(255,255,255,.1)"><div style="display:flex;justify-content:space-between;gap:6px"><b style="color:var(--cyan)">Q: ${d.q}</b><button class="cdel" onclick="delSavedDoubt(${i})">🗑️</button></div><div style="margin-top:4px;color:#e2e8f0">${d.a}</div></div>`).join("");
+}
+function delSavedDoubt(i){
+  const saved=JSON.parse(localStorage.getItem("sc_saved_doubts_v1")||"[]");
+  saved.splice(i,1);localStorage.setItem("sc_saved_doubts_v1",JSON.stringify(saved));renderSavedDoubts();
+}
+function toggleDoubtKeyBox(){
+  const b=$("doubtKeyBox");b.style.display=b.style.display!=="block"?"block":"none";
+  $("doubtKeyInp").value=localStorage.getItem("sc_gemini_key")||"";
+}
+function saveDoubtKey(){
+  const k=$("doubtKeyInp").value.trim();
+  if(k){localStorage.setItem("sc_gemini_key",k);showToast("Gemini AI Key saved!");}
+  else{localStorage.removeItem("sc_gemini_key");showToast("AI Key removed!");}
+  $("doubtKeyBox").style.display="none";
+}
+async function askDoubt(){
+  if(doubtBusy)return;
+  const q=$("doubtInp").value.trim();
+  if(!q){showToast("Pehle apna doubt likho!");return;}
+  $("doubtInp").value="";
+  const chat=getDoubtChat();
+  chat.push({r:"u",txt:q.replace(/</g,"&lt;")});
+  saveDoubtChat(chat);renderDoubtChat();
+  doubtBusy=true;$("doubtSendBtn").innerText="⏳ Solving...";
+  try{
+    const gKey=localStorage.getItem("sc_gemini_key")||"";
+    if(gKey){
+      try{
+        const res=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${encodeURIComponent(gKey)}`,{
+          method:"POST",headers:{"Content-Type":"application/json"},
+          body:JSON.stringify({contents:[{parts:[{text:`You are AI Doubt Solver, a friendly Class 10 CBSE/NCERT tutor in India. Answer clearly in concise Hinglish/English with bullet points and formulas. Subject filter: ${doubtSubj}. Student doubt: ${q}`}]}]})
+        });
+        const data=await res.json();
+        const ans=data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if(ans){
+          const fmt=ans.replace(/</g,"&lt;").replace(/\*\*(.*?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>");
+          chat.push({r:"b",title:"✨ AI Doubt Solver (Gemini AI)",txt:fmt});
+          saveDoubtChat(chat);renderDoubtChat();return;
+        }
+      }catch(e){}
+    }
+    const mathAns=solveMathDoubt(q);
+    if(mathAns){
+      chat.push({r:"b",title:mathAns.t,txt:mathAns.a});
+      saveDoubtChat(chat);renderDoubtChat();return;
+    }
+    const kbAns=findLocalDoubt(q);
+    if(kbAns){
+      chat.push({r:"b",title:`📚 ${kbAns.t}`,txt:kbAns.a});
+      saveDoubtChat(chat);renderDoubtChat();return;
+    }
+    let wikiAns=null;
+    try{
+      const sr=await fetch(`https://en.wikipedia.org/w/api.php?action=opensearch&search=${encodeURIComponent(q)}&limit=1&namespace=0&format=json&origin=*`);
+      const sd=await sr.json();
+      if(sd&&sd[1]&&sd[1][0]){
+        const sumR=await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(sd[1][0])}`);
+        const sumD=await sumR.json();
+        if(sumD&&sumD.extract){
+          wikiAns={title:`🌐 ${sumD.title}`,txt:sumD.extract};
+        }
+      }
+    }catch(e){}
+    if(wikiAns){
+      chat.push({r:"b",title:wikiAns.title,txt:wikiAns.txt});
+      saveDoubtChat(chat);renderDoubtChat();
+    }else{
+      chat.push({r:"b",title:"💡 AI Doubt Solver",txt:`Is topic ka exact answer local NCERT bank mein nahi mila. Try karein:<br>• Short keywords likhein (jaise <code>Ohm law</code>, <code>Mirror formula</code>, <code>Baking soda</code>, <code>Non-cooperation</code>)<br>• Ya math equation <code>ax^2 + bx + c = 0</code> form mein likhein<br>• Ya upar ⚙️ button se apna Gemini API Key add karke full AI mode chalu karein!`});
+      saveDoubtChat(chat);renderDoubtChat();
+    }
+  }finally{
+    doubtBusy=false;$("doubtSendBtn").innerText="🚀 Solve Doubt";
+  }
+}
+
+
+let camStream=null;
+function handleDoubtPhoto(inp){
+  const file=inp.files&&inp.files[0];if(!file)return;
+  const r=new FileReader();
+  r.onload=e=>solveDoubtImage(e.target.result);
+  r.readAsDataURL(file);
+  inp.value="";
+}
+async function openLiveCam(){
+  try{
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){$("doubtCamInp").click();return;}
+    camStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}});
+    $("camVideo").srcObject=camStream;
+    $("camModal").style.display="flex";
+  }catch(e){
+    showToast("Camera permission nahi mili — Photo select karein!");
+    $("doubtCamInp").click();
+  }
+}
+function closeLiveCam(){
+  $("camModal").style.display="none";
+  if(camStream){camStream.getTracks().forEach(t=>t.stop());camStream=null;}
+}
+function captureLiveCam(){
+  const v=$("camVideo"),c=$("camCanvas");
+  c.width=v.videoWidth||640;c.height=v.videoHeight||480;
+  c.getContext("2d").drawImage(v,0,0,c.width,c.height);
+  const dataUrl=c.toDataURL("image/jpeg",0.85);
+  closeLiveCam();
+  solveDoubtImage(dataUrl);
+}
+function loadTesseract(){
+  return new Promise((res,rej)=>{
+    if(window.Tesseract){res(window.Tesseract);return;}
+    const sc=document.createElement("script");
+    sc.src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";
+    sc.onload=()=>res(window.Tesseract);
+    sc.onerror=()=>rej(new Error("OCR load failed"));
+    document.head.appendChild(sc);
+  });
+}
+async function solveDoubtImage(dataUrl){
+  if(doubtBusy)return;
+  doubtBusy=true;$("doubtSendBtn").innerText="📷 Reading...";
+  const chat=getDoubtChat();
+  chat.push({r:"u",txt:`<img src="${dataUrl}" style="max-width:180px;border-radius:10px;display:block;margin-bottom:4px" />📷 Scanned Question`});
+  saveDoubtChat(chat);renderDoubtChat();
+  try{
+    const gKey=localStorage.getItem("sc_gemini_key")||"";
+    if(gKey){
+      const b64=dataUrl.split(",")[1];
+      const res=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${encodeURIComponent(gKey)}`,{
+        method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({contents:[{parts:[{text:"Read the Class 10 question from this image and solve it step-by-step in clear Hinglish/English."},{inlineData:{mimeType:"image/jpeg",data:b64}}]}]})
+      });
+      const data=await res.json();
+      const ans=data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if(ans){
+        const fmt=ans.replace(/</g,"&lt;").replace(/\*\*(.*?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>");
+        chat.push({r:"b",title:"📷✨ Vision AI Answer",txt:fmt});
+        saveDoubtChat(chat);renderDoubtChat();return;
+      }
+    }
+    showToast("Photo scan ho raha hai (OCR)...");
+    const T=await loadTesseract();
+    const out=await T.recognize(dataUrl,"eng");
+    const txt=(out&&out.data&&out.data.text?out.data.text:"").replace(/\s+/g," ").trim();
+    if(!txt){
+      chat.push({r:"b",title:"📷 Photo Scanner",txt:"Photo clear nahi tha ya text read nahi hua. Saaf photo khinchein ya question type karein!"});
+      saveDoubtChat(chat);renderDoubtChat();return;
+    }
+    $("doubtInp").value=txt;
+    const mathAns=solveMathDoubt(txt);
+    const kbAns=findLocalDoubt(txt);
+    if(mathAns){
+      chat.push({r:"b",title:`📷 ${mathAns.t}`,txt:`<b>Scanned:</b> <code>${txt.slice(0,120)}</code><br><br>${mathAns.a}`});
+      saveDoubtChat(chat);renderDoubtChat();
+    }else if(kbAns){
+      chat.push({r:"b",title:`📷 ${kbAns.t}`,txt:`<b>Scanned:</b> <code>${txt.slice(0,120)}</code><br><br>${kbAns.a}`});
+      saveDoubtChat(chat);renderDoubtChat();
+    }else{
+      chat.push({r:"b",title:"📷 Text Extracted!",txt:`<b>Read Text:</b> <i>${txt.slice(0,220)}</i><br><br>Text input box mein daal diya gaya hai — zaroorat ho toh edit karke <b>🚀 Solve Doubt</b> dabaein!`});
+      saveDoubtChat(chat);renderDoubtChat();
+    }
+  }catch(e){
+    chat.push({r:"b",title:"📷 Scanner Info",txt:"Offline hone par OCR load nahi ho paya. Question ko type karke <b>🚀 Solve Doubt</b> dabaein!"});
+    saveDoubtChat(chat);renderDoubtChat();
+  }finally{
+    doubtBusy=false;$("doubtSendBtn").innerText="🚀 Solve Doubt";
+  }
+}
+
+const EXAM_BANK=[
+  {s:"Maths",q:"If HCF(26, 91) = 13, then LCM(26, 91) is:",o:["182","91","26","364"],a:0},
+  {s:"Maths",q:"The zeroes of polynomial x² - 5x + 6 are:",o:["2, 3","-2, -3","1, 6","-1, 6"],a:0},
+  {s:"Maths",q:"Discriminant of 2x² - 4x + 3 = 0 is:",o:["-8","8","0","4"],a:0},
+  {s:"Maths",q:"The 10th term of AP: 2, 7, 12, ... is:",o:["47","45","52","42"],a:0},
+  {s:"Maths",q:"Value of sin²30° + cos²30° is:",o:["1","0","1/2","√3/2"],a:0},
+  {s:"Maths",q:"Distance of point P(3, 4) from origin (0, 0) is:",o:["5","7","1","25"],a:0},
+  {s:"Maths",q:"How many tangents can a circle have from an external point?",o:["2","1","Infinite","0"],a:0},
+  {s:"Maths",q:"If 3 Median = Mode + k Mean, then k equals:",o:["2","3","1","4"],a:0},
+  {s:"Science",q:"SI unit of electric resistance is:",o:["Ohm (Ω)","Ampere","Volt","Watt"],a:0},
+  {s:"Science",q:"Which mirror is used as a rear-view mirror in vehicles?",o:["Convex mirror","Concave mirror","Plane mirror","Cylindrical mirror"],a:0},
+  {s:"Science",q:"Chemical formula of Baking Soda is:",o:["NaHCO₃","Na₂CO₃","CaOCl₂","CaSO₄"],a:0},
+  {s:"Science",q:"pH of pure water at 25°C is:",o:["7","0","14","5"],a:0},
+  {s:"Science",q:"Which plant hormone inhibits growth (wilting of leaves)?",o:["Abscisic acid","Auxin","Gibberellin","Cytokinin"],a:0},
+  {s:"Science",q:"Power of a lens of focal length +50 cm is:",o:["+2 D","-2 D","+0.5 D","+5 D"],a:0},
+  {s:"Science",q:"Breakdown of pyruvate to give CO₂, water and energy takes place in:",o:["Mitochondria","Cytoplasm","Chloroplast","Nucleus"],a:0},
+  {s:"Science",q:"Myopia is corrected by using:",o:["Concave lens","Convex lens","Bifocal lens","Prism"],a:0},
+  {s:"SST",q:"Who founded 'Young Italy'?",o:["Giuseppe Mazzini","Bismarck","Napoleon","Cavour"],a:0},
+  {s:"SST",q:"Jallianwala Bagh Massacre took place on:",o:["13 April 1919","13 April 1920","26 Jan 1930","15 Aug 1947"],a:0},
+  {s:"SST",q:"Which soil is best suited for growing cotton?",o:["Black soil","Alluvial soil","Laterite soil","Arid soil"],a:0},
+  {s:"SST",q:"Which sector contributes the largest share to India's GDP?",o:["Tertiary","Primary","Secondary","Quaternary"],a:0},
+  {s:"SST",q:"73rd Constitutional Amendment (1992) is related to:",o:["Panchayati Raj","Fundamental Rights","GST","Election Commission"],a:0},
+  {s:"English",q:"In 'A Letter to God', Lencho asked God for:",o:["100 pesos","50 pesos","1000 pesos","70 pesos"],a:0},
+  {s:"English",q:"Who is the author of 'Nelson Mandela: Long Walk to Freedom'?",o:["Nelson Mandela","Ruskin Bond","Robert Frost","Anne Frank"],a:0},
+  {s:"English",q:"In 'Dust of Snow', the poet's mood changed because of:",o:["A crow & hemlock tree","A cuckoo & mango tree","Rain","Sunshine"],a:0}
+];
+let exState={qs:[],ans:[],idx:0,sec:900,iv:null,marksPerQ:1,startTs:0};
+function renderExamPrev(){
+  const prev=JSON.parse(localStorage.getItem("sc_exam_hist_v1")||"[]");
+  $("exPrevBox").innerHTML=prev.length?`<b>Pichle Attempts:</b><br>${prev.slice(0,4).map(p=>`• ${p.date} | ${p.subj}: <b>${p.score}/${p.max}</b> (${p.acc}%)`).join("<br>")}`:"Abhi koi mock exam nahi diya hai.";
+}
+function startExamSim(){
+  const subj=$("exSubjSel").value,mode=$("exModeSel").value;
+  let pool=subj==="All"?[...EXAM_BANK]:EXAM_BANK.filter(x=>x.s===subj);
+  while(pool.length<(mode==="board"?20:10))pool=pool.concat(EXAM_BANK);
+  pool=pool.sort(()=>Math.random()-0.5).slice(0,mode==="board"?20:10);
+  exState={qs:pool,ans:Array(pool.length).fill(null),idx:0,sec:mode==="board"?10800:900,iv:null,marksPerQ:mode==="board"?4:1,startTs:Date.now()};
+  $("exSetup").style.display="none";$("exResult").style.display="none";$("exPlay").style.display="block";
+  if(exState.iv)clearInterval(exState.iv);
+  exState.iv=setInterval(()=>{
+    exState.sec--;
+    const h=Math.floor(exState.sec/3600),m=Math.floor((exState.sec%3600)/60),s=exState.sec%60;
+    $("exTimerBadge").innerText=(h?h+":":"")+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+    if(exState.sec<=0)submitExamSim();
+  },1000);
+  renderExamQ();
+}
+function renderExamQ(){
+  const q=exState.qs[exState.idx];
+  $("exQNum").innerText=`Q ${exState.idx+1}/${exState.qs.length}`;
+  $("exSubjTag").innerText=q.s;
+  $("exQText").innerText=q.q;
+  $("exOpts").innerHTML=q.o.map((opt,oi)=>`<button class="tbtn ${exState.ans[exState.idx]===oi?"active":""}" style="text-align:left;padding:11px" onclick="pickExamOpt(${oi})">${String.fromCharCode(65+oi)}. ${opt}</button>`).join("");
+  $("exPalette").innerHTML=exState.qs.map((_,i)=>`<button class="ex-dot ${exState.ans[i]!==null?"ans":""} ${i===exState.idx?"cur":""}" onclick="exState.idx=${i};renderExamQ()">${i+1}</button>`).join("");
+}
+function pickExamOpt(oi){exState.ans[exState.idx]=oi;renderExamQ();}
+function navExam(d){const n=exState.idx+d;if(n>=0&&n<exState.qs.length){exState.idx=n;renderExamQ();}}
+function submitExamSim(){
+  if(exState.iv){clearInterval(exState.iv);exState.iv=null;}
+  let right=0,unans=0;const weak={};
+  exState.qs.forEach((q,i)=>{
+    if(exState.ans[i]===null)unans++;
+    else if(exState.ans[i]===q.a)right++;
+    else weak[q.s]=(weak[q.s]||0)+1;
+  });
+  const score=right*exState.marksPerQ,max=exState.qs.length*exState.marksPerQ;
+  const acc=Math.round((right/exState.qs.length)*100);
+  const mins=Math.max(1,Math.round((Date.now()-exState.startTs)/60000));
+  const hist=JSON.parse(localStorage.getItem("sc_exam_hist_v1")||"[]");
+  hist.unshift({date:new Date().toLocaleDateString("en-IN"),subj:$("exSubjSel").value,score,max,acc});
+  localStorage.setItem("sc_exam_hist_v1",JSON.stringify(hist.slice(0,15)));
+  addXP(right*2);addCoins(right);
+  $("exPlay").style.display="none";$("exResult").style.display="block";$("exTimerBadge").innerText="Done";
+  const wk=Object.keys(weak).join(", ")||"None (Great job!)";
+  const revHtml=exState.qs.map((q,i)=>{const u=exState.ans[i],ok=u===q.a;return `<div style="padding:6px;border-bottom:1px solid rgba(255,255,255,.1);font-size:12px"><b>Q${i+1}:</b> ${q.q}<br><span style="color:${ok?"var(--ok)":"var(--err)"}">Your: ${u!==null?q.o[u]:"Skipped"}</span> | <span style="color:var(--ok)">Ans: ${q.o[q.a]}</span></div>`;}).join("");
+  $("exResult").innerHTML=`<div style="text-align:center;margin-bottom:10px"><b style="font-size:20px;color:var(--gold)">Score: ${score} / ${max} (${acc}%)</b><div style="font-size:13px;color:var(--mut);margin-top:4px">Time: ${mins} min • Unanswered: ${unans} • Weak Subjects: ${wk}</div></div><div style="max-height:200px;overflow-y:auto;margin-bottom:10px;background:rgba(2,6,23,.45);border-radius:10px;padding:6px">${revHtml}</div><button class="btn bp" onclick="$('exResult').style.display='none';$('exSetup').style.display='block';renderExamPrev()">🔄 New Mock Exam</button>`;
+}
+
+const STORE_ITEMS=[
+  {id:"av_crown",name:"👑 Topper Crown Avatar",cost:50,val:"👑"},
+  {id:"av_rocket",name:"🚀 Space Ace Avatar",cost:80,val:"🚀"},
+  {id:"av_brain",name:"🧠 Genius Brain Avatar",cost:120,val:"🧠"}
+];
+function applySavedPrefs(){
+  if(localStorage.getItem("sc_theme")==="light")document.body.classList.add("light-mode");
+  const fs=localStorage.getItem("sc_fs")||"md";
+  document.body.classList.remove("fs-sm","fs-lg");
+  if(fs==="sm")document.body.classList.add("fs-sm");
+  if(fs==="lg")document.body.classList.add("fs-lg");
+}
+function toggleThemeMode(){
+  const isL=document.body.classList.toggle("light-mode");
+  localStorage.setItem("sc_theme",isL?"light":"dark");
+  $("themeBtn").innerText=isL?"Light":"Dark";
+}
+function setFontSize(sz){localStorage.setItem("sc_fs",sz);
+
+let activeSecTick=0;
+function startActiveXPTimer(){
+  setInterval(()=>{
+    if(typeof document!=="undefined"&&document.visibilityState==="hidden")return;
+    activeSecTick++;
+    if(activeSecTick>=60){
+      activeSecTick=0;
+      const today=new Date().toISOString().slice(0,10);
+      const mins=(+localStorage.getItem("sc_act_m_"+today)||0)+1;
+      localStorage.setItem("sc_act_m_"+today,mins);
+      const totM=(+localStorage.getItem("sc_act_total_m")||0)+1;
+      localStorage.setItem("sc_act_total_m",totM);
+      addXP(2);
+    }
+  },1000);
+}
+startActiveXPTimer();
+
+applySavedPrefs();showToast("Font size updated!");}
+function toggleRemPref(){
+  const cur=localStorage.getItem("sc_rem_on")!=="0";
+  localStorage.setItem("sc_rem_on",cur?"0":"1");
+  $("remBtn").innerText=cur?"OFF":"ON";
+}
+function renderSettings(){
+  $("themeBtn").innerText=document.body.classList.contains("light-mode")?"Light":"Dark";
+  $("remBtn").innerText=localStorage.getItem("sc_rem_on")==="0"?"OFF":"ON";
+  if($("langSel"))$("langSel").value=localStorage.getItem("sc_lang")||"hinglish";
+  const coins=+localStorage.getItem("coins_pts")||0;
+  $("storeCoins").innerText=coins+" 🪙";
+  const owned=JSON.parse(localStorage.getItem("sc_owned_items")||"[]");
+  $("rewardStoreList").innerHTML=STORE_ITEMS.map(it=>{
+    const has=owned.includes(it.id);
+    return `<div class="tt-row"><span>${it.name}</span><button class="ibtn" onclick="buyStoreItem('${it.id}')">${has?"Equip":"Buy "+it.cost+"🪙"}</button></div>`;
+  }).join("");
+}
+function buyStoreItem(id){
+  const it=STORE_ITEMS.find(x=>x.id===id);if(!it)return;
+  const owned=JSON.parse(localStorage.getItem("sc_owned_items")||"[]");
+  if(owned.includes(id)){localStorage.setItem("sc_avatar",it.val);showToast(it.val+" Avatar equipped!");return;}
+  let coins=+localStorage.getItem("coins_pts")||0;
+  if(coins<it.cost){showToast("Itne coins nahi hain! Quiz khel kar kamao.");return;}
+  coins-=it.cost;localStorage.setItem("coins_pts",coins);
+  owned.push(id);localStorage.setItem("sc_owned_items",JSON.stringify(owned));
+  localStorage.setItem("sc_avatar",it.val);updCoinsBadge();renderSettings();showToast(it.name+" unlocked!");
+}
+function unlockAdmin(){
+  const pin=$("adminPinInp").value.trim();
+  if(pin==="1010"||pin==="2026"){
+    $("adminBox").style.display="block";showToast("Sunny Admin unlocked!");
+  }else{showToast("Wrong PIN! (Default: 1010)");}
+}
+async function postAdminAnn(){
+  const txt=$("admAnnInp").value.trim();if(!txt)return;
+  try{
+    await fetch(`${FB}/announcement.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:txt,ts:Date.now()})});
+    $("admAnnInp").value="";showToast("Announcement posted live!");
+  }catch(e){showToast("Post failed!");}
+}
+async function loadAdminReports(){
+  const el=$("admReportsList");el.innerText="Loading...";
+  try{
+    const r=await fetch(`${FB}/reports.json`);const d=await r.json();
+    if(!d){el.innerText="Koi report nahi hai.";return;}
+    el.innerHTML=Object.values(d).slice(-10).reverse().map(x=>`<div style="padding:4px 0;border-bottom:1px solid rgba(255,255,255,.1)">🚩 <b>${x.reported}</b>: ${x.text} <span style="opacity:.6">(by ${x.by})</span></div>`).join("");
+  }catch(e){el.innerText="Load failed.";}
+}
+
+const MIND_MAPS={
+  Science:[
+    {t:"⚡ Electricity (Physics Ch 12)",nodes:["Charge (Q = It)","Current (I = Q/t, Ampere)","Ohm's Law (V = IR)","Series: R = R₁+R₂","Parallel: 1/R = 1/R₁+1/R₂","Power: P = VI = I²R"],yt:"https://www.youtube.com/results?search_query=class+10+electricity+one+shot+cbse"},
+    {t:"🔦 Light: Reflection & Refraction",nodes:["Mirror: 1/f = 1/v + 1/u","Lens: 1/f = 1/v - 1/u","Snell's Law: sin i / sin r = n","Power: P = 1/f(m) Dioptre"],yt:"https://www.youtube.com/results?search_query=class+10+light+reflection+refraction+one+shot"},
+    {t:"🧪 Chemical Reactions & Carbon",nodes:["Combination / Decomposition","Displacement / Redox","Acids (pH<7) & Bases (pH>7)","Homologous Series (-CH₂-)","Esterification & Soap Micelles"],yt:"https://www.youtube.com/results?search_query=class+10+chemical+reactions+carbon+compounds+one+shot"}
+  ],
+  Maths:[
+    {t:"📐 Quadratic & AP",nodes:["D = b² - 4ac","x = (-b ± √D)/2a","AP: aₙ = a + (n-1)d","Sₙ = n/2 [2a + (n-1)d]"],yt:"https://www.youtube.com/results?search_query=class+10+quadratic+equations+ap+one+shot"},
+    {t:"📏 Trigonometry & Mensuration",nodes:["sin²θ + cos²θ = 1","1 + tan²θ = sec²θ","Cone CSA = πrl, Vol = ⅓πr²h","Sphere SA = 4πr², Vol = 4/3πr³"],yt:"https://www.youtube.com/results?search_query=class+10+trigonometry+surface+area+one+shot"}
+  ],
+  SST:[
+    {t:"🌍 Nationalism in India & Europe",nodes:["1919 Rowlatt & Jallianwala","1920 Non-Cooperation","1930 Dandi March (Salt Law)","1871 German Unification (Bismarck)"],yt:"https://www.youtube.com/results?search_query=class+10+nationalism+in+india+one+shot"}
+  ]
+};
+function renderMindMaps(subj,el){
+  if(el){document.querySelectorAll("#mmSubjChips .ds-chip").forEach(b=>b.classList.remove("active"));el.classList.add("active");}
+  const list=MIND_MAPS[subj]||MIND_MAPS.Science;
+  $("mmList").innerHTML=list.map(m=>`<div class="mm-node"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><b style="color:var(--cyan);font-size:13.5px">${m.t}</b><a href="${m.yt}" target="_blank" style="color:var(--gold);font-size:12px;font-weight:800;text-decoration:none">▶ Video</a></div><div class="mm-sub">${m.nodes.map(n=>`<span class="mm-tag">${n}</span>`).join("")}</div></div>`).join("");
+}
+function genAINotes(){
+  const q=$("aiGenInp").value.trim();if(!q){showToast("Topic likho!");return;}
+  const kb=findLocalDoubt(q);
+  const ql=q.toLowerCase();
+  const relQ=EXAM_BANK.filter(x=>x.q.toLowerCase().includes(ql)||x.s.toLowerCase().includes(ql)).slice(0,3);
+  let htmlOut=kb?`<div class="mm-node"><b style="color:var(--gold)">📝 ${kb.t}</b><div style="margin-top:6px">${kb.a}</div></div>`:`<div class="mm-node"><b style="color:var(--gold)">📝 Quick Revision: ${q}</b><div style="margin-top:6px">• NCERT definitions aur formulas revise karein.<br>• Previous Year Questions (PYQs) solve karein.<br>• Exact step-by-step answer ke liye <b>AI Doubt Solver</b> use karein!</div></div>`;
+  if(relQ.length){htmlOut+=`<div style="margin-top:8px"><b>🎯 Practice MCQs:</b>${relQ.map((r,i)=>`<div style="margin-top:4px;font-size:12.5px">${i+1}. ${r.q} <span style="color:var(--ok)">(${r.o[r.a]})</span></div>`).join("")}</div>`;}
+  $("aiGenOut").innerHTML=htmlOut;
+}
+
+let curRoom="Maths";
+function openRoom(r,el){
+  curRoom=r;
+  if(el){document.querySelectorAll("#roomChips .ds-chip").forEach(b=>b.classList.remove("active"));el.classList.add("active");}
+  loadRoomMsgs();
+}
+async function loadRoomMsgs(){
+  const box=$("roomMsgs");box.innerHTML="Loading...";
+  try{
+    const res=await fetch(`${FB}/rooms/${curRoom}.json`);const d=await res.json();
+    if(!d){box.innerHTML=`<div style="color:var(--mut)">${curRoom} room mein pehla message bhejein!</div>`;return;}
+    box.innerHTML=Object.values(d).slice(-20).map(m=>`<div style="padding:4px 0;border-bottom:1px solid rgba(255,255,255,.08)"><b style="color:var(--cyan)">${escH(m.u)}:</b> ${escH(m.t)}</div>`).join("");
+    box.scrollTop=box.scrollHeight;
+  }catch(e){box.innerHTML="Offline";}
+}
+async function sendRoomMsg(){
+  const t=$("roomInp").value.trim();if(!t)return;
+  $("roomInp").value="";
+  try{
+    await fetch(`${FB}/rooms/${curRoom}.json`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({u:getP(),t,ts:Date.now()})});
+    loadRoomMsgs();
+  }catch(e){showToast("Send failed");}
+}
+async function loadPoll(){
+  const box=$("pollBox");
+  try{
+    const r=await fetch(`${FB}/polls/latest.json`);const p=await r.json();
+    const poll=p||{q:"Aaj 8:30 PM Live Quiz kis subject ka rakhein?",opts:["Maths","Science","SST","Mixed"],votes:[1,1,1,1]};
+    const tot=poll.votes.reduce((a,b)=>a+b,0)||1;
+    box.innerHTML=`<b style="font-size:13.5px">${escH(poll.q)}</b>`+poll.opts.map((o,i)=>`<div class="poll-opt" onclick="votePoll(${i})"><span>${o}</span><b style="color:var(--gold)">${Math.round((poll.votes[i]/tot)*100)}% (${poll.votes[i]})</b></div>`).join("");
+  }catch(e){box.innerText="Poll offline";}
+}
+async function votePoll(idx){
+  if(localStorage.getItem("sc_voted_poll")===new Date().toISOString().slice(0,10)){showToast("Aaj aap vote kar chuke hain!");return;}
+  try{
+    const r=await fetch(`${FB}/polls/latest.json`);let p=await r.json();
+    if(!p)p={q:"Aaj 8:30 PM Live Quiz kis subject ka rakhein?",opts:["Maths","Science","SST","Mixed"],votes:[1,1,1,1]};
+    p.votes[idx]=(p.votes[idx]||0)+1;
+    await fetch(`${FB}/polls/latest.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(p)});
+    localStorage.setItem("sc_voted_poll",new Date().toISOString().slice(0,10));
+    loadPoll();addXP(2);showToast("Vote counted! +2 XP");
+  }catch(e){}
+}
+async function createPoll(){
+  const q=$("pollQInp").value.trim();if(!q)return;
+  $("pollQInp").value="";
+  try{
+    await fetch(`${FB}/polls/latest.json`,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({q,opts:["Maths","Science","SST","English"],votes:[0,0,0,0]})});
+    localStorage.removeItem("sc_voted_poll");loadPoll();showToast("New poll live!");
+  }catch(e){}
+}
+
+function renderMissions(){
+  const today=new Date().toISOString().slice(0,10);
+  const claimed=JSON.parse(localStorage.getItem("sc_claimed_"+today)||"[]");
+  const hist=JSON.parse(localStorage.getItem("quiz_hist_v1")||"[]");
+  const dChat=getDoubtChat();
+  const exHist=JSON.parse(localStorage.getItem("sc_exam_hist_v1")||"[]");
+  const st=+localStorage.getItem("streak_cnt")||0;
+  const missions=[
+    {id:"m1",t:"Play at least 1 Quiz",done:hist.length>=1,xp:15,coins:10},
+    {id:"m2",t:"Ask 1 Doubt in AI Doubt Solver",done:dChat.length>=2,xp:10,coins:5},
+    {id:"m3",t:"Complete 1 Mock Exam",done:exHist.length>=1,xp:25,coins:15},
+    {id:"m4",t:"Maintain 3-Day Study Streak (Weekly)",done:st>=3,xp:50,coins:30}
+  ];
+  $("missionsList").innerHTML=missions.map(m=>{
+    const isCl=claimed.includes(m.id);
+    const btn=isCl?`<span style="color:var(--ok);font-weight:800;font-size:12px">Claimed ✓</span>`:m.done?`<button class="btn bp" style="margin:0;width:auto;padding:6px 10px;font-size:12px" onclick="claimMission('${m.id}',${m.xp},${m.coins})">Claim +${m.xp}XP</button>`:`<span style="color:var(--mut);font-size:12px">Pending</span>`;
+    return `<div class="tt-row"><span style="flex:1">${m.t} <small style="color:var(--gold)">(+${m.coins}🪙)</small></span>${btn}</div>`;
+  }).join("");
+}
+function claimMission(id,xp,coins){
+  const today=new Date().toISOString().slice(0,10);
+  const claimed=JSON.parse(localStorage.getItem("sc_claimed_"+today)||"[]");
+  if(claimed.includes(id))return;
+  claimed.push(id);localStorage.setItem("sc_claimed_"+today,JSON.stringify(claimed));
+  addXP(xp);addCoins(coins);renderMissions();showToast(`Mission Complete! +${xp} XP & +${coins} Coins`);
+}
+function setAppLang(l){localStorage.setItem("sc_lang",l);showToast("Language updated: "+l.toUpperCase());}
+function exportBackup(){
+  const data=JSON.stringify(localStorage);
+  const blob=new Blob([data],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="target_class10_backup.json";a.click();
+  showToast("Progress backup downloaded!");
+}
+function importBackup(inp){
+  const f=inp.files&&inp.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=e=>{
+    try{
+      const obj=JSON.parse(e.target.result);
+      Object.entries(obj).forEach(([k,v])=>localStorage.setItem(k,v));
+      showToast("Backup restored! Refreshing...");
+      updXPBadge();updCoinsBadge();applySavedPrefs();
+    }catch(err){showToast("Invalid backup file!");}
+  };
+  r.readAsText(f);
+}
+
+applySavedPrefs();
+
 updXPBadge();
 updExamCountdown();
-updCoinsBadge();
 updCoinsBadge();
 trackUser();
 loadAll();
 </script>
+<div class="cam-modal" id="camModal">
+  <div style="width:100%;max-width:420px;background:#0f172a;border:1px solid var(--cyan);border-radius:18px;padding:14px;text-align:center">
+    <b style="color:var(--gold);font-size:15px">📷 Question Camera Scanner</b>
+    <video id="camVideo" autoplay playsinline style="width:100%;border-radius:12px;margin:10px 0;background:#000;max-height:300px"></video>
+    <canvas id="camCanvas" style="display:none"></canvas>
+    <div style="display:flex;gap:8px">
+      <button class="btn bp" style="flex:1;margin:0" onclick="captureLiveCam()">📸 Capture & Solve</button>
+      <button class="ibtn" onclick="closeLiveCam()">✕ Close</button>
+    </div>
+  </div>
+</div>
 <div id="toast"></div>
 </body>
 </html>
