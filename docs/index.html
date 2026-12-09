@@ -162,11 +162,49 @@
     .mm-tag{background:rgba(255,255,255,.1);padding:4px 8px;border-radius:8px;font-size:12px}
     .poll-opt{display:flex;justify-content:space-between;align-items:center;padding:9px 11px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);margin:6px 0;cursor:pointer;font-size:13px}
 
+  
+    /* === NEXT-LEVEL CYBER-AURORA BENTO UI === */
+    body{background:radial-gradient(circle at 15% 10%,rgba(99,102,241,.38),transparent 42%),radial-gradient(circle at 85% 20%,rgba(236,72,153,.28),transparent 45%),radial-gradient(circle at 50% 90%,rgba(6,182,212,.22),transparent 50%),#030712!important;transition:background .4s ease,color .3s ease}
+    body.theme-inferno{background:radial-gradient(circle at 20% 10%,rgba(245,158,11,.32),transparent 45%),radial-gradient(circle at 80% 80%,rgba(239,68,68,.28),transparent 50%),#0c0a09!important;--p:#f59e0b;--pink:#ef4444;--cyan:#fbbf24}
+    body.theme-emerald{background:radial-gradient(circle at 20% 10%,rgba(16,185,129,.32),transparent 45%),radial-gradient(circle at 80% 80%,rgba(6,182,212,.25),transparent 50%),#022c22!important;--p:#10b981;--pink:#34d399;--cyan:#2dd4bf}
+    @keyframes holoRing{0%{box-shadow:0 0 14px rgba(34,211,238,.7),0 0 28px rgba(244,114,182,.4)}50%{box-shadow:0 0 22px rgba(253,224,71,.85),0 0 38px rgba(99,102,241,.6)}100%{box-shadow:0 0 14px rgba(34,211,238,.7),0 0 28px rgba(244,114,182,.4)}}
+    header{background:linear-gradient(135deg,rgba(15,23,42,.78),rgba(49,46,129,.58))!important;backdrop-filter:blur(20px)!important;border-bottom:1px solid rgba(34,211,238,.28)!important;box-shadow:0 12px 40px rgba(0,0,0,.55)!important}
+    .bimg{animation:holoRing 3.5s ease-in-out infinite;border:2.5px solid var(--cyan)!important}
+    .dev-tag{background:linear-gradient(90deg,#fde047,#38bdf8,#f472b6,#fde047)!important;background-size:300%!important;color:#020617!important;box-shadow:0 4px 20px rgba(56,189,248,.4)!important}
+    .card{background:linear-gradient(160deg,rgba(30,41,59,.78),rgba(15,23,42,.88))!important;backdrop-filter:blur(18px)!important;border:1px solid rgba(255,255,255,.12)!important;border-top:1px solid rgba(255,255,255,.26)!important;border-radius:24px!important;box-shadow:0 20px 45px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.12)!important}
+    .tabs5{background:rgba(15,23,42,.75);padding:6px;border-radius:18px;border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);box-shadow:0 10px 25px rgba(0,0,0,.4)}
+    .tabs5 .tbtn{border-radius:13px!important;transition:all .22s cubic-bezier(.34,1.56,.64,1)}
+    .tabs5 .tbtn.active,.tbtn.active{background:linear-gradient(135deg,var(--p),var(--pink))!important;color:#fff!important;box-shadow:0 4px 16px rgba(129,140,248,.5)!important;transform:translateY(-1px)}
+    .btn.bp{background:linear-gradient(135deg,#6366f1,#ec4899)!important;box-shadow:0 5px 0 #3730a3,0 10px 24px rgba(99,102,241,.4)!important;transition:transform .12s ease,box-shadow .12s ease}
+    .btn.bp:active{transform:translateY(3px)!important;box-shadow:0 2px 0 #3730a3,0 4px 10px rgba(99,102,241,.3)!important}
+    .xp-bar-wrap{margin-top:9px;background:rgba(2,6,23,.55);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:3px;display:flex;align-items:center;gap:8px}
+    .xp-bar-track{flex:1;height:7px;background:rgba(255,255,255,.1);border-radius:999px;overflow:hidden}
+    .xp-bar-fill{height:100%;width:10%;background:linear-gradient(90deg,var(--cyan),var(--gold),var(--pink));border-radius:999px;transition:width .5s ease}
+    .xp-bar-lbl{font-size:10.5px;font-weight:800;color:var(--gold);padding-right:6px;white-space:nowrap}
+    .dpanel{background:linear-gradient(180deg,rgba(15,23,42,.96),rgba(30,27,75,.96))!important;backdrop-filter:blur(22px)!important;border-right:1px solid rgba(34,211,238,.38)!important}
+    .ditem{transition:transform .15s ease,background .2s ease}
+    .ditem:active{transform:scale(.97)}
+    #bgFxCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
+    body.fs-active #bgFxCanvas{display:none!important}
+
+  
+    #splashScreen{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at center,#1e1b4b,#020617);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:opacity .45s ease}
+    #splashScreen.hide{opacity:0;pointer-events:none}
+    .off-pill{display:none;background:rgba(245,158,11,.18);border:1px solid rgba(245,158,11,.5);color:#fde68a;font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;text-align:center;margin-bottom:8px}
+    .tabs4m{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px;background:rgba(15,23,42,.75);padding:6px;border-radius:18px;border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px)}
+    .tabs4m .tbtn{padding:10px 4px;font-size:11.5px;border-radius:13px!important}
+
   </style>
 </head>
 <body>
+<canvas id="bgFxCanvas"></canvas>
+<div id="splashScreen">
+  <img src="https://raw.githubusercontent.com/sunnychaudhary0013-lab/TARGET-CLASS-10/main/app/src/main/res/drawable/ic_launcher.png" style="width:84px;height:84px;border-radius:50%;border:3px solid var(--cyan);box-shadow:0 0 28px rgba(34,211,238,.6)" alt="Logo" />
+  <div style="font-size:22px;font-weight:900;background:linear-gradient(90deg,#fff,#fde047);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Target Class 10th</div>
+  <div style="font-size:12px;color:var(--cyan);font-weight:700">Board Prep • AI Doubt Solver • Live Quiz</div>
+</div>
 <header>
-  <div class="dev-tag" onclick="openUsersModal()" style="cursor:pointer">Developed by Sunny 😎 Chaudhary</div>
+  <div class="dev-tag">Developed by Sunny 😎 Chaudhary</div>
   <div class="htop">
     <div class="bwrap">
       <button class="hamb" onclick="toggleDrawer(true)">☰</button>
@@ -178,35 +216,41 @@
   <div class="cbanner"><small id="subjectBadge">Today's Subject</small><b id="chapterBadge">Loading today's chapter...</b></div>
   <div class="notice" id="noticeBar">📢 Sunny's Tip: Roz 8:30 PM Live Quiz zaroor join karein!</div>
   <div class="mrow"><span class="badge ldot" id="liveBadge" style="display:none">LIVE</span><span class="badge" id="dateBadge">Today</span><span class="badge" id="playerBadge">Student</span><span class="badge" id="xpBadge" style="border-color:var(--gold);color:var(--gold)">🔥 0d | ⭐ Rookie</span><span class="badge" id="examBadge" style="border-color:var(--cyan);color:var(--cyan)">⏳ Boards: --d</span><span class="badge" id="coinBadge" style="border-color:var(--pink);color:var(--pink);cursor:pointer" onclick="claimDailyReward()">🪙 0 | 🎁 Claim</span></div>
+  <div class="xp-bar-wrap">
+    <div class="xp-bar-track"><div class="xp-bar-fill" id="hdrXpFill"></div></div>
+    <span class="xp-bar-lbl" id="hdrXpLbl">Rookie • 0 XP</span>
+  </div>
 </header>
 <div class="drawer" id="menuDrawer" onclick="if(event.target===this)toggleDrawer(false)">
   <div class="dpanel">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-      <b style="font-size:16px;color:var(--gold)">Target Class 10th</b>
+      <b style="font-size:16px;color:var(--gold)">More Features</b>
       <button class="ibtn" onclick="toggleDrawer(false)">✕</button>
     </div>
-    <button class="ditem hi" onclick="toggleDrawer(false);switchMode('doubt')">🤖 AI Doubt Solver</button>
     <button class="ditem hi" onclick="toggleDrawer(false);switchMode('tracker')">📊 AI Study Tracker</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('exam')">📝 Exam Simulator</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('mindmap')">🗺️ Mind Maps & Videos</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('community')">🗳️ Community & Polls</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('missions')">🎯 Daily & Weekly Missions</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('dash')">📈 Personal Dashboard</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('weekly')">🏆 Weekly Tournament</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('study')">⏱️ Focus & Mistake Book</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('chat')">💬 Squad Chat</button>
     <button class="ditem" onclick="toggleDrawer(false);switchMode('planner')">📅 Study Timetable</button>
-    <button class="ditem" onclick="toggleDrawer(false);switchMode('settings')">⚙️ Settings, Store & Admin</button>
-    <button class="ditem" onclick="toggleDrawer(false);openUsersModal()">👥 Users Joined</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('dash')">📈 Personal Dashboard</button>
+    <button class="ditem" onclick="toggleDrawer(false);openCbseOfficial()">📄 Official CBSE PYQs ↗</button>
+    <button class="ditem" onclick="toggleDrawer(false);switchMode('settings')">⚙️ Settings & Admin</button>
   </div>
 </div>
 <div class="box">
-  <div class="tabs5">
-    <button class="tbtn active" id="navQuiz" onclick="switchMode('quiz')">📝<br>Quiz</button>
-    <button class="tbtn" id="navGame" onclick="switchMode('game')">🎮<br>Games</button>
-    <button class="tbtn" id="navStudy" onclick="switchMode('study')">📚<br>Study</button>
-    <button class="tbtn" id="navRes" onclick="switchMode('res')">📸<br>Gallery</button>
-    <button class="tbtn" id="navChat" onclick="switchMode('chat')">💬<br>Chat</button>
+  <div id="offlinePill" class="off-pill">📶 Offline Mode — Cached Quiz & AI Math/NCERT Ready</div>
+  <div class="tabs4m">
+    <button class="tbtn active" id="navQuiz" onclick="switchMode('quiz')">📝<br>Daily Quiz</button>
+    <button class="tbtn" id="navLb" onclick="switchMode('weekly')">🏆<br>Leaderboard</button>
+    <button class="tbtn" id="navDoubt" onclick="switchMode('doubt')">🤖<br>Doubt AI</button>
+    <button class="tbtn" id="navMore" onclick="toggleDrawer(true)">☰<br>More</button>
   </div>
   <div id="quizSection">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+      <button class="ibtn" id="qLangBtn" onclick="toggleQuizLang()" style="font-size:11.5px">🌐 Quiz: English</button>
+      <button class="ibtn" onclick="shareQuizWA()" style="font-size:11.5px;border-color:rgba(34,197,94,.5);color:#86efac">📲 Share Score</button>
+      <button class="ibtn" onclick="shareReferralWA()" style="font-size:11.5px;border-color:rgba(253,224,71,.5);color:var(--gold)">🎁 Invite (+50🪙)</button>
+    </div>
     <div class="tabs" id="tabsRow" style="display:none"><button class="tbtn active" id="tab0" onclick="manualSwitchSet(0)">Set 1 (25 Qs)</button><button class="tbtn" id="tab1" onclick="manualSwitchSet(1)">Set 2 (25 Qs)</button></div>
     <div class="sbar" id="statusBar" style="display:none"><span id="qCounter">Q 1 / 25</span><span class="tpill" id="qTimer">30s</span><span id="scoreText">Right: 0</span></div>
     <div class="pwrap" id="progressWrap" style="display:none"><div class="pfill" id="progressFill"></div></div>
@@ -433,6 +477,7 @@
     <div class="card">
       <div class="lbh" style="margin-top:0"><b style="font-size:17px;color:var(--gold)">⚙️ Personalization & Store</b></div>
       <div class="tt-row"><span>🌙 Theme Mode</span><button class="ibtn" id="themeBtn" onclick="toggleThemeMode()">Dark</button></div>
+      <div class="tt-row"><span>🔔 Daily 8:30 PM Push</span><button class="ibtn" onclick="enableDailyNotif()">Enable</button></div>
       <div class="tt-row"><span>🔠 Font Size</span>
         <div style="display:flex;gap:4px">
           <button class="ds-abtn" onclick="setFontSize('sm')">A-</button>
@@ -455,8 +500,6 @@
           <input type="file" id="bkFileInp" accept=".json" style="display:none" onchange="importBackup(this)" />
         </div>
       </div>
-      <div class="lbh" style="margin-top:14px"><b>🛒 Coin Reward Store</b><span class="badge" id="storeCoins">0 🪙</span></div>
-      <div id="rewardStoreList" style="margin-top:8px"></div>
       <div class="lbh" style="margin-top:14px"><b>🛡️ Sunny Admin Panel</b></div>
       <div style="display:flex;gap:6px;margin-top:8px">
         <input id="adminPinInp" type="password" placeholder="Enter Admin PIN" style="flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0f172a;color:#fff;font-size:13px" />
@@ -567,7 +610,7 @@ const fmt=s=>[Math.floor(s/3600),Math.floor((s%3600)/60),s%60].map(v=>String(v).
 let chatPoll=null;
 function switchMode(m){
   $("quizSection").style.display=m==="quiz"?"block":"none";$("gameSection").style.display=m==="game"?"block":"none";$("studySection").style.display=m==="study"?"block":"none";$("resSection").style.display=m==="res"?"block":"none";$("chatSection").style.display=m==="chat"?"block":"none";$("trackerSection").style.display=m==="tracker"?"block":"none";$("dashSection").style.display=m==="dash"?"block":"none";$("weeklySection").style.display=m==="weekly"?"block":"none";$("plannerSection").style.display=m==="planner"?"block":"none";$("doubtSection").style.display=m==="doubt"?"block":"none";$("examSection").style.display=m==="exam"?"block":"none";$("settingsSection").style.display=m==="settings"?"block":"none";$("mindmapSection").style.display=m==="mindmap"?"block":"none";$("communitySection").style.display=m==="community"?"block":"none";$("missionsSection").style.display=m==="missions"?"block":"none";
-  $("navQuiz").classList.toggle("active",m==="quiz");$("navGame").classList.toggle("active",m==="game");$("navStudy").classList.toggle("active",m==="study");$("navRes").classList.toggle("active",m==="res");$("navChat").classList.toggle("active",m==="chat");if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}if(m==="dash"){renderDashboard();}if(m==="weekly"){loadWeekly();}if(m==="planner"){renderPlanner();}if(m!=="doubt"&&typeof closeLiveCam==="function"){closeLiveCam();}if(m==="doubt"){renderDoubtChat();}if(m==="exam"){renderExamPrev();}if(m==="settings"){renderSettings();}if(m==="mindmap"){renderMindMaps("Science");}if(m==="community"){loadPoll();loadRoomMsgs();}if(m==="missions"){renderMissions();}
+  $("navQuiz").classList.toggle("active",m==="quiz");$("navLb").classList.toggle("active",m==="weekly");$("navDoubt").classList.toggle("active",m==="doubt");$("navMore").classList.toggle("active",!["quiz","weekly","doubt"].includes(m));if(m==="study"){renderFlash();renderMistakes();}if(m==="tracker"){renderTracker();}if(m==="dash"){renderDashboard();}if(m==="weekly"){loadWeekly();}if(m==="planner"){renderPlanner();}if(m!=="doubt"&&typeof closeLiveCam==="function"){closeLiveCam();}if(m==="doubt"){renderDoubtChat();}if(m==="exam"){renderExamPrev();}if(m==="settings"){renderSettings();}if(m==="mindmap"){renderMindMaps("Science");}if(m==="community"){loadPoll();loadRoomMsgs();}if(m==="missions"){renderMissions();}
   clearInterval(chatPoll);
   if(m==="game"){init3D();initFlip()}if(m==="res")loadResources();
   if(m==="chat"){loadChat();chatPoll=setInterval(loadChat,3500)}
@@ -607,6 +650,11 @@ async function delChat(key){
   try{await fetch(`${FB}/chat/global/${key}.json`,{method:"DELETE"});loadChat()}catch(e){}
 }
 async function sendChat(){
+  const raw=$("chatInput").value.trim();if(!raw)return;
+  if(Date.now()-lastChatTs<5000){showToast("5 second ruko phir message bhejo!");return;}
+  if(hasBadWord(raw)){showToast("Gandi bhasha allowed nahi hai!");return;}
+  lastChatTs=Date.now();
+
   const inp=$("chatInput"),txt=inp.value.trim();if(!txt)return;
   inp.value="";
   try{
@@ -1001,7 +1049,10 @@ function markDailyStreak(){
 function updXPBadge(){
   const xp=+localStorage.getItem("xp_pts")||0,st=+localStorage.getItem("streak_cnt")||0;
   const rank=xp>=700?"Board Topper 🏆":xp>=300?"Pro":xp>=100?"Scholar":"Rookie";
-  $("xpBadge").innerText=`🔥 ${st}d | ⭐ ${rank} (${xp} XP)`;
+  $("xpBadge").innerText=`🔥 ${st}d | ${rank} (${xp} XP)`;
+  const nxt=xp>=700?1000:xp>=300?700:xp>=100?300:100;
+  if($("hdrXpFill"))$("hdrXpFill").style.width=Math.min(100,Math.max(6,Math.round((xp/nxt)*100)))+"%";
+  if($("hdrXpLbl"))$("hdrXpLbl").innerText=`${rank} • ${xp} XP`;
 }
 function saveMistakesFromSet(si){
   const list=JSON.parse(localStorage.getItem("mistakes_v1")||"[]");
@@ -1131,6 +1182,7 @@ function renderTracker(){
     box.appendChild(sc);
   });
 }
+
 
 
 
@@ -1281,6 +1333,7 @@ function renderAvPicker(){
   });
 }
 function addCoins(c){if(!c)return;localStorage.setItem("coins_pts",(+localStorage.getItem("coins_pts")||0)+c);updCoinsBadge()}
+
 function updCoinsBadge(){
   const c=+localStorage.getItem("coins_pts")||0;
   const today=new Date(Date.now()+198e5).toISOString().slice(0,10);
@@ -1749,7 +1802,7 @@ function submitExamSim(){
   const hist=JSON.parse(localStorage.getItem("sc_exam_hist_v1")||"[]");
   hist.unshift({date:new Date().toLocaleDateString("en-IN"),subj:$("exSubjSel").value,score,max,acc});
   localStorage.setItem("sc_exam_hist_v1",JSON.stringify(hist.slice(0,15)));
-  addXP(right*2);addCoins(right);
+  addXP(right*2);addCoins(right);if(acc>=70)launchConfetti();
   $("exPlay").style.display="none";$("exResult").style.display="block";$("exTimerBadge").innerText="Done";
   const wk=Object.keys(weak).join(", ")||"None (Great job!)";
   const revHtml=exState.qs.map((q,i)=>{const u=exState.ans[i],ok=u===q.a;return `<div style="padding:6px;border-bottom:1px solid rgba(255,255,255,.1);font-size:12px"><b>Q${i+1}:</b> ${q.q}<br><span style="color:${ok?"var(--ok)":"var(--err)"}">Your: ${u!==null?q.o[u]:"Skipped"}</span> | <span style="color:var(--ok)">Ans: ${q.o[q.a]}</span></div>`;}).join("");
@@ -1793,6 +1846,7 @@ function startActiveXPTimer(){
 }
 startActiveXPTimer();
 
+
 applySavedPrefs();showToast("Font size updated!");}
 function toggleRemPref(){
   const cur=localStorage.getItem("sc_rem_on")!=="0";
@@ -1803,13 +1857,7 @@ function renderSettings(){
   $("themeBtn").innerText=document.body.classList.contains("light-mode")?"Light":"Dark";
   $("remBtn").innerText=localStorage.getItem("sc_rem_on")==="0"?"OFF":"ON";
   if($("langSel"))$("langSel").value=localStorage.getItem("sc_lang")||"hinglish";
-  const coins=+localStorage.getItem("coins_pts")||0;
-  $("storeCoins").innerText=coins+" 🪙";
-  const owned=JSON.parse(localStorage.getItem("sc_owned_items")||"[]");
-  $("rewardStoreList").innerHTML=STORE_ITEMS.map(it=>{
-    const has=owned.includes(it.id);
-    return `<div class="tt-row"><span>${it.name}</span><button class="ibtn" onclick="buyStoreItem('${it.id}')">${has?"Equip":"Buy "+it.cost+"🪙"}</button></div>`;
-  }).join("");
+
 }
 function buyStoreItem(id){
   const it=STORE_ITEMS.find(x=>x.id===id);if(!it)return;
@@ -1826,7 +1874,8 @@ async function unlockAdmin(){
   if(!pin){showToast("PIN likho!");return;}
   let customPin=null;
   try{const r=await fetch(`${FB}/admin_pin.json`);customPin=await r.json();}catch(e){}
-  const valid=customPin?(pin===String(customPin)):(pin==="1010"||pin==="2026");
+  const valid=customPin?(pin===String(customPin)):false;
+  if(!customPin){showToast("Admin PIN Firebase mein set nahi hai!");return;}
   if(valid){
     $("adminPinInp").value="";$("adminBox").style.display="block";showToast("Sunny Admin unlocked!");
   }else{showToast("Wrong Admin PIN!");}
@@ -1960,7 +2009,7 @@ function claimMission(id,xp,coins){
   const claimed=JSON.parse(localStorage.getItem("sc_claimed_"+today)||"[]");
   if(claimed.includes(id))return;
   claimed.push(id);localStorage.setItem("sc_claimed_"+today,JSON.stringify(claimed));
-  addXP(xp);addCoins(coins);renderMissions();showToast(`Mission Complete! +${xp} XP & +${coins} Coins`);
+  addXP(xp);addCoins(coins);renderMissions();launchConfetti();showToast(`Mission Complete! +${xp} XP & +${coins} Coins`);
 }
 function setAppLang(l){localStorage.setItem("sc_lang",l);showToast("Language updated: "+l.toUpperCase());}
 function exportBackup(){
@@ -1984,6 +2033,112 @@ function importBackup(inp){
 }
 
 applySavedPrefs();
+
+
+function setVisualTheme(t){
+  document.body.classList.remove("light-mode","theme-inferno","theme-emerald");
+  if(t==="light"){document.body.classList.add("light-mode");localStorage.setItem("sc_theme","light");}
+  else{
+    localStorage.setItem("sc_theme",t);
+    if(t==="inferno")document.body.classList.add("theme-inferno");
+    if(t==="emerald")document.body.classList.add("theme-emerald");
+  }
+  if($("themeBtn"))$("themeBtn").innerText=t==="light"?"Light":"Dark";
+  showToast("Theme: "+t.toUpperCase());
+}
+(function initSavedTheme(){
+  const t=localStorage.getItem("sc_theme")||"aurora";
+  if(t==="inferno")document.body.classList.add("theme-inferno");
+  if(t==="emerald")document.body.classList.add("theme-emerald");
+})();
+function launchConfetti(){
+  const c=$("bgFxCanvas");if(!c||!c.getContext)return;
+  for(let i=0;i<24;i++)bgParts.push({x:Math.random()*c.width,y:-10,vx:(Math.random()-.5)*4,vy:2+Math.random()*3,r:3+Math.random()*3,col:["#fde047","#22d3ee","#f472b6","#22c55e"][i%4],conf:true});
+}
+const bgParts=[];
+(function initBgFx(){
+  const c=$("bgFxCanvas");if(!c||!c.getContext)return;
+  const ctx=c.getContext("2d");
+  const resize=()=>{c.width=window.innerWidth||360;c.height=window.innerHeight||640;};
+  resize();window.addEventListener("resize",resize);
+  for(let i=0;i<36;i++)bgParts.push({x:Math.random()*c.width,y:Math.random()*c.height,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45,r:1.2+Math.random()*2,col:["rgba(34,211,238,.55)","rgba(244,114,182,.45)","rgba(129,140,248,.55)"][i%3],conf:false});
+  function step(){
+    if(document.visibilityState!=="hidden"&&!document.body.classList.contains("fs-active")){
+      ctx.clearRect(0,0,c.width,c.height);
+      for(let i=bgParts.length-1;i>=0;i--){
+        const p=bgParts[i];
+        p.x+=p.vx;p.y+=p.vy;
+        if(p.conf){if(p.y>c.height){bgParts.splice(i,1);continue;}}
+        else{if(p.x<0)p.x=c.width;if(p.x>c.width)p.x=0;if(p.y<0)p.y=c.height;if(p.y>c.height)p.y=0;}
+        ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();
+      }
+    }
+    if(typeof requestAnimationFrame==="function")requestAnimationFrame(step);
+  }
+  if(typeof requestAnimationFrame==="function")requestAnimationFrame(step);
+})();
+
+
+let lastChatTs=0;
+const BAD_WORDS=["bc","mc","madarchod","bhenchod","chutiya","gandu","harami","bsdk","fuck","shit","bitch","asshole","bastard","lund","chut"];
+function hasBadWord(t){const w=t.toLowerCase().replace(/[^a-z0-9\s]/g," ").split(/\s+/);return BAD_WORDS.some(b=>w.includes(b));}
+function openCbseOfficial(){window.open("https://cbseacademic.nic.in/SQP_CLASSX_2024-25.html","_blank");}
+let quizLang=localStorage.getItem("sc_qlang")||"en";
+function toggleQuizLang(){
+  quizLang=quizLang==="en"?"hi":"en";
+  localStorage.setItem("sc_qlang",quizLang);
+  if($("qLangBtn"))$("qLangBtn").innerText=quizLang==="hi"?"🌐 Quiz: हिंदी":"🌐 Quiz: English";
+  showToast(quizLang==="hi"?"Hindi Quiz Mode ON (AI Doubt & Hints bhi Hindi mein)":"English Quiz Mode ON");
+}
+function shareQuizWA(){
+  const xp=+localStorage.getItem("xp_pts")||0,st=+localStorage.getItem("streak_cnt")||0;
+  const rank=xp>=700?"Board Topper 🏆":xp>=300?"Pro":xp>=100?"Scholar":"Rookie";
+  const txt=`🎯 *Target Class 10th* par mera Score:%0A🔥 Streak: ${st} Days%0A⭐ Rank: ${rank} (${xp} XP)%0AAap bhi try karo: https://sunnychaudhary0013-lab.github.io/TARGET-CLASS-10/`;
+  window.location.href=`https://wa.me/?text=${txt}`;
+}
+function shareReferralWA(){
+  const uid=getUID();
+  const link=`https://sunnychaudhary0013-lab.github.io/TARGET-CLASS-10/?ref=${encodeURIComponent(uid)}`;
+  window.location.href=`https://wa.me/?text=Class 10th Board Prep + AI Doubt Solver app try karo! Mere link se open karne par dono ko +50 Coins milenge:%0A${encodeURIComponent(link)}`;
+}
+(function checkReferral(){
+  try{
+    const p=new URLSearchParams(window.location.search);
+    const ref=p.get("ref");
+    if(ref&&ref!==getUID()&&!localStorage.getItem("sc_ref_claimed")){
+      localStorage.setItem("sc_ref_claimed",ref);
+      addCoins(50);
+      showToast("🎁 Referral Bonus: +50 Coins mile!");
+    }
+  }catch(e){}
+})();
+function enableDailyNotif(){
+  if(!("Notification"in window)){showToast("Browser notifications supported nahi hain");return;}
+  Notification.requestPermission().then(p=>{
+    if(p==="granted"){
+      localStorage.setItem("sc_notif_830","1");
+      showToast("🔔 Daily 8:30 PM Notification enabled!");
+      new Notification("Target Class 10th",{body:"Daily 8:30 PM Live Quiz reminder set ho gaya!"});
+    }else{showToast("Notification permission allow karein");}
+  });
+}
+setInterval(()=>{
+  if(localStorage.getItem("sc_notif_830")!=="1"||!("Notification"in window)||Notification.permission!=="granted")return;
+  const d=new Date(Date.now()+198e5);
+  if(d.getUTCHours()===20&&d.getUTCMinutes()===30&&localStorage.getItem("sc_notified_day")!==d.toISOString().slice(0,10)){
+    localStorage.setItem("sc_notified_day",d.toISOString().slice(0,10));
+    new Notification("⏰ 8:30 PM Live Quiz Shuru!",{body:"Target Class 10th kholo aur aaj ka Daily Quiz khelo!"});
+  }
+},30000);
+function updOfflineUI(){
+  const off=(typeof navigator!=="undefined"&&navigator.onLine===false);
+  if($("offlinePill"))$("offlinePill").style.display=off?"block":"none";
+}
+window.addEventListener("online",updOfflineUI);
+window.addEventListener("offline",updOfflineUI);
+updOfflineUI();
+setTimeout(()=>{const sp=$("splashScreen");if(sp){sp.classList.add("hide");setTimeout(()=>{sp.style.display="none";},450);}},900);
+if($("qLangBtn"))$("qLangBtn").innerText=quizLang==="hi"?"🌐 Quiz: हिंदी":"🌐 Quiz: English";
 
 updXPBadge();
 updExamCountdown();
