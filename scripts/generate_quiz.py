@@ -1,6 +1,7 @@
 import json
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
@@ -89,9 +90,18 @@ if custom_chapter:
     language = "English"
 else:
     subject, chapter, language = CHAPTERS[idx]
-    state["next_index"] = (idx + 1) % len(CHAPTERS)
-    state_path.parent.mkdir(parents=True, exist_ok=True)
-    state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
+
+
+def is_valid_question(q):
+    return (
+        isinstance(q, dict)
+        and isinstance(q.get("q"), str)
+        and isinstance(q.get("options"), list)
+        and len(q["options"]) == 4
+        and isinstance(q.get("answer"), int)
+        and 0 <= q["answer"] <= 3
+    )
+
 
 def generate_set(set_num, focus_desc):
     url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
@@ -117,19 +127,30 @@ Rules:
             "temperature": 0.7
         }
     }
-    for attempt in range(2):
+
+    max_attempts = 6
+    for attempt in range(max_attempts):
         try:
             resp = requests.post(url, headers=headers, json=payload, timeout=240)
             resp.raise_for_status()
             data = resp.json()
             text = data["candidates"][0]["content"]["parts"][0]["text"]
             questions = json.loads(text)
-            if isinstance(questions, list) and len(questions) >= 20:
-                return questions[:25]
+            if isinstance(questions, list):
+                good = [q for q in questions if is_valid_question(q)]
+                for q in good:
+                    q.setdefault("explanation", "")
+                if len(good) >= 20:
+                    return good[:25]
+                print(f"Set {set_num}: only {len(good)} valid questions, retrying.", file=sys.stderr)
         except Exception as e:
-            if attempt == 1:
-                raise e
-    raise ValueError(f"Set {set_num} failed")
+            print(f"Set {set_num} attempt {attempt + 1}/{max_attempts} failed: {e}", file=sys.stderr)
+        if attempt < max_attempts - 1:
+            wait = 30 * (attempt + 1)
+            print(f"Waiting {wait}s before retry...", file=sys.stderr)
+            time.sleep(wait)
+    raise ValueError(f"Set {set_num} failed after {max_attempts} attempts")
+
 
 print(f"Generating 1-chapter quiz for {display_date}: {subject} - {chapter}")
 set1 = generate_set(1, "Core Concepts, Definitions & NCERT Basics (25 Qs)")
@@ -158,5 +179,11 @@ output = {
 
 out_path.parent.mkdir(parents=True, exist_ok=True)
 out_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+
+# Chapter counter sirf success ke baad aage badhta hai
+if not custom_chapter:
+    state["next_index"] = (idx + 1) % len(CHAPTERS)
+    state_path.parent.mkdir(parents=True, exist_ok=True)
+    state_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
+
 print(f"Saved {len(set1)} + {len(set2)} questions for {chapter}")
-    
