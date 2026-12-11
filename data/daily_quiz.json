@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-10",
-  "display_date": "10 Dec 2026 (Thursday)",
-  "subject": "Biology",
-  "chapter": "Ch 5: Life Processes",
+  "date": "2026-12-11",
+  "display_date": "11 Dec 2026 (Friday)",
+  "subject": "SST (Civics)",
+  "chapter": "Ch 1: Power Sharing",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 5: Life Processes — Core Concepts",
+      "topic": "Ch 1: Power Sharing — Core Concepts",
       "questions": [
         {
-          "q": "Which of the following raw materials is NOT directly required by autotrophic organisms for photosynthesis?",
+          "q": "What percentage of Belgium's total population lives in the Flemish region and speaks Dutch?",
           "options": [
-            "Sunlight",
-            "Oxygen",
-            "Water",
-            "Carbon dioxide"
+            "40%",
+            "59%",
+            "74%",
+            "80%"
           ],
           "answer": 1,
-          "explanation": "Autotrophs use carbon dioxide, water, and sunlight to synthesize carbohydrates, releasing oxygen as a byproduct."
+          "explanation": "In Belgium, 59 percent of the population lives in the Flemish region and speaks the Dutch language."
         },
         {
-          "q": "During photosynthesis, which of the following events does NOT take place?",
+          "q": "In the capital city Brussels, what percentage of people speak French?",
           "options": [
-            "Absorption of light energy by chlorophyll",
-            "Conversion of light energy to chemical energy",
-            "Splitting of water molecules into hydrogen and oxygen",
-            "Oxidation of carbon to carbon dioxide"
+            "20%",
+            "40%",
+            "59%",
+            "80%"
           ],
           "answer": 3,
-          "explanation": "Photosynthesis involves the reduction of carbon dioxide into carbohydrates, not oxidation of carbon."
+          "explanation": "In Brussels, 80 percent of people speak French while 20 percent speak Dutch."
         },
         {
-          "q": "The opening and closing of stomatal pores is primarily regulated by:",
+          "q": "In which year did Sri Lanka gain independence?",
           "options": [
-            "Light intensity directly on pore",
-            "Water content in guard cells",
-            "Oxygen concentration",
-            "Atmospheric temperature"
+            "1947",
+            "1948",
+            "1950",
+            "1956"
           ],
           "answer": 1,
-          "explanation": "Guard cells swell when water flows into them, opening the pore, and shrink when water is lost, closing the pore."
+          "explanation": "Sri Lanka emerged as an independent country in 1948."
         },
         {
-          "q": "The site of photosynthesis in green plant cells is the:",
+          "q": "Which major ethnic group constitutes about 74% of Sri Lanka's population?",
           "options": [
-            "Mitochondria",
-            "Chloroplast",
-            "Endoplasmic reticulum",
-            "Vacuole"
-          ],
-          "answer": 1,
-          "explanation": "Chloroplasts contain the green pigment chlorophyll and are the sites of photosynthesis."
-        },
-        {
-          "q": "Amoeba captures its food by using temporary finger-like extensions called:",
-          "options": [
-            "Cilia",
-            "Flagella",
-            "Pseudopodia",
-            "Tentacles"
+            "Sri Lankan Tamils",
+            "Indian Tamils",
+            "Sinhala speakers",
+            "Muslims"
           ],
           "answer": 2,
-          "explanation": "Amoeba takes in food using temporary finger-like extensions of the cell surface called pseudopodia."
+          "explanation": "Sinhala speakers form the largest ethnic group in Sri Lanka, making up 74 percent of the population."
         },
         {
-          "q": "Salivary amylase present in saliva breaks down complex starch into:",
+          "q": "An Act was passed in Sri Lanka in 1956 to recognize which language as the only official language?",
           "options": [
-            "Amino acids",
-            "Simple sugars",
-            "Fatty acids",
-            "Glycerol"
-          ],
-          "answer": 1,
-          "explanation": "Salivary amylase digests starch to break it down into simple sugars like maltose."
-        },
-        {
-          "q": "Hydrochloric acid secreted in the stomach facilitates the action of which enzyme?",
-          "options": [
-            "Trypsin",
-            "Pepsin",
-            "Lipase",
-            "Amylase"
-          ],
-          "answer": 1,
-          "explanation": "Hydrochloric acid creates an acidic medium required for the protein-digesting enzyme pepsin to function."
-        },
-        {
-          "q": "What is the primary role of bile salts in the small intestine?",
-          "options": [
-            "Digesting proteins into peptides",
-            "Emulsifying large fat globules",
-            "Converting starch into maltose",
-            "Killing swallowed bacteria"
-          ],
-          "answer": 1,
-          "explanation": "Bile salts break large fat globules into smaller globules, increasing enzyme efficiency through emulsification."
-        },
-        {
-          "q": "The inner lining of the small intestine possesses numerous finger-like projections called:",
-          "options": [
-            "Alveoli",
-            "Villi",
-            "Nephrons",
-            "Flagella"
-          ],
-          "answer": 1,
-          "explanation": "Villi are finger-like projections that increase the surface area for food absorption in the small intestine."
-        },
-        {
-          "q": "The breakdown of glucose into pyruvate takes place in the:",
-          "options": [
-            "Cytoplasm",
-            "Mitochondria",
-            "Nucleus",
-            "Chloroplast"
-          ],
-          "answer": 0,
-          "explanation": "The first step of respiration, glycolysis (conversion of glucose into pyruvate), takes place in the cytoplasm."
-        },
-        {
-          "q": "During fermentation in yeast, pyruvate is converted into:",
-          "options": [
-            "Lactic acid + Energy",
-            "Ethanol + Carbon dioxide + Energy",
-            "Carbon dioxide + Water + Energy",
-            "Acetic acid + Water"
-          ],
-          "answer": 1,
-          "explanation": "In yeast, anaerobic respiration breaks down pyruvate into ethanol, carbon dioxide, and energy."
-        },
-        {
-          "q": "Muscle cramps experienced during vigorous physical activity are caused by the accumulation of:",
-          "options": [
-            "Lactic acid",
-            "Ethanol",
-            "Pyruvate",
-            "Carbon dioxide"
-          ],
-          "answer": 0,
-          "explanation": "In human muscle cells lacking oxygen, pyruvate is converted into lactic acid, causing cramps."
-        },
-        {
-          "q": "The breakdown of pyruvate using oxygen to produce carbon dioxide, water, and energy takes place in:",
-          "options": [
-            "Cytoplasm",
-            "Mitochondria",
-            "Ribosomes",
-            "Vacuoles"
-          ],
-          "answer": 1,
-          "explanation": "Aerobic respiration occurs in the mitochondria, yielding carbon dioxide, water, and a high amount of ATP."
-        },
-        {
-          "q": "What prevents the collapse of the air passage in the human throat?",
-          "options": [
-            "Bony rings",
-            "Rings of cartilage",
-            "Muscular valves",
-            "Mucus lining"
-          ],
-          "answer": 1,
-          "explanation": "Rings of cartilage are present in the trachea to ensure that the air passage does not collapse."
-        },
-        {
-          "q": "In humans, the respiratory pigment responsible for carrying oxygen is:",
-          "options": [
-            "Chlorophyll",
-            "Hemoglobin",
-            "Myoglobin",
-            "Melanin"
-          ],
-          "answer": 1,
-          "explanation": "Hemoglobin has a high affinity for oxygen and transports it from the lungs to body tissues."
-        },
-        {
-          "q": "Which cellular component of blood helps in clotting at the site of a cut or injury?",
-          "options": [
-            "Red blood cells",
-            "White blood cells",
-            "Platelets",
-            "Plasma"
+            "Tamil",
+            "English",
+            "Sinhala",
+            "Hindi"
           ],
           "answer": 2,
-          "explanation": "Platelets circulate in the blood and plug leaks by forming a clot at an injury site."
+          "explanation": "In 1956, an Act was passed recognizing Sinhala as the sole official language, disregarding Tamil."
         },
         {
-          "q": "Which heart chamber pumps oxygen-rich blood into the aorta for distribution to the rest of the body?",
+          "q": "Which religion did the Sri Lankan government foster and protect under the 1956 constitution?",
           "options": [
-            "Right atrium",
-            "Right ventricle",
-            "Left atrium",
-            "Left ventricle"
+            "Hinduism",
+            "Buddhism",
+            "Christianity",
+            "Islam"
+          ],
+          "answer": 1,
+          "explanation": "The new constitution of Sri Lanka stipulated that the state should protect and foster Buddhism."
+        },
+        {
+          "q": "Who are the 'Indian Tamils' of Sri Lanka?",
+          "options": [
+            "Tamils native to northern Sri Lanka",
+            "Descendants of plantation workers migrated during colonial rule",
+            "Tamils who migrated after 1948",
+            "Refugees of the 1983 riots"
+          ],
+          "answer": 1,
+          "explanation": "Indian Tamils are descendants of plantation workers who came from India during the colonial period."
+        },
+        {
+          "q": "Between 1970 and 1993, how many times did Belgium amend its constitution?",
+          "options": [
+            "Two times",
+            "Three times",
+            "Four times",
+            "Five times"
+          ],
+          "answer": 2,
+          "explanation": "Belgium amended its constitution four times between 1970 and 1993 to enable peaceful co-existence."
+        },
+        {
+          "q": "In Belgium, the 'Community Government' is elected by people belonging to:",
+          "options": [
+            "Only the capital city",
+            "A specific region",
+            "One language community",
+            "The ruling coalition party"
+          ],
+          "answer": 2,
+          "explanation": "The Community Government is elected by people belonging to one language community—Dutch, French, or German."
+        },
+        {
+          "q": "Which European city was chosen as the headquarters of the European Union?",
+          "options": [
+            "Paris",
+            "Brussels",
+            "Berlin",
+            "Geneva"
+          ],
+          "answer": 1,
+          "explanation": "When many European countries came together to form the European Union, Brussels was chosen as its headquarters."
+        },
+        {
+          "q": "Power sharing between the Legislature, Executive, and Judiciary is called:",
+          "options": [
+            "Vertical division of power",
+            "Horizontal division of power",
+            "Federal division of power",
+            "Community power distribution"
+          ],
+          "answer": 1,
+          "explanation": "Horizontal division places organs of government at the same level to exercise different powers."
+        },
+        {
+          "q": "Why is the horizontal distribution of power also called a system of 'checks and balances'?",
+          "options": [
+            "Because power is shared among distinct levels of government",
+            "Because each organ checks the others, preventing unlimited power",
+            "Because it balances financial budgets among political parties",
+            "Because it prevents minority communities from voting"
+          ],
+          "answer": 1,
+          "explanation": "In this arrangement, no organ can exercise unlimited power as each organ checks the others."
+        },
+        {
+          "q": "Sharing of power between a general central government and governments at regional levels is called:",
+          "options": [
+            "Horizontal division of power",
+            "Vertical division of power",
+            "Separation of powers",
+            "Coalition governance"
+          ],
+          "answer": 1,
+          "explanation": "Division of power involving higher and lower levels of government is known as vertical division of power."
+        },
+        {
+          "q": "Which of the following is a 'prudential' reason for power sharing?",
+          "options": [
+            "It is the very spirit of democracy",
+            "It helps reduce the possibility of conflict between social groups",
+            "People have a right to be consulted on how they are governed",
+            "It is a moral obligation of any government"
+          ],
+          "answer": 1,
+          "explanation": "Prudential reasons stress that power sharing brings out better outcomes, like reducing social conflict."
+        },
+        {
+          "q": "What is the 'moral' reason for power sharing in a democracy?",
+          "options": [
+            "It ensures political stability over time",
+            "It avoids tyrannical majority rule",
+            "Power sharing is the very spirit of democracy",
+            "It reduces administrative costs"
+          ],
+          "answer": 2,
+          "explanation": "Moral reasons emphasize that the act of power sharing is valuable in itself as the spirit of democracy."
+        },
+        {
+          "q": "A government formed by an alliance of two or more political parties is called a:",
+          "options": [
+            "Community government",
+            "Federal government",
+            "Unitary government",
+            "Coalition government"
           ],
           "answer": 3,
-          "explanation": "The left ventricle contracts to pump oxygenated blood out into the aorta to supply the entire body."
+          "explanation": "When two or more parties form an alliance to contest and win elections, they form a coalition government."
         },
         {
-          "q": "Blood vessels that carry blood away from the heart to various organs and possess thick, elastic walls are:",
+          "q": "What is meant by 'Majoritarianism'?",
           "options": [
-            "Veins",
-            "Arteries",
-            "Capillaries",
-            "Venules"
+            "Equal representation of all communities in parliament",
+            "Belief that the majority community should rule by disregarding the minority",
+            "Rule by the military elite",
+            "Rule through consensus among linguistic groups"
           ],
           "answer": 1,
-          "explanation": "Arteries have thick, elastic walls because blood emerges from the heart under high pressure."
+          "explanation": "Majoritarianism is the belief that the majority community should rule a country as it pleases, disregarding the minority."
         },
         {
-          "q": "Veins contain valves primarily to:",
+          "q": "Sri Lankan Tamils launched parties and struggles primarily demanding:",
           "options": [
-            "Increase blood flow velocity",
-            "Prevent backward flow of blood",
-            "Regulate blood temperature",
-            "Withstand high pumping pressure"
+            "Buddhism to be declared the only national religion",
+            "Regional autonomy and recognition of Tamil as an official language",
+            "Total expulsion of Sinhala speakers",
+            "Reservation of all government jobs for Tamils"
           ],
           "answer": 1,
-          "explanation": "Valves ensure that blood flows in only one direction toward the heart under low pressure."
+          "explanation": "Sri Lankan Tamils struggled for recognition of Tamil as an official language and for regional autonomy."
         },
         {
-          "q": "Xylem tissue in plants is specialized for transporting:",
+          "q": "In Belgium, what rule governs the council of ministers in the Central Government?",
           "options": [
-            "Water and minerals",
-            "Sucrose and amino acids",
-            "Oxygen",
-            "Hormones exclusively"
+            "Dutch ministers must always outnumber French ministers",
+            "French ministers must always outnumber Dutch ministers",
+            "The number of Dutch and French-speaking ministers shall be equal",
+            "German-speaking ministers must hold at least 50% of the posts"
+          ],
+          "answer": 2,
+          "explanation": "The Belgian Constitution prescribes that the number of Dutch and French-speaking ministers shall be equal in the Central Government."
+        },
+        {
+          "q": "Which two languages are the primary source of linguistic tension in Belgium?",
+          "options": [
+            "Dutch and English",
+            "French and German",
+            "Dutch and French",
+            "German and Italian"
+          ],
+          "answer": 2,
+          "explanation": "The main tension in Belgium existed between the Dutch-speaking majority and the French-speaking minority."
+        },
+        {
+          "q": "In Sri Lanka, the civil war between the two communities ended in the year:",
+          "options": [
+            "1990",
+            "2005",
+            "2009",
+            "2014"
+          ],
+          "answer": 2,
+          "explanation": "The brutal civil war in Sri Lanka between the government and LTTE ended in 2009."
+        },
+        {
+          "q": "The system of 'reserved constituencies' in India is an example of power sharing among:",
+          "options": [
+            "Different organs of government",
+            "Different levels of government",
+            "Different social and weaker groups",
+            "Opposing political coalitions"
+          ],
+          "answer": 2,
+          "explanation": "Reserved constituencies share power with socially weaker sections and religious or linguistic minorities."
+        },
+        {
+          "q": "What was the main demand of political organizations formed in northern Sri Lanka in the 1980s?",
+          "options": [
+            "An independent Tamil Eelam (state)",
+            "Reintegration into India",
+            "A military dictatorship",
+            "A complete ban on the Sinhala language"
           ],
           "answer": 0,
-          "explanation": "Xylem transports water and dissolved minerals absorbed from the soil upward to leaves."
+          "explanation": "By the 1980s, several political organizations formed demanding an independent Tamil Eelam (state)."
         },
         {
-          "q": "The movement of soluble products of photosynthesis through phloem is termed:",
+          "q": "Which principle does democracy fundamentally uphold regarding political power?",
           "options": [
-            "Transpiration",
-            "Translocation",
-            "Evaporation",
-            "Guttation"
+            "Power should reside in a single monarch",
+            "People are the source of all political power",
+            "Power must be concentrated in the executive branch",
+            "Minorities should have no political voice"
           ],
           "answer": 1,
-          "explanation": "Translocation is the process of transporting food synthesized in leaves to other plant parts via phloem."
+          "explanation": "A basic principle of democracy is that people are the source of all political power."
         },
         {
-          "q": "The loss of water vapor from the aerial parts of a plant is known as:",
+          "q": "How do interest groups like traders, farmers, and industrial workers share power in a democracy?",
           "options": [
-            "Excretion",
-            "Transpiration",
-            "Respiration",
-            "Plasmolysis"
+            "By contesting elections independently",
+            "Through participation in governmental committees and influencing decisions",
+            "By dissolving the judiciary",
+            "By taking control of the military"
           ],
           "answer": 1,
-          "explanation": "Transpiration is the evaporation of water from stomata, creating suction that pulls water upward."
-        },
-        {
-          "q": "The basic structural and functional filtration unit of the human kidney is the:",
-          "options": [
-            "Neuron",
-            "Nephron",
-            "Alveolus",
-            "Glomerulus"
-          ],
-          "answer": 1,
-          "explanation": "Each kidney contains thousands of tiny filtration units called nephrons."
-        },
-        {
-          "q": "Initial blood filtration in a nephron takes place within the:",
-          "options": [
-            "Bowman's capsule and glomerulus",
-            "Loop of Henle",
-            "Collecting duct",
-            "Urinary bladder"
-          ],
-          "answer": 0,
-          "explanation": "The glomerulus is a cluster of capillaries enclosed in Bowman's capsule where ultrafiltration occurs."
-        },
-        {
-          "q": "Which of the following substances is selectively reabsorbed from the tubular filtrate back into blood capillaries?",
-          "options": [
-            "Glucose",
-            "Urea",
-            "Uric acid",
-            "Excess water only"
-          ],
-          "answer": 0,
-          "explanation": "Substances like glucose, amino acids, salts, and required amounts of water are selectively reabsorbed in the nephron."
+          "explanation": "Interest groups share power through committee participation or by exerting influence on policy decisions."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 5: Life Processes — Board Level",
+      "topic": "Ch 1: Power Sharing — Board Level",
       "questions": [
         {
-          "q": "A potted plant is kept in a dark room for 3 days and then a leaf is tested with iodine. What will be observed?",
+          "q": "In Belgium, what percentage of the total population lives in the Wallonia region and speaks French?",
           "options": [
-            "Leaf turns blue-black",
-            "Leaf turns yellow-brown",
-            "Leaf turns pink",
-            "Leaf becomes transparent"
+            "59%",
+            "40%",
+            "80%",
+            "20%"
           ],
           "answer": 1,
-          "explanation": "Destarching occurs in the dark as stored starch is fully consumed, giving a negative iodine test."
+          "explanation": "Around 40% of Belgium's population lives in the Wallonia region and speaks French, while 59% lives in the Flemish region."
         },
         {
-          "q": "In the experiment demonstrating that CO2 is essential for photosynthesis, what is the role of potassium hydroxide (KOH)?",
+          "q": "In Brussels, the capital city of Belgium, what is the linguistic composition?",
           "options": [
-            "Absorbs moisture",
-            "Releases oxygen",
-            "Absorbs carbon dioxide",
-            "Provides potassium ions"
+            "80% Dutch, 20% French",
+            "50% Dutch, 50% French",
+            "80% French, 20% Dutch",
+            "59% French, 40% Dutch"
           ],
           "answer": 2,
-          "explanation": "KOH absorbs CO2 inside the airtight bell jar to create a carbon-dioxide-free environment."
+          "explanation": "In Brussels, 80% of the people speak French while only 20% speak Dutch, reversing the national demographic pattern."
         },
         {
-          "q": "How much energy is typically equivalent to the release when the terminal phosphate linkage in ATP is broken using water?",
+          "q": "Out of the total 18% Tamil-speaking population in Sri Lanka, what percentage consists of 'Sri Lankan Tamils'?",
           "options": [
-            "30.5 kJ/mol",
-            "3.05 kJ/mol",
-            "305 kJ/mol",
-            "120 kJ/mol"
+            "5%",
+            "13%",
+            "7%",
+            "11%"
+          ],
+          "answer": 1,
+          "explanation": "Sri Lankan Tamils comprise 13% of the total population, while Indian Tamils make up the remaining 5% of the 18% Tamil speakers."
+        },
+        {
+          "q": "Between 1970 and 1993, how many times was the Constitution of Belgium amended to accommodate regional and cultural differences?",
+          "options": [
+            "Two times",
+            "Three times",
+            "Four times",
+            "Five times"
+          ],
+          "answer": 2,
+          "explanation": "The Belgian leaders amended their constitution four times between 1970 and 1993 to enable peaceful cohabitation."
+        },
+        {
+          "q": "Which year did Sri Lanka emerge as an independent nation, followed by majoritarian policies favoring the Sinhala community?",
+          "options": [
+            "1947",
+            "1948",
+            "1956",
+            "1960"
+          ],
+          "answer": 1,
+          "explanation": "Sri Lanka emerged as an independent country in 1948, after which Sinhala leaders sought dominance through majoritarian measures."
+        },
+        {
+          "q": "Which of the following was NOT a provision of the Sri Lankan Act of 1956?",
+          "options": [
+            "Sinhala was recognized as the sole official language",
+            "Preferential policies favored Sinhala applicants for university jobs",
+            "State was mandated to foster and protect Buddhism",
+            "Equal representation was granted to Tamils in parliament"
+          ],
+          "answer": 3,
+          "explanation": "The 1956 Act disregarded Tamil completely and gave exclusive preferences and constitutional protection to Sinhala language and Buddhism."
+        },
+        {
+          "q": "What proportion of Sri Lanka's population is Christian, and which linguistic groups do they belong to?",
+          "options": [
+            "7%, only Sinhala speakers",
+            "7%, both Tamil and Sinhala speakers",
+            "5%, only Tamil speakers",
+            "1%, German and French speakers"
+          ],
+          "answer": 1,
+          "explanation": "About 7% of Sri Lankans are Christian, and they belong to both Tamil and Sinhala language groups."
+        },
+        {
+          "q": "Why did the French-speaking community in Brussels accept equal representation in the capital's government?",
+          "options": [
+            "They were in a numerical minority in Brussels",
+            "The Dutch community had accepted equal representation in the Central Government",
+            "The European Union mandated equal representation",
+            "The German-speaking community mediated the conflict"
+          ],
+          "answer": 1,
+          "explanation": "French speakers accepted equal representation in Brussels because the Dutch speakers accepted equal representation in the Central Government despite being the national majority."
+        },
+        {
+          "q": "The 'Community Government' in Belgium is elected by people belonging to one language community. Which powers does it specifically possess?",
+          "options": [
+            "Defense, foreign affairs, and finance",
+            "Law and order, police, and trade",
+            "Culture, education, and language-related issues",
+            "Constitutional amendments and taxation"
+          ],
+          "answer": 2,
+          "explanation": "The Community Government has power regarding cultural, educational, and language-related issues, regardless of where its voters live."
+        },
+        {
+          "q": "Which international body chose Brussels as its headquarters because of Belgium's successful accommodation model?",
+          "options": [
+            "United Nations",
+            "European Union",
+            "World Bank",
+            "NATO exclusively"
+          ],
+          "answer": 1,
+          "explanation": "When many countries of Europe came together to form the European Union (EU), Brussels was chosen as its headquarters."
+        },
+        {
+          "q": "The horizontal division of power creates a system of 'checks and balances'. Which of the following best defines this mechanism?",
+          "options": [
+            "Central government checking state revenues",
+            "Each organ of government checking the other so none exercises unlimited power",
+            "Electorate checking the power of representatives via annual referendums",
+            "Religious bodies monitoring state legislative decisions"
+          ],
+          "answer": 1,
+          "explanation": "Horizontal power sharing among the legislature, executive, and judiciary ensures no organ exercises unlimited power as each organ checks the others."
+        },
+        {
+          "q": "Consider the statement: 'Power sharing is good because it helps to reduce the possibility of conflict between social groups.' This represents:",
+          "options": [
+            "A moral reason",
+            "A prudential reason",
+            "An authoritarian reason",
+            "A majoritarian reason"
+          ],
+          "answer": 1,
+          "explanation": "Prudential reasons emphasize that power sharing brings out better, practical outcomes such as avoiding social conflict and political instability."
+        },
+        {
+          "q": "Consider the statement: 'A democratic rule involves sharing power with those affected by its exercise.' This represents:",
+          "options": [
+            "A moral reason",
+            "A prudential reason",
+            "A financial reason",
+            "A legal mandate"
           ],
           "answer": 0,
-          "explanation": "According to NCERT, hydrolysis of the terminal phosphate in ATP releases 30.5 kJ/mol of energy."
+          "explanation": "Moral reasons emphasize the intrinsic value of power sharing as the very spirit of democracy."
         },
         {
-          "q": "During sudden vigorous exercise, muscle cramps occur primarily due to the accumulation of which compound?",
+          "q": "In which geographical regions of Sri Lanka are the Sri Lankan Tamils heavily concentrated?",
           "options": [
-            "Ethanol",
-            "Lactic acid",
-            "Pyruvate",
-            "Carbonic acid"
+            "South and West",
+            "North and East",
+            "Central Highlands only",
+            "East and South"
           ],
           "answer": 1,
-          "explanation": "Lack of oxygen in muscle cells leads to the conversion of pyruvate into 3-carbon lactic acid."
+          "explanation": "Sri Lankan Tamils are heavily concentrated in the north and east of the island country."
         },
         {
-          "q": "When air is blown from the mouth into a test tube containing lime water, it turns milky rapidly due to the presence of:",
+          "q": "What was the main political demand of Sri Lankan Tamils that was repeatedly denied, leading to a civil war?",
           "options": [
-            "Oxygen",
-            "Nitrogen",
-            "Carbon dioxide",
-            "Carbon monoxide"
+            "Total merger of Sri Lanka with India",
+            "Creation of an independent Tamil Eelam in northern and eastern Sri Lanka",
+            "Separation of the Sinhala community into a separate island",
+            "Adoption of Dutch-style Community Government"
+          ],
+          "answer": 1,
+          "explanation": "By the 1980s, several political organizations were formed demanding an independent Tamil Eelam (state) in northern and eastern Sri Lanka."
+        },
+        {
+          "q": "Power shared among governments at different levels (Union, State, and Local) is technically termed as:",
+          "options": [
+            "Horizontal distribution of power",
+            "Vertical division of power",
+            "Community government",
+            "Coalition distribution"
+          ],
+          "answer": 1,
+          "explanation": "Division of power involving higher and lower levels of government (like federalism) is called a vertical division of power."
+        },
+        {
+          "q": "The reservation of seats for socially weaker sections and women in legislatures in India is an example of power sharing among:",
+          "options": [
+            "Different organs of government",
+            "Different levels of government",
+            "Different social, religious, and linguistic groups",
+            "Political parties and pressure groups"
           ],
           "answer": 2,
-          "explanation": "Exhaled air contains a significantly higher percentage of CO2, turning lime water milky by forming calcium carbonate."
+          "explanation": "Reserved constituencies give space in government and administration to diverse social groups who would otherwise feel alienated."
         },
         {
-          "q": "Why is the breathing rate of aquatic organisms much faster than that of terrestrial organisms?",
+          "q": "In Lebanon's power-sharing pact described in the chapter, the President must belong to which specific community?",
           "options": [
-            "Water contains more toxins",
-            "Aquatic animals have higher metabolic rate",
-            "Dissolved oxygen in water is fairly low",
-            "Gills are less efficient than lungs"
+            "Sunni Muslim",
+            "Shi'a Muslim",
+            "Maronite Christian",
+            "Orthodox Christian"
           ],
           "answer": 2,
-          "explanation": "The amount of dissolved oxygen in water is fairly low compared to the amount of oxygen in air."
+          "explanation": "As per Lebanon's pact, the President must be a Maronite Christian, while the Prime Minister must be a Sunni Muslim."
         },
         {
-          "q": "Which sequence correctly traces the anaerobic breakdown of glucose in yeast?",
+          "q": "According to the Lebanon power-sharing agreement, which post is reserved for a Shi'a Muslim?",
           "options": [
-            "Glucose -> Pyruvate -> Lactic acid + Energy",
-            "Glucose -> Pyruvate -> Ethanol + CO2 + Energy",
-            "Glucose -> Lactic acid -> CO2 + H2O",
-            "Glucose -> Pyruvate -> CO2 + H2O + Energy"
+            "President",
+            "Prime Minister",
+            "Deputy Prime Minister",
+            "Speaker of Parliament"
           ],
-          "answer": 1,
-          "explanation": "In yeast, fermentation converts glucose to pyruvate in cytoplasm, then into ethanol, CO2, and energy."
+          "answer": 3,
+          "explanation": "In Lebanon, the post of Speaker of Parliament is reserved for a Shi'a Muslim, while the Deputy Prime Minister is an Orthodox Christian."
         },
         {
-          "q": "If the salivary amylase is lacking in the saliva, which of the following events in the mouth cavity will be affected?",
+          "q": "What proportion of Belgium's population speaks German?",
           "options": [
-            "Proteins breaking into amino acids",
-            "Starch breaking into sugars",
-            "Fats breaking into fatty acids",
-            "Absorption of vitamins"
-          ],
-          "answer": 1,
-          "explanation": "Salivary amylase is responsible for breaking down complex starch into simple sugars."
-        },
-        {
-          "q": "What prevents backflow of blood inside the heart during ventricular contraction?",
-          "options": [
-            "Thick muscular walls of ventricles",
-            "Valves in the heart",
-            "Thin walls of atria",
-            "Septum separating chambers"
-          ],
-          "answer": 1,
-          "explanation": "Atrioventricular valves close during ventricular contraction to prevent blood from flowing backward into the atria."
-        },
-        {
-          "q": "Why do ventricles have thicker muscular walls than atria?",
-          "options": [
-            "To accommodate more blood",
-            "To pump blood into various organs with high pressure",
-            "To prevent oxygenated blood from mixing",
-            "To resist backflow into veins"
-          ],
-          "answer": 1,
-          "explanation": "Ventricles have to pump blood into various distant organs and arteries under high pressure."
-        },
-        {
-          "q": "A patient’s blood pressure is measured as 140/90 mm Hg using a sphygmomanometer. The value 140 represents:",
-          "options": [
-            "Diastolic pressure",
-            "Venous pressure",
-            "Systolic pressure",
-            "Pulse pressure"
+            "10%",
+            "5%",
+            "1%",
+            "0.5%"
           ],
           "answer": 2,
-          "explanation": "The upper value (140 mm Hg) is systolic pressure, representing ventricular contraction."
+          "explanation": "The remaining 1% of the Belgian population speaks German and lives in the eastern part of the country."
         },
         {
-          "q": "In a healthy human adult, the initial filtrate in the kidneys daily is about 180 L, but urine excreted is only 1-2 L. Why?",
+          "q": "When two or more political parties form an alliance to contest elections and win to form a government, it is called a:",
           "options": [
-            "Most filtrate evaporates",
-            "Most filtrate is reabsorbed in kidney tubules",
-            "Water is stored in the bladder indefinitely",
-            "Urea absorbs all excess liquid"
+            "Community Government",
+            "Coalition Government",
+            "Unitary Government",
+            "Majoritarian Government"
           ],
           "answer": 1,
-          "explanation": "Nearly 99% of the initial filtrate is selectively reabsorbed as it passes along the tubular parts of nephrons."
+          "explanation": "When an alliance of multiple parties gets elected and forms the government, it is termed a Coalition Government, demonstrating power sharing."
         },
         {
-          "q": "Which component is present in blood plasma but normally absent or in negligible amounts in lymph?",
+          "q": "Under the Belgian model, what is required to pass laws that affect specific linguistic communities exclusively?",
           "options": [
-            "Glucose",
-            "Carbon dioxide",
-            "High amount of proteins",
-            "White blood cells"
+            "A simple majority of the Central Parliament",
+            "Approval from the European Court of Justice",
+            "Majority of members from each linguistic group in Parliament",
+            "A unanimous referendum from all citizens"
           ],
           "answer": 2,
-          "explanation": "Lymph is similar to blood plasma but is colorless and contains much less protein."
+          "explanation": "Special laws require the support of a majority of members from each linguistic group, preventing any single community from making unilateral decisions."
         },
         {
-          "q": "Translocation of soluble photosynthetic products in phloem is an active process achieved by utilizing energy from:",
+          "q": "Identify the incorrect pair regarding the forms of power sharing and their examples:",
           "options": [
-            "Sunlight",
-            "ATP",
-            "Osmotic pressure alone",
-            "Capillary action"
+            "Horizontal division - Executive, Legislature, Judiciary",
+            "Vertical division - Union Government, State Government",
+            "Social groups - Community Government in Belgium",
+            "Political pressure groups - Separation of powers between Center and State"
           ],
-          "answer": 1,
-          "explanation": "Material like sucrose is loaded into phloem tissue using energy from ATP."
+          "answer": 3,
+          "explanation": "Separation of powers between Center and State is vertical division, not power sharing among pressure groups."
         },
         {
-          "q": "What causes the stomatal pore to open during the day?",
+          "q": "Which conclusion can be drawn from comparing the outcomes of governance in Belgium and Sri Lanka?",
           "options": [
-            "Guard cells shrink due to water loss",
-            "Guard cells swell when water flows into them",
-            "Starch converts to glycogen",
-            "Cellulose walls collapse"
-          ],
-          "answer": 1,
-          "explanation": "Guard cells swell when water flows into them, causing the curved outer walls to pull the stomatal pore open."
-        },
-        {
-          "q": "Which enzyme requires an acidic medium to function effectively in the human alimentary canal?",
-          "options": [
-            "Trypsin",
-            "Salivary amylase",
-            "Pepsin",
-            "Lipase"
+            "Majoritarian rule ensures long-term national integrity",
+            "Power sharing undermines the efficiency of governance",
+            "Accommodation of diversity prevents civil strife and maintains national unity",
+            "Linguistic minorities should always be subordinated to ensure stability"
           ],
           "answer": 2,
-          "explanation": "Pepsin in the stomach requires an acidic medium created by hydrochloric acid to digest proteins."
+          "explanation": "Belgium showed that national unity is preserved by respecting different communities, whereas Sri Lanka showed that imposing majority dominance undermines unity."
         },
         {
-          "q": "The dialyzing fluid in an artificial kidney machine has the same osmotic pressure as blood, except that it lacks:",
+          "q": "In a democracy, interest groups like traders, farmers, and industrial workers share power primarily through:",
           "options": [
-            "Glucose",
-            "Salts",
-            "Nitrogenous wastes like urea",
-            "Water"
-          ],
-          "answer": 2,
-          "explanation": "The dialyzing fluid lacks nitrogenous wastes, enabling them to diffuse out of the patient's blood."
-        },
-        {
-          "q": "If the common bile duct gets completely blocked by a gallstone, the digestion of which nutrient is most severely impaired?",
-          "options": [
-            "Proteins",
-            "Fats",
-            "Carbohydrates",
-            "Cellulose"
+            "Direct judicial decrees",
+            "Participation in governmental committees and influencing decision-making",
+            "Running their own separate armed forces",
+            "Vetoing international trade agreements directly"
           ],
           "answer": 1,
-          "explanation": "Bile salts emulsify large fat globules; without bile, lipase cannot act efficiently on fats."
-        },
-        {
-          "q": "Which of the following vessels carries oxygenated blood from the lungs back to the left atrium of the heart?",
-          "options": [
-            "Pulmonary artery",
-            "Pulmonary vein",
-            "Aorta",
-            "Vena cava"
-          ],
-          "answer": 1,
-          "explanation": "Pulmonary veins are unique veins that carry oxygen-rich blood from lungs into the left atrium."
-        },
-        {
-          "q": "In which part of the nephron does maximum selective reabsorption of glucose and amino acids take place?",
-          "options": [
-            "Bowman's capsule",
-            "Tubular part of nephron",
-            "Collecting duct",
-            "Glomerulus"
-          ],
-          "answer": 1,
-          "explanation": "Selective reabsorption of useful substances like glucose, amino acids, and salts occurs along the tubular part."
-        },
-        {
-          "q": "During daytime, what is the major driving force in the movement of water upwards in xylem vessels?",
-          "options": [
-            "Root pressure",
-            "Transpiration pull",
-            "Guttation",
-            "Active transport by phloem"
-          ],
-          "answer": 1,
-          "explanation": "Transpiration creates a continuous suction pull that is the major driving force for water movement during the day."
-        },
-        {
-          "q": "In plants, gaseous waste products (O2 and CO2) are removed through stomata, whereas old non-functional xylem stores:",
-          "options": [
-            "Resins and gums",
-            "Lactic acid",
-            "Uric acid crystals",
-            "Excess glucose"
-          ],
-          "answer": 0,
-          "explanation": "Plants store some solid and liquid waste products as resins and gums, particularly in old xylem."
-        },
-        {
-          "q": "Which cell organelle is the exact site for the breakdown of pyruvate using oxygen to produce CO2, H2O, and energy?",
-          "options": [
-            "Cytoplasm",
-            "Chloroplast",
-            "Mitochondria",
-            "Endoplasmic reticulum"
-          ],
-          "answer": 2,
-          "explanation": "Aerobic respiration, involving the breakdown of pyruvate into CO2 and H2O, occurs in the mitochondria."
-        },
-        {
-          "q": "The inner lining of the small intestine contains numerous finger-like projections called villi, which:",
-          "options": [
-            "Secrete digestive enzymes directly",
-            "Slow down the passage of food",
-            "Increase the surface area for absorption",
-            "Filter bacteria out of digested food"
-          ],
-          "answer": 2,
-          "explanation": "Villi increase the surface area available for efficient absorption of digested food into the bloodstream."
-        },
-        {
-          "q": "What happens to the diaphragm and ribs during human inhalation?",
-          "options": [
-            "Diaphragm relaxes and ribs move down",
-            "Diaphragm flattens and ribs lift up",
-            "Diaphragm domes and ribs move inward",
-            "Diaphragm and ribs remain stationary"
-          ],
-          "answer": 1,
-          "explanation": "During inhalation, the ribs lift and the diaphragm flattens, expanding the chest cavity and pulling air into the lungs."
+          "explanation": "Interest groups exercise power either through direct participation in governmental committees or by bringing influence on the decision-making process."
         }
       ]
     }
