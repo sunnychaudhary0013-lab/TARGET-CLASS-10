@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-11",
-  "display_date": "11 Dec 2026 (Friday)",
-  "subject": "SST (Civics)",
-  "chapter": "Ch 1: Power Sharing",
+  "date": "2026-12-12",
+  "display_date": "12 Dec 2026 (Saturday)",
+  "subject": "English",
+  "chapter": "Grammar: Tenses, Modals & Subject-Verb Concord",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 1: Power Sharing — Core Concepts",
+      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord — Core Concepts",
       "questions": [
         {
-          "q": "What percentage of Belgium's total population lives in the Flemish region and speaks Dutch?",
+          "q": "The Sun _____ in the east and sets in the west.",
           "options": [
-            "40%",
-            "59%",
-            "74%",
-            "80%"
-          ],
-          "answer": 1,
-          "explanation": "In Belgium, 59 percent of the population lives in the Flemish region and speaks the Dutch language."
-        },
-        {
-          "q": "In the capital city Brussels, what percentage of people speak French?",
-          "options": [
-            "20%",
-            "40%",
-            "59%",
-            "80%"
-          ],
-          "answer": 3,
-          "explanation": "In Brussels, 80 percent of people speak French while 20 percent speak Dutch."
-        },
-        {
-          "q": "In which year did Sri Lanka gain independence?",
-          "options": [
-            "1947",
-            "1948",
-            "1950",
-            "1956"
-          ],
-          "answer": 1,
-          "explanation": "Sri Lanka emerged as an independent country in 1948."
-        },
-        {
-          "q": "Which major ethnic group constitutes about 74% of Sri Lanka's population?",
-          "options": [
-            "Sri Lankan Tamils",
-            "Indian Tamils",
-            "Sinhala speakers",
-            "Muslims"
-          ],
-          "answer": 2,
-          "explanation": "Sinhala speakers form the largest ethnic group in Sri Lanka, making up 74 percent of the population."
-        },
-        {
-          "q": "An Act was passed in Sri Lanka in 1956 to recognize which language as the only official language?",
-          "options": [
-            "Tamil",
-            "English",
-            "Sinhala",
-            "Hindi"
-          ],
-          "answer": 2,
-          "explanation": "In 1956, an Act was passed recognizing Sinhala as the sole official language, disregarding Tamil."
-        },
-        {
-          "q": "Which religion did the Sri Lankan government foster and protect under the 1956 constitution?",
-          "options": [
-            "Hinduism",
-            "Buddhism",
-            "Christianity",
-            "Islam"
-          ],
-          "answer": 1,
-          "explanation": "The new constitution of Sri Lanka stipulated that the state should protect and foster Buddhism."
-        },
-        {
-          "q": "Who are the 'Indian Tamils' of Sri Lanka?",
-          "options": [
-            "Tamils native to northern Sri Lanka",
-            "Descendants of plantation workers migrated during colonial rule",
-            "Tamils who migrated after 1948",
-            "Refugees of the 1983 riots"
-          ],
-          "answer": 1,
-          "explanation": "Indian Tamils are descendants of plantation workers who came from India during the colonial period."
-        },
-        {
-          "q": "Between 1970 and 1993, how many times did Belgium amend its constitution?",
-          "options": [
-            "Two times",
-            "Three times",
-            "Four times",
-            "Five times"
-          ],
-          "answer": 2,
-          "explanation": "Belgium amended its constitution four times between 1970 and 1993 to enable peaceful co-existence."
-        },
-        {
-          "q": "In Belgium, the 'Community Government' is elected by people belonging to:",
-          "options": [
-            "Only the capital city",
-            "A specific region",
-            "One language community",
-            "The ruling coalition party"
-          ],
-          "answer": 2,
-          "explanation": "The Community Government is elected by people belonging to one language community—Dutch, French, or German."
-        },
-        {
-          "q": "Which European city was chosen as the headquarters of the European Union?",
-          "options": [
-            "Paris",
-            "Brussels",
-            "Berlin",
-            "Geneva"
-          ],
-          "answer": 1,
-          "explanation": "When many European countries came together to form the European Union, Brussels was chosen as its headquarters."
-        },
-        {
-          "q": "Power sharing between the Legislature, Executive, and Judiciary is called:",
-          "options": [
-            "Vertical division of power",
-            "Horizontal division of power",
-            "Federal division of power",
-            "Community power distribution"
-          ],
-          "answer": 1,
-          "explanation": "Horizontal division places organs of government at the same level to exercise different powers."
-        },
-        {
-          "q": "Why is the horizontal distribution of power also called a system of 'checks and balances'?",
-          "options": [
-            "Because power is shared among distinct levels of government",
-            "Because each organ checks the others, preventing unlimited power",
-            "Because it balances financial budgets among political parties",
-            "Because it prevents minority communities from voting"
-          ],
-          "answer": 1,
-          "explanation": "In this arrangement, no organ can exercise unlimited power as each organ checks the others."
-        },
-        {
-          "q": "Sharing of power between a general central government and governments at regional levels is called:",
-          "options": [
-            "Horizontal division of power",
-            "Vertical division of power",
-            "Separation of powers",
-            "Coalition governance"
-          ],
-          "answer": 1,
-          "explanation": "Division of power involving higher and lower levels of government is known as vertical division of power."
-        },
-        {
-          "q": "Which of the following is a 'prudential' reason for power sharing?",
-          "options": [
-            "It is the very spirit of democracy",
-            "It helps reduce the possibility of conflict between social groups",
-            "People have a right to be consulted on how they are governed",
-            "It is a moral obligation of any government"
-          ],
-          "answer": 1,
-          "explanation": "Prudential reasons stress that power sharing brings out better outcomes, like reducing social conflict."
-        },
-        {
-          "q": "What is the 'moral' reason for power sharing in a democracy?",
-          "options": [
-            "It ensures political stability over time",
-            "It avoids tyrannical majority rule",
-            "Power sharing is the very spirit of democracy",
-            "It reduces administrative costs"
-          ],
-          "answer": 2,
-          "explanation": "Moral reasons emphasize that the act of power sharing is valuable in itself as the spirit of democracy."
-        },
-        {
-          "q": "A government formed by an alliance of two or more political parties is called a:",
-          "options": [
-            "Community government",
-            "Federal government",
-            "Unitary government",
-            "Coalition government"
-          ],
-          "answer": 3,
-          "explanation": "When two or more parties form an alliance to contest and win elections, they form a coalition government."
-        },
-        {
-          "q": "What is meant by 'Majoritarianism'?",
-          "options": [
-            "Equal representation of all communities in parliament",
-            "Belief that the majority community should rule by disregarding the minority",
-            "Rule by the military elite",
-            "Rule through consensus among linguistic groups"
-          ],
-          "answer": 1,
-          "explanation": "Majoritarianism is the belief that the majority community should rule a country as it pleases, disregarding the minority."
-        },
-        {
-          "q": "Sri Lankan Tamils launched parties and struggles primarily demanding:",
-          "options": [
-            "Buddhism to be declared the only national religion",
-            "Regional autonomy and recognition of Tamil as an official language",
-            "Total expulsion of Sinhala speakers",
-            "Reservation of all government jobs for Tamils"
-          ],
-          "answer": 1,
-          "explanation": "Sri Lankan Tamils struggled for recognition of Tamil as an official language and for regional autonomy."
-        },
-        {
-          "q": "In Belgium, what rule governs the council of ministers in the Central Government?",
-          "options": [
-            "Dutch ministers must always outnumber French ministers",
-            "French ministers must always outnumber Dutch ministers",
-            "The number of Dutch and French-speaking ministers shall be equal",
-            "German-speaking ministers must hold at least 50% of the posts"
-          ],
-          "answer": 2,
-          "explanation": "The Belgian Constitution prescribes that the number of Dutch and French-speaking ministers shall be equal in the Central Government."
-        },
-        {
-          "q": "Which two languages are the primary source of linguistic tension in Belgium?",
-          "options": [
-            "Dutch and English",
-            "French and German",
-            "Dutch and French",
-            "German and Italian"
-          ],
-          "answer": 2,
-          "explanation": "The main tension in Belgium existed between the Dutch-speaking majority and the French-speaking minority."
-        },
-        {
-          "q": "In Sri Lanka, the civil war between the two communities ended in the year:",
-          "options": [
-            "1990",
-            "2005",
-            "2009",
-            "2014"
-          ],
-          "answer": 2,
-          "explanation": "The brutal civil war in Sri Lanka between the government and LTTE ended in 2009."
-        },
-        {
-          "q": "The system of 'reserved constituencies' in India is an example of power sharing among:",
-          "options": [
-            "Different organs of government",
-            "Different levels of government",
-            "Different social and weaker groups",
-            "Opposing political coalitions"
-          ],
-          "answer": 2,
-          "explanation": "Reserved constituencies share power with socially weaker sections and religious or linguistic minorities."
-        },
-        {
-          "q": "What was the main demand of political organizations formed in northern Sri Lanka in the 1980s?",
-          "options": [
-            "An independent Tamil Eelam (state)",
-            "Reintegration into India",
-            "A military dictatorship",
-            "A complete ban on the Sinhala language"
+            "rises",
+            "rose",
+            "is rising",
+            "has risen"
           ],
           "answer": 0,
-          "explanation": "By the 1980s, several political organizations formed demanding an independent Tamil Eelam (state)."
+          "explanation": "Universal truths and general facts are always expressed using the Simple Present Tense."
         },
         {
-          "q": "Which principle does democracy fundamentally uphold regarding political power?",
+          "q": "She _____ television when the doorbell suddenly rang.",
           "options": [
-            "Power should reside in a single monarch",
-            "People are the source of all political power",
-            "Power must be concentrated in the executive branch",
-            "Minorities should have no political voice"
+            "watched",
+            "was watching",
+            "is watching",
+            "has watched"
           ],
           "answer": 1,
-          "explanation": "A basic principle of democracy is that people are the source of all political power."
+          "explanation": "Past Continuous Tense is used for an ongoing action interrupted by another past action."
         },
         {
-          "q": "How do interest groups like traders, farmers, and industrial workers share power in a democracy?",
+          "q": "By this time next year, they _____ their degree course.",
           "options": [
-            "By contesting elections independently",
-            "Through participation in governmental committees and influencing decisions",
-            "By dissolving the judiciary",
-            "By taking control of the military"
+            "will complete",
+            "will be completing",
+            "will have completed",
+            "have completed"
+          ],
+          "answer": 2,
+          "explanation": "Future Perfect Tense indicates an action that will be completed by a certain future time."
+        },
+        {
+          "q": "He told me that the train _____ before he reached the station.",
+          "options": [
+            "left",
+            "has left",
+            "had left",
+            "was leaving"
+          ],
+          "answer": 2,
+          "explanation": "Past Perfect Tense is used for the earlier of two completed past actions."
+        },
+        {
+          "q": "Identify the tense: 'We have been waiting for the bus since 8 AM.'",
+          "options": [
+            "Present Continuous",
+            "Present Perfect",
+            "Present Perfect Continuous",
+            "Past Perfect Continuous"
+          ],
+          "answer": 2,
+          "explanation": "The structure 'has/have been + verb-ing' denotes the Present Perfect Continuous Tense."
+        },
+        {
+          "q": "If you study hard, you _____ clear the examination.",
+          "options": [
+            "will",
+            "would",
+            "would have",
+            "had"
+          ],
+          "answer": 0,
+          "explanation": "In a first conditional sentence, the condition takes Simple Present and the main clause takes Simple Future."
+        },
+        {
+          "q": "Look at the sky! Dark clouds are gathering; it _____ soon.",
+          "options": [
+            "rains",
+            "is going to rain",
+            "rained",
+            "has rained"
           ],
           "answer": 1,
-          "explanation": "Interest groups share power through committee participation or by exerting influence on policy decisions."
+          "explanation": "'Going to' is used to predict an imminent event based on present evidence."
+        },
+        {
+          "q": "I _____ him personally for more than ten years.",
+          "options": [
+            "know",
+            "knew",
+            "have known",
+            "am knowing"
+          ],
+          "answer": 2,
+          "explanation": "Present Perfect Tense is used with stative verbs to express duration from past to present."
+        },
+        {
+          "q": "You look unwell; you _____ consult a physician immediately.",
+          "options": [
+            "may",
+            "should",
+            "might",
+            "can"
+          ],
+          "answer": 1,
+          "explanation": "'Should' is used to express advice or recommendation."
+        },
+        {
+          "q": "Drivers _____ stop when the traffic signal turns red.",
+          "options": [
+            "must",
+            "can",
+            "may",
+            "could"
+          ],
+          "answer": 0,
+          "explanation": "'Must' expresses strict obligation or legal necessity."
+        },
+        {
+          "q": "_____ I come in, Sir?",
+          "options": [
+            "May",
+            "Can",
+            "Will",
+            "Should"
+          ],
+          "answer": 0,
+          "explanation": "'May' is used for asking formal and polite permission."
+        },
+        {
+          "q": "When he was in school, he _____ swim across the entire river.",
+          "options": [
+            "can",
+            "could",
+            "might",
+            "should"
+          ],
+          "answer": 1,
+          "explanation": "'Could' is used to express general physical ability in the past."
+        },
+        {
+          "q": "Citizens _____ respect the constitution and national symbols.",
+          "options": [
+            "ought to",
+            "may",
+            "could",
+            "might"
+          ],
+          "answer": 0,
+          "explanation": "'Ought to' indicates moral duty and social obligation."
+        },
+        {
+          "q": "Take an umbrella with you; it _____ rain later this evening.",
+          "options": [
+            "must",
+            "might",
+            "shall",
+            "ought"
+          ],
+          "answer": 1,
+          "explanation": "'Might' denotes a weak or remote possibility."
+        },
+        {
+          "q": "You _____ not worry about dinner; I have already prepared it.",
+          "options": [
+            "need",
+            "must",
+            "dare",
+            "can"
+          ],
+          "answer": 0,
+          "explanation": "'Need not' indicates the absence of obligation or necessity."
+        },
+        {
+          "q": "_____ you please pass the water pitcher?",
+          "options": [
+            "Would",
+            "Shall",
+            "Must",
+            "Ought"
+          ],
+          "answer": 0,
+          "explanation": "'Would' is commonly used to make polite requests."
+        },
+        {
+          "q": "Neither the teacher nor the students _____ present in the laboratory.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "has been"
+          ],
+          "answer": 1,
+          "explanation": "When subjects are joined by 'neither...nor', the verb agrees with the nearer subject ('students')."
+        },
+        {
+          "q": "Bread and butter _____ considered a wholesome breakfast.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": 0,
+          "explanation": "Compound nouns that express a single combined concept take a singular verb."
+        },
+        {
+          "q": "Either of the two available routes _____ to the town square.",
+          "options": [
+            "lead",
+            "leads",
+            "are leading",
+            "have led"
+          ],
+          "answer": 1,
+          "explanation": "The distributive pronoun 'Either' is grammatically singular and takes a singular verb."
+        },
+        {
+          "q": "The captain, along with his entire crew, _____ rescued safely.",
+          "options": [
+            "was",
+            "were",
+            "are",
+            "have been"
+          ],
+          "answer": 0,
+          "explanation": "Parenthetical expressions like 'along with' do not alter the number of the true subject ('captain')."
+        },
+        {
+          "q": "Ten kilometers _____ a long distance to cover on foot.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": 0,
+          "explanation": "Specific units of distance, time, and money are treated as singular quantities."
+        },
+        {
+          "q": "Each boy and each girl _____ given a certificate of participation.",
+          "options": [
+            "was",
+            "were",
+            "are",
+            "have been"
+          ],
+          "answer": 0,
+          "explanation": "Nouns qualified by 'each' or 'every' always require a singular verb."
+        },
+        {
+          "q": "The jury _____ divided in their verdict.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "has been"
+          ],
+          "answer": 1,
+          "explanation": "A collective noun takes a plural verb when its members act individually or hold differing views."
+        },
+        {
+          "q": "A bouquet of fresh flowers _____ kept on the principal's desk.",
+          "options": [
+            "was",
+            "were",
+            "are",
+            "have been"
+          ],
+          "answer": 0,
+          "explanation": "The verb agrees with the singular head noun 'bouquet', not the plural noun in the prepositional phrase."
+        },
+        {
+          "q": "Mathematics _____ considered a challenging subject by many students.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": 0,
+          "explanation": "Names of academic disciplines ending in '-s' are singular in meaning and take a singular verb."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 1: Power Sharing — Board Level",
+      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord — Board Level",
       "questions": [
         {
-          "q": "In Belgium, what percentage of the total population lives in the Wallonia region and speaks French?",
+          "q": "Choose the correct option: 'One of the candidates who ______ interviewed yesterday has been selected.'",
           "options": [
-            "59%",
-            "40%",
-            "80%",
-            "20%"
+            "was",
+            "were",
+            "is",
+            "has been"
           ],
           "answer": 1,
-          "explanation": "Around 40% of Belgium's population lives in the Wallonia region and speaks French, while 59% lives in the Flemish region."
+          "explanation": "The relative pronoun 'who' refers to the plural antecedent 'candidates', requiring the plural verb 'were'."
         },
         {
-          "q": "In Brussels, the capital city of Belgium, what is the linguistic composition?",
+          "q": "By the end of this year, she ______ at this research institute for a full decade.",
           "options": [
-            "80% Dutch, 20% French",
-            "50% Dutch, 50% French",
-            "80% French, 20% Dutch",
-            "59% French, 40% Dutch"
-          ],
-          "answer": 2,
-          "explanation": "In Brussels, 80% of the people speak French while only 20% speak Dutch, reversing the national demographic pattern."
-        },
-        {
-          "q": "Out of the total 18% Tamil-speaking population in Sri Lanka, what percentage consists of 'Sri Lankan Tamils'?",
-          "options": [
-            "5%",
-            "13%",
-            "7%",
-            "11%"
+            "will work",
+            "will have been working",
+            "is working",
+            "has worked"
           ],
           "answer": 1,
-          "explanation": "Sri Lankan Tamils comprise 13% of the total population, while Indian Tamils make up the remaining 5% of the 18% Tamil speakers."
+          "explanation": "Future perfect continuous tense is used for an action that will continue up to a specific future point."
         },
         {
-          "q": "Between 1970 and 1993, how many times was the Constitution of Belgium amended to accommodate regional and cultural differences?",
+          "q": "Look at the damp ground and puddles; it ______ heavily last night.",
           "options": [
-            "Two times",
-            "Three times",
-            "Four times",
-            "Five times"
-          ],
-          "answer": 2,
-          "explanation": "The Belgian leaders amended their constitution four times between 1970 and 1993 to enable peaceful cohabitation."
-        },
-        {
-          "q": "Which year did Sri Lanka emerge as an independent nation, followed by majoritarian policies favoring the Sinhala community?",
-          "options": [
-            "1947",
-            "1948",
-            "1956",
-            "1960"
-          ],
-          "answer": 1,
-          "explanation": "Sri Lanka emerged as an independent country in 1948, after which Sinhala leaders sought dominance through majoritarian measures."
-        },
-        {
-          "q": "Which of the following was NOT a provision of the Sri Lankan Act of 1956?",
-          "options": [
-            "Sinhala was recognized as the sole official language",
-            "Preferential policies favored Sinhala applicants for university jobs",
-            "State was mandated to foster and protect Buddhism",
-            "Equal representation was granted to Tamils in parliament"
-          ],
-          "answer": 3,
-          "explanation": "The 1956 Act disregarded Tamil completely and gave exclusive preferences and constitutional protection to Sinhala language and Buddhism."
-        },
-        {
-          "q": "What proportion of Sri Lanka's population is Christian, and which linguistic groups do they belong to?",
-          "options": [
-            "7%, only Sinhala speakers",
-            "7%, both Tamil and Sinhala speakers",
-            "5%, only Tamil speakers",
-            "1%, German and French speakers"
-          ],
-          "answer": 1,
-          "explanation": "About 7% of Sri Lankans are Christian, and they belong to both Tamil and Sinhala language groups."
-        },
-        {
-          "q": "Why did the French-speaking community in Brussels accept equal representation in the capital's government?",
-          "options": [
-            "They were in a numerical minority in Brussels",
-            "The Dutch community had accepted equal representation in the Central Government",
-            "The European Union mandated equal representation",
-            "The German-speaking community mediated the conflict"
-          ],
-          "answer": 1,
-          "explanation": "French speakers accepted equal representation in Brussels because the Dutch speakers accepted equal representation in the Central Government despite being the national majority."
-        },
-        {
-          "q": "The 'Community Government' in Belgium is elected by people belonging to one language community. Which powers does it specifically possess?",
-          "options": [
-            "Defense, foreign affairs, and finance",
-            "Law and order, police, and trade",
-            "Culture, education, and language-related issues",
-            "Constitutional amendments and taxation"
-          ],
-          "answer": 2,
-          "explanation": "The Community Government has power regarding cultural, educational, and language-related issues, regardless of where its voters live."
-        },
-        {
-          "q": "Which international body chose Brussels as its headquarters because of Belgium's successful accommodation model?",
-          "options": [
-            "United Nations",
-            "European Union",
-            "World Bank",
-            "NATO exclusively"
-          ],
-          "answer": 1,
-          "explanation": "When many countries of Europe came together to form the European Union (EU), Brussels was chosen as its headquarters."
-        },
-        {
-          "q": "The horizontal division of power creates a system of 'checks and balances'. Which of the following best defines this mechanism?",
-          "options": [
-            "Central government checking state revenues",
-            "Each organ of government checking the other so none exercises unlimited power",
-            "Electorate checking the power of representatives via annual referendums",
-            "Religious bodies monitoring state legislative decisions"
-          ],
-          "answer": 1,
-          "explanation": "Horizontal power sharing among the legislature, executive, and judiciary ensures no organ exercises unlimited power as each organ checks the others."
-        },
-        {
-          "q": "Consider the statement: 'Power sharing is good because it helps to reduce the possibility of conflict between social groups.' This represents:",
-          "options": [
-            "A moral reason",
-            "A prudential reason",
-            "An authoritarian reason",
-            "A majoritarian reason"
-          ],
-          "answer": 1,
-          "explanation": "Prudential reasons emphasize that power sharing brings out better, practical outcomes such as avoiding social conflict and political instability."
-        },
-        {
-          "q": "Consider the statement: 'A democratic rule involves sharing power with those affected by its exercise.' This represents:",
-          "options": [
-            "A moral reason",
-            "A prudential reason",
-            "A financial reason",
-            "A legal mandate"
+            "must have rained",
+            "should rain",
+            "ought to rain",
+            "can rain"
           ],
           "answer": 0,
-          "explanation": "Moral reasons emphasize the intrinsic value of power sharing as the very spirit of democracy."
+          "explanation": "'Must have + past participle' expresses a logical deduction about a past event based on clear evidence."
         },
         {
-          "q": "In which geographical regions of Sri Lanka are the Sri Lankan Tamils heavily concentrated?",
+          "q": "Fill in the blank: 'The number of applicants registering for the seminar ______ unprecedented.'",
           "options": [
-            "South and West",
-            "North and East",
-            "Central Highlands only",
-            "East and South"
+            "are",
+            "is",
+            "were",
+            "have been"
           ],
           "answer": 1,
-          "explanation": "Sri Lankan Tamils are heavily concentrated in the north and east of the island country."
+          "explanation": "'The number of' always takes a singular verb, unlike 'a number of' which takes a plural verb."
         },
         {
-          "q": "What was the main political demand of Sri Lankan Tamils that was repeatedly denied, leading to a civil war?",
+          "q": "I ______ any update from the manager since he departed for the regional headquarters.",
           "options": [
-            "Total merger of Sri Lanka with India",
-            "Creation of an independent Tamil Eelam in northern and eastern Sri Lanka",
-            "Separation of the Sinhala community into a separate island",
-            "Adoption of Dutch-style Community Government"
+            "did not receive",
+            "have not received",
+            "had not received",
+            "was not receiving"
           ],
           "answer": 1,
-          "explanation": "By the 1980s, several political organizations were formed demanding an independent Tamil Eelam (state) in northern and eastern Sri Lanka."
+          "explanation": "Present perfect tense is used with 'since' to denote an action from the past continuing up to the present."
         },
         {
-          "q": "Power shared among governments at different levels (Union, State, and Local) is technically termed as:",
+          "q": "The captain, along with all the crew members, ______ awarded a medal for bravery.",
           "options": [
-            "Horizontal distribution of power",
-            "Vertical division of power",
-            "Community government",
-            "Coalition distribution"
+            "were",
+            "was",
+            "are",
+            "have been"
           ],
           "answer": 1,
-          "explanation": "Division of power involving higher and lower levels of government (like federalism) is called a vertical division of power."
+          "explanation": "When subjects are joined by 'along with', the verb agrees with the primary subject ('The captain')."
         },
         {
-          "q": "The reservation of seats for socially weaker sections and women in legislatures in India is an example of power sharing among:",
+          "q": "You ______ submit the hard copy today because the portal is open till midnight.",
           "options": [
-            "Different organs of government",
-            "Different levels of government",
-            "Different social, religious, and linguistic groups",
-            "Political parties and pressure groups"
-          ],
-          "answer": 2,
-          "explanation": "Reserved constituencies give space in government and administration to diverse social groups who would otherwise feel alienated."
-        },
-        {
-          "q": "In Lebanon's power-sharing pact described in the chapter, the President must belong to which specific community?",
-          "options": [
-            "Sunni Muslim",
-            "Shi'a Muslim",
-            "Maronite Christian",
-            "Orthodox Christian"
-          ],
-          "answer": 2,
-          "explanation": "As per Lebanon's pact, the President must be a Maronite Christian, while the Prime Minister must be a Sunni Muslim."
-        },
-        {
-          "q": "According to the Lebanon power-sharing agreement, which post is reserved for a Shi'a Muslim?",
-          "options": [
-            "President",
-            "Prime Minister",
-            "Deputy Prime Minister",
-            "Speaker of Parliament"
-          ],
-          "answer": 3,
-          "explanation": "In Lebanon, the post of Speaker of Parliament is reserved for a Shi'a Muslim, while the Deputy Prime Minister is an Orthodox Christian."
-        },
-        {
-          "q": "What proportion of Belgium's population speaks German?",
-          "options": [
-            "10%",
-            "5%",
-            "1%",
-            "0.5%"
-          ],
-          "answer": 2,
-          "explanation": "The remaining 1% of the Belgian population speaks German and lives in the eastern part of the country."
-        },
-        {
-          "q": "When two or more political parties form an alliance to contest elections and win to form a government, it is called a:",
-          "options": [
-            "Community Government",
-            "Coalition Government",
-            "Unitary Government",
-            "Majoritarian Government"
+            "mustn't",
+            "needn't",
+            "shouldn't",
+            "can't"
           ],
           "answer": 1,
-          "explanation": "When an alliance of multiple parties gets elected and forms the government, it is termed a Coalition Government, demonstrating power sharing."
+          "explanation": "'Needn't' expresses an absence of obligation or necessity."
         },
         {
-          "q": "Under the Belgian model, what is required to pass laws that affect specific linguistic communities exclusively?",
+          "q": "Ten thousand rupees ______ too exorbitant an amount for this second-hand smartphone.",
           "options": [
-            "A simple majority of the Central Parliament",
-            "Approval from the European Court of Justice",
-            "Majority of members from each linguistic group in Parliament",
-            "A unanimous referendum from all citizens"
+            "are",
+            "were",
+            "is",
+            "have been"
           ],
           "answer": 2,
-          "explanation": "Special laws require the support of a majority of members from each linguistic group, preventing any single community from making unilateral decisions."
+          "explanation": "Specific sums of money regarded as a single total take a singular verb."
         },
         {
-          "q": "Identify the incorrect pair regarding the forms of power sharing and their examples:",
+          "q": "By the time the rescue team reached the valley, the climbers ______ the summit.",
           "options": [
-            "Horizontal division - Executive, Legislature, Judiciary",
-            "Vertical division - Union Government, State Government",
-            "Social groups - Community Government in Belgium",
-            "Political pressure groups - Separation of powers between Center and State"
-          ],
-          "answer": 3,
-          "explanation": "Separation of powers between Center and State is vertical division, not power sharing among pressure groups."
-        },
-        {
-          "q": "Which conclusion can be drawn from comparing the outcomes of governance in Belgium and Sri Lanka?",
-          "options": [
-            "Majoritarian rule ensures long-term national integrity",
-            "Power sharing undermines the efficiency of governance",
-            "Accommodation of diversity prevents civil strife and maintains national unity",
-            "Linguistic minorities should always be subordinated to ensure stability"
-          ],
-          "answer": 2,
-          "explanation": "Belgium showed that national unity is preserved by respecting different communities, whereas Sri Lanka showed that imposing majority dominance undermines unity."
-        },
-        {
-          "q": "In a democracy, interest groups like traders, farmers, and industrial workers share power primarily through:",
-          "options": [
-            "Direct judicial decrees",
-            "Participation in governmental committees and influencing decision-making",
-            "Running their own separate armed forces",
-            "Vetoing international trade agreements directly"
+            "reached",
+            "had reached",
+            "have reached",
+            "were reaching"
           ],
           "answer": 1,
-          "explanation": "Interest groups exercise power either through direct participation in governmental committees or by bringing influence on the decision-making process."
+          "explanation": "Past perfect is used for the earlier of two completed past actions."
+        },
+        {
+          "q": "______ you mind lowering your voice while the conference is in session?",
+          "options": [
+            "Could",
+            "Should",
+            "Would",
+            "May"
+          ],
+          "answer": 2,
+          "explanation": "'Would you mind' is the standard polite modal construction for making requests."
+        },
+        {
+          "q": "Neither the headmaster nor the assistant teachers ______ present in the auditorium.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "has been"
+          ],
+          "answer": 1,
+          "explanation": "With 'neither... nor', the verb agrees with the subject closest to it ('assistant teachers')."
+        },
+        {
+          "q": "Currently, the witness ______ why the accused reacted so violently.",
+          "options": [
+            "is not understanding",
+            "does not understand",
+            "has not understood",
+            "was not understanding"
+          ],
+          "answer": 1,
+          "explanation": "'Understand' is a stative verb and is typically used in the simple present, not continuous forms."
+        },
+        {
+          "q": "He just finished a three-course meal; he ______ be starving again so soon!",
+          "options": [
+            "couldn't",
+            "can't",
+            "mustn't",
+            "wouldn't"
+          ],
+          "answer": 1,
+          "explanation": "'Can't' is used for strong negative deduction when something is logically impossible."
+        },
+        {
+          "q": "Each of the finalists ______ given three minutes to summarize their research.",
+          "options": [
+            "were",
+            "are",
+            "was",
+            "have been"
+          ],
+          "answer": 2,
+          "explanation": "The distributive pronoun 'each' takes a singular verb."
+        },
+        {
+          "q": "If the organizers had sent the itinerary earlier, we ______ our flights accordingly.",
+          "options": [
+            "would book",
+            "would have booked",
+            "will book",
+            "had booked"
+          ],
+          "answer": 1,
+          "explanation": "Third conditional structures require 'had + V3' in the if-clause and 'would have + V3' in the main clause."
+        },
+        {
+          "q": "Two-thirds of the historic monument ______ damaged by the acid rain.",
+          "options": [
+            "were",
+            "was",
+            "are",
+            "have been"
+          ],
+          "answer": 1,
+          "explanation": "Fractions take a singular verb when referring to an uncountable noun or a single entity."
+        },
+        {
+          "q": "All citizens ______ preserve public property and abjure violence, as stated in the constitution.",
+          "options": [
+            "ought to",
+            "might",
+            "used to",
+            "would"
+          ],
+          "answer": 0,
+          "explanation": "'Ought to' expresses moral duty and constitutional or ethical obligations."
+        },
+        {
+          "q": "The students ______ their test papers after the invigilator had warned them twice.",
+          "options": [
+            "submit",
+            "submitted",
+            "had submitted",
+            "were submitted"
+          ],
+          "answer": 1,
+          "explanation": "The action following 'after + past perfect' takes the simple past tense."
+        },
+        {
+          "q": "The jury ______ divided in their opinions regarding the defendant's guilt.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "has been"
+          ],
+          "answer": 1,
+          "explanation": "A collective noun takes a plural verb when its members act individually or hold differing views."
+        },
+        {
+          "q": "In his youth, my grandfather ______ wake up at dawn and swim across the river.",
+          "options": [
+            "would",
+            "should",
+            "might",
+            "ought to"
+          ],
+          "answer": 0,
+          "explanation": "'Would' is used to express past habitual actions."
+        },
+        {
+          "q": "Not only the laboratory assistants but also the professor ______ baffled by the result.",
+          "options": [
+            "were",
+            "was",
+            "are",
+            "have been"
+          ],
+          "answer": 1,
+          "explanation": "In 'not only... but also', the verb agrees with the subject closest to it ('the professor')."
+        },
+        {
+          "q": "The physics teacher stated that light ______ faster than sound in a vacuum.",
+          "options": [
+            "travelled",
+            "travels",
+            "had travelled",
+            "was travelling"
+          ],
+          "answer": 1,
+          "explanation": "Universal truths and scientific facts remain in the simple present tense even in indirect speech."
+        },
+        {
+          "q": "How ______ you trespass on private property without prior permission?",
+          "options": [
+            "dare",
+            "need",
+            "should",
+            "will"
+          ],
+          "answer": 0,
+          "explanation": "The semi-modal 'dare' is used in interrogative sentences to express indignation or challenge."
+        },
+        {
+          "q": "Bread and butter ______ the staple diet of the workers in that region.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have been"
+          ],
+          "answer": 1,
+          "explanation": "Two nouns expressing a single composite idea or item take a singular verb."
+        },
+        {
+          "q": "Identify the grammatically correct sentence showing an action continuing from the past to the present.",
+          "options": [
+            "I am preparing for this entrance exam since last year.",
+            "I was preparing for this entrance exam since last year.",
+            "I have been preparing for this entrance exam since last year.",
+            "I had prepared for this entrance exam since last year."
+          ],
+          "answer": 2,
+          "explanation": "Present perfect continuous ('have been preparing') correctly expresses an action started in the past and still ongoing."
         }
       ]
     }
