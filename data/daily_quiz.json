@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-12",
-  "display_date": "12 Dec 2026 (Saturday)",
-  "subject": "English",
-  "chapter": "Grammar: Tenses, Modals & Subject-Verb Concord",
+  "date": "2026-12-13",
+  "display_date": "13 Dec 2026 (Sunday)",
+  "subject": "Physics",
+  "chapter": "Ch 10: The Human Eye and the Colourful World",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord — Core Concepts",
+      "topic": "Ch 10: The Human Eye and the Colourful World — Core Concepts",
       "questions": [
         {
-          "q": "The Sun _____ in the east and sets in the west.",
+          "q": "What is the near point of distinct vision for a young adult with normal vision?",
           "options": [
-            "rises",
-            "rose",
-            "is rising",
-            "has risen"
-          ],
-          "answer": 0,
-          "explanation": "Universal truths and general facts are always expressed using the Simple Present Tense."
-        },
-        {
-          "q": "She _____ television when the doorbell suddenly rang.",
-          "options": [
-            "watched",
-            "was watching",
-            "is watching",
-            "has watched"
-          ],
-          "answer": 1,
-          "explanation": "Past Continuous Tense is used for an ongoing action interrupted by another past action."
-        },
-        {
-          "q": "By this time next year, they _____ their degree course.",
-          "options": [
-            "will complete",
-            "will be completing",
-            "will have completed",
-            "have completed"
+            "25 m",
+            "2.5 cm",
+            "25 cm",
+            "Infinity"
           ],
           "answer": 2,
-          "explanation": "Future Perfect Tense indicates an action that will be completed by a certain future time."
+          "explanation": "The minimum distance at which objects can be seen most distinctly without strain is 25 cm."
         },
         {
-          "q": "He told me that the train _____ before he reached the station.",
+          "q": "What is the far point for a normal human eye?",
           "options": [
-            "left",
-            "has left",
-            "had left",
-            "was leaving"
+            "25 cm",
+            "100 m",
+            "1 km",
+            "Infinity"
+          ],
+          "answer": 3,
+          "explanation": "The farthest point up to which the eye can see objects clearly is infinity."
+        },
+        {
+          "q": "Which part of the human eye controls the size of the pupil?",
+          "options": [
+            "Cornea",
+            "Iris",
+            "Retina",
+            "Ciliary muscles"
+          ],
+          "answer": 1,
+          "explanation": "The iris is a dark muscular diaphragm that controls the size of the pupil."
+        },
+        {
+          "q": "The image of an object is formed on which part of the human eye?",
+          "options": [
+            "Cornea",
+            "Pupil",
+            "Retina",
+            "Iris"
           ],
           "answer": 2,
-          "explanation": "Past Perfect Tense is used for the earlier of two completed past actions."
+          "explanation": "The retina is a delicate membrane acting as a screen where light-sensitive cells form the image."
         },
         {
-          "q": "Identify the tense: 'We have been waiting for the bus since 8 AM.'",
+          "q": "What is the nature of the image formed on the retina of the human eye?",
           "options": [
-            "Present Continuous",
-            "Present Perfect",
-            "Present Perfect Continuous",
-            "Past Perfect Continuous"
+            "Virtual and erect",
+            "Real and inverted",
+            "Virtual and inverted",
+            "Real and erect"
+          ],
+          "answer": 1,
+          "explanation": "The eye lens forms an inverted, real image of the object on the retina."
+        },
+        {
+          "q": "The focal length of the eye lens is adjusted by the action of which of the following?",
+          "options": [
+            "Pupil",
+            "Ciliary muscles",
+            "Optic nerve",
+            "Iris"
+          ],
+          "answer": 1,
+          "explanation": "Ciliary muscles modify the curvature of the eye lens, thereby changing its focal length."
+        },
+        {
+          "q": "A person cannot see distant objects distinctly but can see nearby objects clearly. Which defect of vision do they have?",
+          "options": [
+            "Hypermetropia",
+            "Presbyopia",
+            "Myopia",
+            "Cataract"
           ],
           "answer": 2,
-          "explanation": "The structure 'has/have been + verb-ing' denotes the Present Perfect Continuous Tense."
+          "explanation": "Myopia, or near-sightedness, allows clear vision of near objects while distant objects appear blurred."
         },
         {
-          "q": "If you study hard, you _____ clear the examination.",
+          "q": "Which type of lens is used to correct myopia (near-sightedness)?",
           "options": [
-            "will",
-            "would",
-            "would have",
-            "had"
-          ],
-          "answer": 0,
-          "explanation": "In a first conditional sentence, the condition takes Simple Present and the main clause takes Simple Future."
-        },
-        {
-          "q": "Look at the sky! Dark clouds are gathering; it _____ soon.",
-          "options": [
-            "rains",
-            "is going to rain",
-            "rained",
-            "has rained"
+            "Convex lens",
+            "Concave lens",
+            "Bifocal lens",
+            "Cylindrical lens"
           ],
           "answer": 1,
-          "explanation": "'Going to' is used to predict an imminent event based on present evidence."
+          "explanation": "A concave lens of suitable power diverges light rays to bring the image back onto the retina."
         },
         {
-          "q": "I _____ him personally for more than ten years.",
+          "q": "Hypermetropia is corrected using which type of lens?",
           "options": [
-            "know",
-            "knew",
-            "have known",
-            "am knowing"
+            "Concave lens",
+            "Convex lens",
+            "Bifocal lens",
+            "Plano-concave lens"
+          ],
+          "answer": 1,
+          "explanation": "A convex lens provides additional converging power required to focus images of nearby objects on the retina."
+        },
+        {
+          "q": "In a hypermetropic eye, where is the image of a nearby object formed?",
+          "options": [
+            "In front of the retina",
+            "On the cornea",
+            "Behind the retina",
+            "On the blind spot"
           ],
           "answer": 2,
-          "explanation": "Present Perfect Tense is used with stative verbs to express duration from past to present."
+          "explanation": "Due to insufficient converging power or a shortened eyeball, the image is focused behind the retina."
         },
         {
-          "q": "You look unwell; you _____ consult a physician immediately.",
+          "q": "The defect of vision arising due to the gradual weakening of ciliary muscles and diminishing flexibility of the eye lens with age is called:",
           "options": [
-            "may",
-            "should",
-            "might",
-            "can"
+            "Astigmatism",
+            "Presbyopia",
+            "Myopia",
+            "Cataract"
           ],
           "answer": 1,
-          "explanation": "'Should' is used to express advice or recommendation."
+          "explanation": "Presbyopia is old-age hypermetropia caused by the loss of accommodation power."
         },
         {
-          "q": "Drivers _____ stop when the traffic signal turns red.",
+          "q": "The condition where the crystalline lens of people at old age becomes milky and cloudy is known as:",
           "options": [
-            "must",
-            "can",
-            "may",
-            "could"
+            "Presbyopia",
+            "Glaucoma",
+            "Myopia",
+            "Cataract"
+          ],
+          "answer": 3,
+          "explanation": "Cataract causes partial or complete loss of vision due to the lens turning cloudy."
+        },
+        {
+          "q": "The splitting of white light into its component colours when passing through a prism is called:",
+          "options": [
+            "Refraction",
+            "Reflection",
+            "Dispersion",
+            "Scattering"
+          ],
+          "answer": 2,
+          "explanation": "Dispersion is the phenomenon of splitting white light into its constituent band of colors."
+        },
+        {
+          "q": "Which colour of visible light deviates the least when passing through a triangular glass prism?",
+          "options": [
+            "Violet",
+            "Blue",
+            "Green",
+            "Red"
+          ],
+          "answer": 3,
+          "explanation": "Red light has the longest wavelength and bends (deviates) the least through a prism."
+        },
+        {
+          "q": "Which colour of visible light deviates the most when passing through a triangular glass prism?",
+          "options": [
+            "Violet",
+            "Indigo",
+            "Yellow",
+            "Red"
           ],
           "answer": 0,
-          "explanation": "'Must' expresses strict obligation or legal necessity."
+          "explanation": "Violet light has the shortest wavelength among visible colors and refracts the most."
         },
         {
-          "q": "_____ I come in, Sir?",
+          "q": "Who was the first scientist to use a glass prism to obtain the spectrum of sunlight?",
           "options": [
-            "May",
-            "Can",
-            "Will",
-            "Should"
-          ],
-          "answer": 0,
-          "explanation": "'May' is used for asking formal and polite permission."
-        },
-        {
-          "q": "When he was in school, he _____ swim across the entire river.",
-          "options": [
-            "can",
-            "could",
-            "might",
-            "should"
+            "Albert Einstein",
+            "Isaac Newton",
+            "Galileo Galilei",
+            "Christian Huygens"
           ],
           "answer": 1,
-          "explanation": "'Could' is used to express general physical ability in the past."
+          "explanation": "Sir Isaac Newton used a glass prism to discover that sunlight is composed of seven colors."
         },
         {
-          "q": "Citizens _____ respect the constitution and national symbols.",
+          "q": "A rainbow is a natural spectrum formed in the sky primarily due to which phenomenon by tiny water droplets?",
           "options": [
-            "ought to",
-            "may",
-            "could",
-            "might"
+            "Refraction, dispersion, and internal reflection",
+            "Only total internal reflection",
+            "Only scattering of light",
+            "Diffraction and interference"
           ],
           "answer": 0,
-          "explanation": "'Ought to' indicates moral duty and social obligation."
+          "explanation": "Water droplets refract and disperse incident sunlight, internally reflect it, and finally refract it as it exits."
         },
         {
-          "q": "Take an umbrella with you; it _____ rain later this evening.",
+          "q": "The twinkling of stars at night is caused by:",
           "options": [
-            "must",
-            "might",
-            "shall",
-            "ought"
+            "Internal reflection of starlight",
+            "Atmospheric refraction of starlight",
+            "Scattering of starlight",
+            "Fluctuation in star luminosity"
           ],
           "answer": 1,
-          "explanation": "'Might' denotes a weak or remote possibility."
+          "explanation": "Continuous changing of atmospheric refractive index causes the apparent position and brightness of a star to fluctuate."
         },
         {
-          "q": "You _____ not worry about dinner; I have already prepared it.",
+          "q": "Planets do not twinkle because:",
           "options": [
-            "need",
-            "must",
-            "dare",
-            "can"
+            "They are self-luminous",
+            "They are too far away",
+            "They act as extended sources of light",
+            "Their light is absorbed by the atmosphere"
           ],
-          "answer": 0,
-          "explanation": "'Need not' indicates the absence of obligation or necessity."
+          "answer": 2,
+          "explanation": "Being closer to Earth, planets act as collections of many point sources, which averages out the twinkling effect to zero."
         },
         {
-          "q": "_____ you please pass the water pitcher?",
+          "q": "Due to atmospheric refraction, the Sun is visible to us about how many minutes before actual sunrise?",
           "options": [
-            "Would",
-            "Shall",
-            "Must",
-            "Ought"
-          ],
-          "answer": 0,
-          "explanation": "'Would' is commonly used to make polite requests."
-        },
-        {
-          "q": "Neither the teacher nor the students _____ present in the laboratory.",
-          "options": [
-            "was",
-            "were",
-            "is",
-            "has been"
+            "1 minute",
+            "2 minutes",
+            "4 minutes",
+            "8 minutes"
           ],
           "answer": 1,
-          "explanation": "When subjects are joined by 'neither...nor', the verb agrees with the nearer subject ('students')."
+          "explanation": "Atmospheric refraction causes the Sun to appear about 2 minutes before the actual sunrise."
         },
         {
-          "q": "Bread and butter _____ considered a wholesome breakfast.",
+          "q": "The clear sky appears blue because:",
           "options": [
-            "is",
-            "are",
-            "were",
-            "have been"
-          ],
-          "answer": 0,
-          "explanation": "Compound nouns that express a single combined concept take a singular verb."
-        },
-        {
-          "q": "Either of the two available routes _____ to the town square.",
-          "options": [
-            "lead",
-            "leads",
-            "are leading",
-            "have led"
+            "Blue light is absorbed by the atmosphere",
+            "Blue light is scattered more than red light",
+            "Red light is scattered more than blue light",
+            "Ultraviolet light is absorbed"
           ],
           "answer": 1,
-          "explanation": "The distributive pronoun 'Either' is grammatically singular and takes a singular verb."
+          "explanation": "Fine atmospheric particles have sizes smaller than the wavelength of visible light and scatter shorter blue wavelengths more effectively."
         },
         {
-          "q": "The captain, along with his entire crew, _____ rescued safely.",
+          "q": "Why are danger signal lights always red in colour?",
           "options": [
-            "was",
-            "were",
-            "are",
-            "have been"
-          ],
-          "answer": 0,
-          "explanation": "Parenthetical expressions like 'along with' do not alter the number of the true subject ('captain')."
-        },
-        {
-          "q": "Ten kilometers _____ a long distance to cover on foot.",
-          "options": [
-            "is",
-            "are",
-            "were",
-            "have been"
-          ],
-          "answer": 0,
-          "explanation": "Specific units of distance, time, and money are treated as singular quantities."
-        },
-        {
-          "q": "Each boy and each girl _____ given a certificate of participation.",
-          "options": [
-            "was",
-            "were",
-            "are",
-            "have been"
-          ],
-          "answer": 0,
-          "explanation": "Nouns qualified by 'each' or 'every' always require a singular verb."
-        },
-        {
-          "q": "The jury _____ divided in their verdict.",
-          "options": [
-            "was",
-            "were",
-            "is",
-            "has been"
+            "Red is scattered the most by fog or smoke",
+            "Red is scattered the least by fog or smoke",
+            "Red has the highest frequency",
+            "Red light moves the fastest in air"
           ],
           "answer": 1,
-          "explanation": "A collective noun takes a plural verb when its members act individually or hold differing views."
+          "explanation": "Red has the longest wavelength and is scattered least by smoke or fog, making it visible from the greatest distance."
         },
         {
-          "q": "A bouquet of fresh flowers _____ kept on the principal's desk.",
+          "q": "The phenomenon of scattering of light by colloidal particles is called:",
           "options": [
-            "was",
-            "were",
-            "are",
-            "have been"
+            "Raman effect",
+            "Tyndall effect",
+            "Doppler effect",
+            "Photoelectric effect"
           ],
-          "answer": 0,
-          "explanation": "The verb agrees with the singular head noun 'bouquet', not the plural noun in the prepositional phrase."
+          "answer": 1,
+          "explanation": "The scattering of light that makes the path of a beam visible in a colloidal solution is known as the Tyndall effect."
         },
         {
-          "q": "Mathematics _____ considered a challenging subject by many students.",
+          "q": "To an astronaut in outer space, the sky appears:",
           "options": [
-            "is",
-            "are",
-            "were",
-            "have been"
+            "Blue",
+            "White",
+            "Dark or black",
+            "Red"
           ],
-          "answer": 0,
-          "explanation": "Names of academic disciplines ending in '-s' are singular in meaning and take a singular verb."
+          "answer": 2,
+          "explanation": "In space, there is no atmosphere to scatter sunlight, so the sky appears completely dark."
+        },
+        {
+          "q": "In a triangular glass prism, the angle between its two lateral refracting faces is called the:",
+          "options": [
+            "Angle of deviation",
+            "Angle of incidence",
+            "Angle of emergence",
+            "Angle of the prism"
+          ],
+          "answer": 3,
+          "explanation": "The angle between two lateral refracting faces of a prism is known as the angle of the prism."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord — Board Level",
+      "topic": "Ch 10: The Human Eye and the Colourful World — Board Level",
       "questions": [
         {
-          "q": "Choose the correct option: 'One of the candidates who ______ interviewed yesterday has been selected.'",
+          "q": "A person cannot see objects distinctly beyond 1.2 m. What is the power of the corrective lens required to restore normal distant vision?",
           "options": [
-            "was",
-            "were",
-            "is",
-            "has been"
+            "+0.83 D",
+            "-0.83 D",
+            "+1.2 D",
+            "-1.2 D"
           ],
           "answer": 1,
-          "explanation": "The relative pronoun 'who' refers to the plural antecedent 'candidates', requiring the plural verb 'were'."
+          "explanation": "For distant vision, u = -infinity, v = -1.2 m, so f = -1.2 m and P = 1/(-1.2) = -0.83 D."
         },
         {
-          "q": "By the end of this year, she ______ at this research institute for a full decade.",
+          "q": "The near point of a hypermetropic eye is 1 m. What is the power of the lens required to read a book clearly at 25 cm?",
           "options": [
-            "will work",
-            "will have been working",
-            "is working",
-            "has worked"
-          ],
-          "answer": 1,
-          "explanation": "Future perfect continuous tense is used for an action that will continue up to a specific future point."
-        },
-        {
-          "q": "Look at the damp ground and puddles; it ______ heavily last night.",
-          "options": [
-            "must have rained",
-            "should rain",
-            "ought to rain",
-            "can rain"
+            "+3.0 D",
+            "-3.0 D",
+            "+4.0 D",
+            "-2.5 D"
           ],
           "answer": 0,
-          "explanation": "'Must have + past participle' expresses a logical deduction about a past event based on clear evidence."
+          "explanation": "Using 1/f = 1/v - 1/u = -1/100 - (-1/25) = 3/100 cm^-1, f = 1/3 m, so P = +3.0 D."
         },
         {
-          "q": "Fill in the blank: 'The number of applicants registering for the seminar ______ unprecedented.'",
+          "q": "When the ciliary muscles relax completely, the eye lens:",
           "options": [
-            "are",
-            "is",
-            "were",
-            "have been"
+            "Becomes thicker and focal length decreases",
+            "Becomes thinner and focal length increases",
+            "Becomes thicker and focal length increases",
+            "Remains unchanged in curvature"
           ],
           "answer": 1,
-          "explanation": "'The number of' always takes a singular verb, unlike 'a number of' which takes a plural verb."
+          "explanation": "Relaxation of ciliary muscles makes the eye lens thin, thereby increasing its focal length."
         },
         {
-          "q": "I ______ any update from the manager since he departed for the regional headquarters.",
+          "q": "Which color of white light undergoes the maximum deviation when passing through a triangular glass prism?",
           "options": [
-            "did not receive",
-            "have not received",
-            "had not received",
-            "was not receiving"
-          ],
-          "answer": 1,
-          "explanation": "Present perfect tense is used with 'since' to denote an action from the past continuing up to the present."
-        },
-        {
-          "q": "The captain, along with all the crew members, ______ awarded a medal for bravery.",
-          "options": [
-            "were",
-            "was",
-            "are",
-            "have been"
-          ],
-          "answer": 1,
-          "explanation": "When subjects are joined by 'along with', the verb agrees with the primary subject ('The captain')."
-        },
-        {
-          "q": "You ______ submit the hard copy today because the portal is open till midnight.",
-          "options": [
-            "mustn't",
-            "needn't",
-            "shouldn't",
-            "can't"
-          ],
-          "answer": 1,
-          "explanation": "'Needn't' expresses an absence of obligation or necessity."
-        },
-        {
-          "q": "Ten thousand rupees ______ too exorbitant an amount for this second-hand smartphone.",
-          "options": [
-            "are",
-            "were",
-            "is",
-            "have been"
+            "Red",
+            "Yellow",
+            "Violet",
+            "Green"
           ],
           "answer": 2,
-          "explanation": "Specific sums of money regarded as a single total take a singular verb."
+          "explanation": "Violet light has the shortest wavelength and lowest speed in glass, leading to the greatest deviation."
         },
         {
-          "q": "By the time the rescue team reached the valley, the climbers ______ the summit.",
+          "q": "In Newton's double-prism experiment, white light was reconstituted because the second prism was:",
           "options": [
-            "reached",
-            "had reached",
-            "have reached",
-            "were reaching"
-          ],
-          "answer": 1,
-          "explanation": "Past perfect is used for the earlier of two completed past actions."
-        },
-        {
-          "q": "______ you mind lowering your voice while the conference is in session?",
-          "options": [
-            "Could",
-            "Should",
-            "Would",
-            "May"
-          ],
-          "answer": 2,
-          "explanation": "'Would you mind' is the standard polite modal construction for making requests."
-        },
-        {
-          "q": "Neither the headmaster nor the assistant teachers ______ present in the auditorium.",
-          "options": [
-            "was",
-            "were",
-            "is",
-            "has been"
-          ],
-          "answer": 1,
-          "explanation": "With 'neither... nor', the verb agrees with the subject closest to it ('assistant teachers')."
-        },
-        {
-          "q": "Currently, the witness ______ why the accused reacted so violently.",
-          "options": [
-            "is not understanding",
-            "does not understand",
-            "has not understood",
-            "was not understanding"
-          ],
-          "answer": 1,
-          "explanation": "'Understand' is a stative verb and is typically used in the simple present, not continuous forms."
-        },
-        {
-          "q": "He just finished a three-course meal; he ______ be starving again so soon!",
-          "options": [
-            "couldn't",
-            "can't",
-            "mustn't",
-            "wouldn't"
-          ],
-          "answer": 1,
-          "explanation": "'Can't' is used for strong negative deduction when something is logically impossible."
-        },
-        {
-          "q": "Each of the finalists ______ given three minutes to summarize their research.",
-          "options": [
-            "were",
-            "are",
-            "was",
-            "have been"
-          ],
-          "answer": 2,
-          "explanation": "The distributive pronoun 'each' takes a singular verb."
-        },
-        {
-          "q": "If the organizers had sent the itinerary earlier, we ______ our flights accordingly.",
-          "options": [
-            "would book",
-            "would have booked",
-            "will book",
-            "had booked"
-          ],
-          "answer": 1,
-          "explanation": "Third conditional structures require 'had + V3' in the if-clause and 'would have + V3' in the main clause."
-        },
-        {
-          "q": "Two-thirds of the historic monument ______ damaged by the acid rain.",
-          "options": [
-            "were",
-            "was",
-            "are",
-            "have been"
-          ],
-          "answer": 1,
-          "explanation": "Fractions take a singular verb when referring to an uncountable noun or a single entity."
-        },
-        {
-          "q": "All citizens ______ preserve public property and abjure violence, as stated in the constitution.",
-          "options": [
-            "ought to",
-            "might",
-            "used to",
-            "would"
+            "Placed in an inverted position relative to the first",
+            "Made of a different material with higher refractive index",
+            "Rotated by 90 degrees relative to the first",
+            "Placed with twice the refracting angle"
           ],
           "answer": 0,
-          "explanation": "'Ought to' expresses moral duty and constitutional or ethical obligations."
+          "explanation": "An inverted identical prism reverses the angular dispersion produced by the first prism."
         },
         {
-          "q": "The students ______ their test papers after the invigilator had warned them twice.",
+          "q": "The apparent shift in the position of the Sun at sunrise causes the day to be lengthened by approximately:",
           "options": [
-            "submit",
-            "submitted",
-            "had submitted",
-            "were submitted"
-          ],
-          "answer": 1,
-          "explanation": "The action following 'after + past perfect' takes the simple past tense."
-        },
-        {
-          "q": "The jury ______ divided in their opinions regarding the defendant's guilt.",
-          "options": [
-            "was",
-            "were",
-            "is",
-            "has been"
-          ],
-          "answer": 1,
-          "explanation": "A collective noun takes a plural verb when its members act individually or hold differing views."
-        },
-        {
-          "q": "In his youth, my grandfather ______ wake up at dawn and swim across the river.",
-          "options": [
-            "would",
-            "should",
-            "might",
-            "ought to"
-          ],
-          "answer": 0,
-          "explanation": "'Would' is used to express past habitual actions."
-        },
-        {
-          "q": "Not only the laboratory assistants but also the professor ______ baffled by the result.",
-          "options": [
-            "were",
-            "was",
-            "are",
-            "have been"
-          ],
-          "answer": 1,
-          "explanation": "In 'not only... but also', the verb agrees with the subject closest to it ('the professor')."
-        },
-        {
-          "q": "The physics teacher stated that light ______ faster than sound in a vacuum.",
-          "options": [
-            "travelled",
-            "travels",
-            "had travelled",
-            "was travelling"
-          ],
-          "answer": 1,
-          "explanation": "Universal truths and scientific facts remain in the simple present tense even in indirect speech."
-        },
-        {
-          "q": "How ______ you trespass on private property without prior permission?",
-          "options": [
-            "dare",
-            "need",
-            "should",
-            "will"
-          ],
-          "answer": 0,
-          "explanation": "The semi-modal 'dare' is used in interrogative sentences to express indignation or challenge."
-        },
-        {
-          "q": "Bread and butter ______ the staple diet of the workers in that region.",
-          "options": [
-            "are",
-            "is",
-            "were",
-            "have been"
-          ],
-          "answer": 1,
-          "explanation": "Two nouns expressing a single composite idea or item take a singular verb."
-        },
-        {
-          "q": "Identify the grammatically correct sentence showing an action continuing from the past to the present.",
-          "options": [
-            "I am preparing for this entrance exam since last year.",
-            "I was preparing for this entrance exam since last year.",
-            "I have been preparing for this entrance exam since last year.",
-            "I had prepared for this entrance exam since last year."
+            "1 minute",
+            "2 minutes",
+            "4 minutes",
+            "8 minutes"
           ],
           "answer": 2,
-          "explanation": "Present perfect continuous ('have been preparing') correctly expresses an action started in the past and still ongoing."
+          "explanation": "Advanced sunrise (2 min) and delayed sunset (2 min) together lengthen the day by about 4 minutes."
+        },
+        {
+          "q": "Planets do not twinkle because they:",
+          "options": [
+            "Are too far away from the Earth",
+            "Act as point-sized sources of light",
+            "Act as extended sources consisting of multiple point sources",
+            "Emit light of only a single wavelength"
+          ],
+          "answer": 2,
+          "explanation": "The total variation in light intensity entering the eye from an extended source averages out to zero."
+        },
+        {
+          "q": "A person uses a corrective lens of power -4.5 D for distant vision. What is the focal length of this lens?",
+          "options": [
+            "-22.2 cm",
+            "+22.2 cm",
+            "-45.0 cm",
+            "-4.5 cm"
+          ],
+          "answer": 0,
+          "explanation": "f = 1/P = 1/(-4.5 D) = -0.222 m = -22.2 cm."
+        },
+        {
+          "q": "According to Rayleigh scattering, the intensity of scattered light (I) varies with wavelength (λ) as:",
+          "options": [
+            "I ∝ λ^2",
+            "I ∝ 1/λ^2",
+            "I ∝ λ^4",
+            "I ∝ 1/λ^4"
+          ],
+          "answer": 3,
+          "explanation": "Rayleigh's law states that scattering intensity is inversely proportional to the fourth power of wavelength."
+        },
+        {
+          "q": "Red light is universally chosen for danger signal lights because it:",
+          "options": [
+            "Has the highest frequency in the visible spectrum",
+            "Is scattered the least by smoke and fog",
+            "Is scattered the most by fine dust particles",
+            "Moves fastest in vacuum compared to other colors"
+          ],
+          "answer": 1,
+          "explanation": "Having the longest wavelength among visible colors, red light scatters the least and remains visible at large distances."
+        },
+        {
+          "q": "The primary rainbow is formed by which combination of optical phenomena in water droplets?",
+          "options": [
+            "Reflection and absorption only",
+            "Refraction, dispersion, and internal reflection",
+            "Diffraction, total internal reflection, and scattering",
+            "Refraction and total internal reflection only"
+          ],
+          "answer": 1,
+          "explanation": "Raindrops refract, disperse, internally reflect, and again refract sunlight to produce a rainbow."
+        },
+        {
+          "q": "To an astronaut in space or on the Moon during the daytime, the sky appears black because:",
+          "options": [
+            "Sunlight cannot reach outer space",
+            "There is no atmosphere to scatter sunlight",
+            "The lunar surface absorbs all wavelengths",
+            "The human eye cannot adapt to space conditions"
+          ],
+          "answer": 1,
+          "explanation": "Without an atmosphere, no scattering of light occurs, making the sky appear dark."
+        },
+        {
+          "q": "The angle between the incident ray produced forward and the emergent ray produced backward in a prism is the:",
+          "options": [
+            "Angle of incidence",
+            "Angle of refraction",
+            "Angle of deviation",
+            "Angle of emergence"
+          ],
+          "answer": 2,
+          "explanation": "The angle between the extended incident ray and emergent ray is called the angle of deviation."
+        },
+        {
+          "q": "Presbyopia is primarily caused by:",
+          "options": [
+            "Elongation of the eyeball",
+            "Gradual weakening of ciliary muscles and hardening of the lens",
+            "Excessive curvature of the cornea",
+            "Defective cone cells in the retina"
+          ],
+          "answer": 1,
+          "explanation": "Presbyopia arises due to the aging of ciliary muscles and decreased flexibility of the crystalline lens."
+        },
+        {
+          "q": "A student cannot see clearly beyond 2.0 m. What type of corrective lens and power does he need?",
+          "options": [
+            "Convex lens, +0.5 D",
+            "Concave lens, -0.5 D",
+            "Convex lens, +2.0 D",
+            "Concave lens, -2.0 D"
+          ],
+          "answer": 1,
+          "explanation": "Myopia requires a concave lens with f = -2.0 m, giving P = 1/(-2.0) = -0.5 D."
+        },
+        {
+          "q": "Due to atmospheric refraction, the apparent position of a star appears:",
+          "options": [
+            "Slightly lower than its actual position",
+            "Slightly higher than its actual position",
+            "At the exact geometric position",
+            "To shift continuously left and right only"
+          ],
+          "answer": 1,
+          "explanation": "Atmospheric density increases downward, bending starlight toward the normal and making it appear higher."
+        },
+        {
+          "q": "The Tyndall effect will NOT be observed in which of the following mixtures?",
+          "options": [
+            "Milk in water",
+            "Colloidal sulfur solution",
+            "Copper sulphate solution",
+            "Smoke-filled room"
+          ],
+          "answer": 2,
+          "explanation": "Copper sulphate forms a true solution whose particle sizes are too small to scatter visible light."
+        },
+        {
+          "q": "A hypermetropic person has a near point of 75 cm. What is the focal length of the corrective lens for reading at 25 cm?",
+          "options": [
+            "+37.5 cm",
+            "-37.5 cm",
+            "+50.0 cm",
+            "-50.0 cm"
+          ],
+          "answer": 0,
+          "explanation": "1/f = 1/(-75) - 1/(-25) = (-1 + 3)/75 = 2/75 cm^-1, so f = +37.5 cm."
+        },
+        {
+          "q": "When looking at an object placed at the least distance of distinct vision (25 cm), the ciliary muscles:",
+          "options": [
+            "Relax, making the lens flatter",
+            "Contract, making the lens more rounded",
+            "Relax, increasing the focal length",
+            "Contract, decreasing the curvature"
+          ],
+          "answer": 1,
+          "explanation": "Ciliary muscles contract to increase curvature (more rounded lens), decreasing focal length for near vision."
+        },
+        {
+          "q": "The apparent flattening of the Sun's disc at sunrise and sunset is a consequence of:",
+          "options": [
+            "Total internal reflection",
+            "Atmospheric refraction",
+            "Tyndall scattering",
+            "Dispersion of light"
+          ],
+          "answer": 1,
+          "explanation": "Unequal atmospheric refraction across the upper and lower edges of the Sun causes vertical compression."
+        },
+        {
+          "q": "Different colors of white light separate upon passing through a glass prism because:",
+          "options": [
+            "Glass has the same refractive index for all colors",
+            "Each color travels with a different speed in glass",
+            "Total internal reflection occurs at the first face",
+            "Light intensities change unevenly inside glass"
+          ],
+          "answer": 1,
+          "explanation": "Refractive index varies inversely with speed; different speeds cause different angles of refraction."
+        },
+        {
+          "q": "A person uses spectacles of power -2.5 D to view distant objects clearly. What is their far point without spectacles?",
+          "options": [
+            "25 cm",
+            "40 cm",
+            "50 cm",
+            "250 cm"
+          ],
+          "answer": 1,
+          "explanation": "f = 1/P = 1/(-2.5) = -0.4 m = -40 cm. For a myopic eye, the magnitude of f equals the far point distance."
+        },
+        {
+          "q": "During the formation of a primary rainbow, a ray of light entering a spherical raindrop undergoes:",
+          "options": [
+            "Two refractions and one internal reflection",
+            "One refraction and two internal reflections",
+            "Two refractions and two internal reflections",
+            "One refraction and one total internal reflection"
+          ],
+          "answer": 0,
+          "explanation": "A primary rainbow involves refraction into the drop, one internal reflection, and refraction out."
+        },
+        {
+          "q": "When entering a dark room from bright sunlight, the eye takes time to see clearly because the:",
+          "options": [
+            "Pupil takes time to constrict",
+            "Iris takes time to expand the pupil",
+            "Ciliary muscles immediately relax",
+            "Retina detaches temporarily"
+          ],
+          "answer": 1,
+          "explanation": "The pupil, which contracted in bright light, requires time to dilate via iris muscle movement in the dark."
+        },
+        {
+          "q": "Extremely fine suspended particles in the upper atmosphere predominantly scatter:",
+          "options": [
+            "Red light",
+            "Yellow light",
+            "Blue light",
+            "All wavelengths equally"
+          ],
+          "answer": 2,
+          "explanation": "Fine particles whose sizes are smaller than the wavelength of light scatter shorter wavelengths (blue) most effectively."
         }
       ]
     }
