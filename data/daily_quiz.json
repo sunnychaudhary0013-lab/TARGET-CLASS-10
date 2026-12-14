@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-13",
-  "display_date": "13 Dec 2026 (Sunday)",
-  "subject": "Physics",
-  "chapter": "Ch 10: The Human Eye and the Colourful World",
+  "date": "2026-12-14",
+  "display_date": "14 Dec 2026 (Monday)",
+  "subject": "SST (Geography)",
+  "chapter": "Ch 1: Resources and Development",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 10: The Human Eye and the Colourful World — Core Concepts",
+      "topic": "Ch 1: Resources and Development — Core Concepts",
       "questions": [
         {
-          "q": "What is the near point of distinct vision for a young adult with normal vision?",
+          "q": "Which of the following is NOT an essential criterion for transforming things into resources?",
           "options": [
-            "25 m",
-            "2.5 cm",
-            "25 cm",
-            "Infinity"
-          ],
-          "answer": 2,
-          "explanation": "The minimum distance at which objects can be seen most distinctly without strain is 25 cm."
-        },
-        {
-          "q": "What is the far point for a normal human eye?",
-          "options": [
-            "25 cm",
-            "100 m",
-            "1 km",
-            "Infinity"
+            "Technologically accessible",
+            "Economically feasible",
+            "Culturally acceptable",
+            "Politically declared"
           ],
           "answer": 3,
-          "explanation": "The farthest point up to which the eye can see objects clearly is infinity."
+          "explanation": "According to NCERT, resources must be technologically accessible, economically feasible, and culturally acceptable."
         },
         {
-          "q": "Which part of the human eye controls the size of the pupil?",
+          "q": "On the basis of origin, resources are classified into which two categories?",
           "options": [
-            "Cornea",
-            "Iris",
-            "Retina",
-            "Ciliary muscles"
-          ],
-          "answer": 1,
-          "explanation": "The iris is a dark muscular diaphragm that controls the size of the pupil."
-        },
-        {
-          "q": "The image of an object is formed on which part of the human eye?",
-          "options": [
-            "Cornea",
-            "Pupil",
-            "Retina",
-            "Iris"
-          ],
-          "answer": 2,
-          "explanation": "The retina is a delicate membrane acting as a screen where light-sensitive cells form the image."
-        },
-        {
-          "q": "What is the nature of the image formed on the retina of the human eye?",
-          "options": [
-            "Virtual and erect",
-            "Real and inverted",
-            "Virtual and inverted",
-            "Real and erect"
-          ],
-          "answer": 1,
-          "explanation": "The eye lens forms an inverted, real image of the object on the retina."
-        },
-        {
-          "q": "The focal length of the eye lens is adjusted by the action of which of the following?",
-          "options": [
-            "Pupil",
-            "Ciliary muscles",
-            "Optic nerve",
-            "Iris"
-          ],
-          "answer": 1,
-          "explanation": "Ciliary muscles modify the curvature of the eye lens, thereby changing its focal length."
-        },
-        {
-          "q": "A person cannot see distant objects distinctly but can see nearby objects clearly. Which defect of vision do they have?",
-          "options": [
-            "Hypermetropia",
-            "Presbyopia",
-            "Myopia",
-            "Cataract"
-          ],
-          "answer": 2,
-          "explanation": "Myopia, or near-sightedness, allows clear vision of near objects while distant objects appear blurred."
-        },
-        {
-          "q": "Which type of lens is used to correct myopia (near-sightedness)?",
-          "options": [
-            "Convex lens",
-            "Concave lens",
-            "Bifocal lens",
-            "Cylindrical lens"
-          ],
-          "answer": 1,
-          "explanation": "A concave lens of suitable power diverges light rays to bring the image back onto the retina."
-        },
-        {
-          "q": "Hypermetropia is corrected using which type of lens?",
-          "options": [
-            "Concave lens",
-            "Convex lens",
-            "Bifocal lens",
-            "Plano-concave lens"
-          ],
-          "answer": 1,
-          "explanation": "A convex lens provides additional converging power required to focus images of nearby objects on the retina."
-        },
-        {
-          "q": "In a hypermetropic eye, where is the image of a nearby object formed?",
-          "options": [
-            "In front of the retina",
-            "On the cornea",
-            "Behind the retina",
-            "On the blind spot"
-          ],
-          "answer": 2,
-          "explanation": "Due to insufficient converging power or a shortened eyeball, the image is focused behind the retina."
-        },
-        {
-          "q": "The defect of vision arising due to the gradual weakening of ciliary muscles and diminishing flexibility of the eye lens with age is called:",
-          "options": [
-            "Astigmatism",
-            "Presbyopia",
-            "Myopia",
-            "Cataract"
-          ],
-          "answer": 1,
-          "explanation": "Presbyopia is old-age hypermetropia caused by the loss of accommodation power."
-        },
-        {
-          "q": "The condition where the crystalline lens of people at old age becomes milky and cloudy is known as:",
-          "options": [
-            "Presbyopia",
-            "Glaucoma",
-            "Myopia",
-            "Cataract"
-          ],
-          "answer": 3,
-          "explanation": "Cataract causes partial or complete loss of vision due to the lens turning cloudy."
-        },
-        {
-          "q": "The splitting of white light into its component colours when passing through a prism is called:",
-          "options": [
-            "Refraction",
-            "Reflection",
-            "Dispersion",
-            "Scattering"
-          ],
-          "answer": 2,
-          "explanation": "Dispersion is the phenomenon of splitting white light into its constituent band of colors."
-        },
-        {
-          "q": "Which colour of visible light deviates the least when passing through a triangular glass prism?",
-          "options": [
-            "Violet",
-            "Blue",
-            "Green",
-            "Red"
-          ],
-          "answer": 3,
-          "explanation": "Red light has the longest wavelength and bends (deviates) the least through a prism."
-        },
-        {
-          "q": "Which colour of visible light deviates the most when passing through a triangular glass prism?",
-          "options": [
-            "Violet",
-            "Indigo",
-            "Yellow",
-            "Red"
+            "Biotic and Abiotic",
+            "Renewable and Non-renewable",
+            "Individual and Community",
+            "Potential and Developed"
           ],
           "answer": 0,
-          "explanation": "Violet light has the shortest wavelength among visible colors and refracts the most."
+          "explanation": "Based on origin, resources are classified as biotic (living) and abiotic (non-living)."
         },
         {
-          "q": "Who was the first scientist to use a glass prism to obtain the spectrum of sunlight?",
+          "q": "Up to what distance from the coast do territorial waters of a nation extend?",
           "options": [
-            "Albert Einstein",
-            "Isaac Newton",
-            "Galileo Galilei",
-            "Christian Huygens"
+            "10 nautical miles",
+            "12 nautical miles",
+            "15 nautical miles",
+            "200 nautical miles"
           ],
           "answer": 1,
-          "explanation": "Sir Isaac Newton used a glass prism to discover that sunlight is composed of seven colors."
+          "explanation": "Oceanic area up to 12 nautical miles (22.2 km) from the coast is termed territorial water belonging to the nation."
         },
         {
-          "q": "A rainbow is a natural spectrum formed in the sky primarily due to which phenomenon by tiny water droplets?",
+          "q": "Oceanic resources beyond how many nautical miles of the Exclusive Economic Zone belong to open ocean?",
           "options": [
-            "Refraction, dispersion, and internal reflection",
-            "Only total internal reflection",
-            "Only scattering of light",
-            "Diffraction and interference"
+            "100 nautical miles",
+            "150 nautical miles",
+            "200 nautical miles",
+            "500 nautical miles"
+          ],
+          "answer": 2,
+          "explanation": "Oceanic resources beyond 200 nautical miles belong to the open ocean and are international resources."
+        },
+        {
+          "q": "Resources that are surveyed and their quality and quantity have been determined for utilization are called:",
+          "options": [
+            "Potential resources",
+            "Stock",
+            "Developed resources",
+            "Reserves"
+          ],
+          "answer": 2,
+          "explanation": "Developed resources are surveyed and their quality and quantity are determined for actual utilization."
+        },
+        {
+          "q": "Materials in the environment that have the potential to satisfy human needs, but human beings lack appropriate technology to access them, are termed as:",
+          "options": [
+            "Reserves",
+            "Stock",
+            "Developed resources",
+            "Potential resources"
+          ],
+          "answer": 1,
+          "explanation": "Stock refers to environmental materials needed by humans that cannot be accessed due to lack of technology."
+        },
+        {
+          "q": "Where was the first International Earth Summit held in June 1992?",
+          "options": [
+            "Geneva",
+            "New York",
+            "Rio de Janeiro",
+            "Johannesburg"
+          ],
+          "answer": 2,
+          "explanation": "The first International Earth Summit was convened in Rio de Janeiro, Brazil, in June 1992."
+        },
+        {
+          "q": "What was the main declaration signed at the Earth Summit 1992 to achieve global sustainable development?",
+          "options": [
+            "Kyoto Protocol",
+            "Agenda 21",
+            "Paris Agreement",
+            "Montreal Protocol"
+          ],
+          "answer": 1,
+          "explanation": "Agenda 21 was signed by world leaders in 1992 to combat environmental damage, poverty, and disease."
+        },
+        {
+          "q": "Which Indian region is relatively isolated from the rest of the country but has a very rich cultural heritage?",
+          "options": [
+            "Ladakh",
+            "Thar Desert",
+            "Sundarbans",
+            "Chota Nagpur"
           ],
           "answer": 0,
-          "explanation": "Water droplets refract and disperse incident sunlight, internally reflect it, and finally refract it as it exits."
+          "explanation": "The cold desert of Ladakh is isolated from the country and deficient in water, but has a rich cultural heritage."
         },
         {
-          "q": "The twinkling of stars at night is caused by:",
+          "q": "Who famously stated: 'There is enough for everybody’s need and not for anybody's greed'?",
           "options": [
-            "Internal reflection of starlight",
-            "Atmospheric refraction of starlight",
-            "Scattering of starlight",
-            "Fluctuation in star luminosity"
+            "Jawaharlal Nehru",
+            "Mahatma Gandhi",
+            "Subhas Chandra Bose",
+            "Rabindranath Tagore"
           ],
           "answer": 1,
-          "explanation": "Continuous changing of atmospheric refractive index causes the apparent position and brightness of a star to fluctuate."
+          "explanation": "Mahatma Gandhi placed the blame for resource depletion on human greed and modern exploitative technology."
         },
         {
-          "q": "Planets do not twinkle because:",
+          "q": "The concept of 'Sustainable Development' was formally introduced globally in 1987 by the:",
           "options": [
-            "They are self-luminous",
-            "They are too far away",
-            "They act as extended sources of light",
-            "Their light is absorbed by the atmosphere"
+            "Club of Rome",
+            "Brundtland Commission Report",
+            "Ramsar Convention",
+            "Kyoto Summit"
+          ],
+          "answer": 1,
+          "explanation": "The Brundtland Commission Report (1987) introduced the concept of sustainable development and conservation."
+        },
+        {
+          "q": "What is the total geographical area of India?",
+          "options": [
+            "3.28 million sq km",
+            "2.84 million sq km",
+            "4.12 million sq km",
+            "3.65 million sq km"
+          ],
+          "answer": 0,
+          "explanation": "India's total geographical area is 3.28 million square kilometres."
+        },
+        {
+          "q": "According to the National Forest Policy (1952), what percentage of geographical area is desired under forests?",
+          "options": [
+            "21%",
+            "27%",
+            "33%",
+            "40"
           ],
           "answer": 2,
-          "explanation": "Being closer to Earth, planets act as collections of many point sources, which averages out the twinkling effect to zero."
+          "explanation": "The National Forest Policy outlined 33% of the total area under forest cover to maintain ecological balance."
         },
         {
-          "q": "Due to atmospheric refraction, the Sun is visible to us about how many minutes before actual sunrise?",
+          "q": "Land left uncultivated for more than five agricultural years is categorized as:",
           "options": [
-            "1 minute",
-            "2 minutes",
-            "4 minutes",
-            "8 minutes"
-          ],
-          "answer": 1,
-          "explanation": "Atmospheric refraction causes the Sun to appear about 2 minutes before the actual sunrise."
-        },
-        {
-          "q": "The clear sky appears blue because:",
-          "options": [
-            "Blue light is absorbed by the atmosphere",
-            "Blue light is scattered more than red light",
-            "Red light is scattered more than blue light",
-            "Ultraviolet light is absorbed"
-          ],
-          "answer": 1,
-          "explanation": "Fine atmospheric particles have sizes smaller than the wavelength of visible light and scatter shorter blue wavelengths more effectively."
-        },
-        {
-          "q": "Why are danger signal lights always red in colour?",
-          "options": [
-            "Red is scattered the most by fog or smoke",
-            "Red is scattered the least by fog or smoke",
-            "Red has the highest frequency",
-            "Red light moves the fastest in air"
-          ],
-          "answer": 1,
-          "explanation": "Red has the longest wavelength and is scattered least by smoke or fog, making it visible from the greatest distance."
-        },
-        {
-          "q": "The phenomenon of scattering of light by colloidal particles is called:",
-          "options": [
-            "Raman effect",
-            "Tyndall effect",
-            "Doppler effect",
-            "Photoelectric effect"
-          ],
-          "answer": 1,
-          "explanation": "The scattering of light that makes the path of a beam visible in a colloidal solution is known as the Tyndall effect."
-        },
-        {
-          "q": "To an astronaut in outer space, the sky appears:",
-          "options": [
-            "Blue",
-            "White",
-            "Dark or black",
-            "Red"
+            "Current fallow",
+            "Fallow other than current fallow",
+            "Culturable waste land",
+            "Barren land"
           ],
           "answer": 2,
-          "explanation": "In space, there is no atmosphere to scatter sunlight, so the sky appears completely dark."
+          "explanation": "Culturable waste land is land left uncultivated for more than five consecutive agricultural years."
         },
         {
-          "q": "In a triangular glass prism, the angle between its two lateral refracting faces is called the:",
+          "q": "Land left without cultivation for one or less than one agricultural year is termed as:",
           "options": [
-            "Angle of deviation",
-            "Angle of incidence",
-            "Angle of emergence",
-            "Angle of the prism"
+            "Current fallow",
+            "Culturable waste",
+            "Pasture land",
+            "Barren land"
           ],
-          "answer": 3,
-          "explanation": "The angle between two lateral refracting faces of a prism is known as the angle of the prism."
+          "answer": 0,
+          "explanation": "Current fallow is land that has been kept uncultivated for one or less than one agricultural year."
+        },
+        {
+          "q": "In states like Punjab, Haryana, and western Uttar Pradesh, what is the major cause of land degradation?",
+          "options": [
+            "Deforestation",
+            "Overgrazing",
+            "Over-irrigation",
+            "Mining activities"
+          ],
+          "answer": 2,
+          "explanation": "Over-irrigation leads to waterlogging, which increases salinity and alkalinity in these northern plains."
+        },
+        {
+          "q": "In which group of states is overgrazing one of the main reasons for land degradation?",
+          "options": [
+            "Gujarat, Rajasthan, and Madhya Pradesh",
+            "Punjab, Haryana, and Uttar Pradesh",
+            "Jharkhand, Odisha, and Chhattisgarh",
+            "Assam, Meghalaya, and Nagaland"
+          ],
+          "answer": 0,
+          "explanation": "In Gujarat, Rajasthan, Madhya Pradesh, and Maharashtra, overgrazing is a primary cause of land degradation."
+        },
+        {
+          "q": "Which is the most widely spread and important soil found across the northern plains of India?",
+          "options": [
+            "Black soil",
+            "Alluvial soil",
+            "Red soil",
+            "Laterite soil"
+          ],
+          "answer": 1,
+          "explanation": "Alluvial soil is the most widespread soil in India, covering the entire northern plains."
+        },
+        {
+          "q": "Old alluvial soil with a higher concentration of 'kankar' nodules is known as:",
+          "options": [
+            "Khadar",
+            "Bangar",
+            "Regur",
+            "Terai"
+          ],
+          "answer": 1,
+          "explanation": "Bangar is older alluvium with higher kankar nodules, whereas Khadar is newer and more fertile."
+        },
+        {
+          "q": "Black soil is typically found in which geological region of India?",
+          "options": [
+            "Indo-Gangetic Plain",
+            "Deccan Trap (Basalt) region",
+            "Himalayan region",
+            "Coastal plains"
+          ],
+          "answer": 1,
+          "explanation": "Black soil is characteristic of the Deccan trap region spread over the northwest Deccan plateau."
+        },
+        {
+          "q": "Which soil is also locally known as 'regur' soil and is ideal for cotton cultivation?",
+          "options": [
+            "Red soil",
+            "Laterite soil",
+            "Black soil",
+            "Arid soil"
+          ],
+          "answer": 2,
+          "explanation": "Black soil is also called regur soil and is commonly referred to as black cotton soil."
+        },
+        {
+          "q": "Why does red soil develop a reddish color?",
+          "options": [
+            "High humus content",
+            "Diffusion of iron in crystalline and metamorphic rocks",
+            "Presence of excessive calcium",
+            "High moisture retention"
+          ],
+          "answer": 1,
+          "explanation": "Red soil develops a reddish color due to the diffusion of iron in crystalline and metamorphic rocks."
+        },
+        {
+          "q": "Laterite soil develops in areas characterized by:",
+          "options": [
+            "Low temperature and heavy rainfall",
+            "High temperature and heavy rainfall",
+            "Low temperature and low rainfall",
+            "High temperature and low rainfall"
+          ],
+          "answer": 1,
+          "explanation": "Laterite soil develops under conditions of high temperature and heavy rainfall resulting in intense leaching."
+        },
+        {
+          "q": "When running water cuts through clayey soils creating deep channels, it is called:",
+          "options": [
+            "Sheet erosion",
+            "Gully erosion",
+            "Wind erosion",
+            "Strip erosion"
+          ],
+          "answer": 1,
+          "explanation": "Gully erosion occurs when running water cuts deep channels known as gullies through clayey soils."
+        },
+        {
+          "q": "Ploughing along contour lines to decelerate water flow down slopes is known as:",
+          "options": [
+            "Strip cropping",
+            "Contour ploughing",
+            "Terrace farming",
+            "Shelter belt planting"
+          ],
+          "answer": 1,
+          "explanation": "Contour ploughing involves ploughing along contour lines to slow down the flow of water down hill slopes."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 10: The Human Eye and the Colourful World — Board Level",
+      "topic": "Ch 1: Resources and Development — Board Level",
       "questions": [
         {
-          "q": "A person cannot see objects distinctly beyond 1.2 m. What is the power of the corrective lens required to restore normal distant vision?",
+          "q": "Under the United Nations Convention on the Law of the Sea, the territorial waters of a nation extend up to what distance from the baseline?",
           "options": [
-            "+0.83 D",
-            "-0.83 D",
-            "+1.2 D",
-            "-1.2 D"
-          ],
-          "answer": 1,
-          "explanation": "For distant vision, u = -infinity, v = -1.2 m, so f = -1.2 m and P = 1/(-1.2) = -0.83 D."
-        },
-        {
-          "q": "The near point of a hypermetropic eye is 1 m. What is the power of the lens required to read a book clearly at 25 cm?",
-          "options": [
-            "+3.0 D",
-            "-3.0 D",
-            "+4.0 D",
-            "-2.5 D"
+            "12 nautical miles",
+            "200 nautical miles",
+            "15 nautical miles",
+            "100 nautical miles"
           ],
           "answer": 0,
-          "explanation": "Using 1/f = 1/v - 1/u = -1/100 - (-1/25) = 3/100 cm^-1, f = 1/3 m, so P = +3.0 D."
+          "explanation": "Territorial water extends up to 12 nautical miles (about 22.2 km) from the coast into the ocean."
         },
         {
-          "q": "When the ciliary muscles relax completely, the eye lens:",
+          "q": "Oceanic resources beyond 200 nautical miles of the Exclusive Economic Zone belong to which category?",
           "options": [
-            "Becomes thicker and focal length decreases",
-            "Becomes thinner and focal length increases",
-            "Becomes thicker and focal length increases",
-            "Remains unchanged in curvature"
-          ],
-          "answer": 1,
-          "explanation": "Relaxation of ciliary muscles makes the eye lens thin, thereby increasing its focal length."
-        },
-        {
-          "q": "Which color of white light undergoes the maximum deviation when passing through a triangular glass prism?",
-          "options": [
-            "Red",
-            "Yellow",
-            "Violet",
-            "Green"
+            "National Resources",
+            "Community Owned Resources",
+            "International Resources",
+            "Developed Resources"
           ],
           "answer": 2,
-          "explanation": "Violet light has the shortest wavelength and lowest speed in glass, leading to the greatest deviation."
+          "explanation": "Open ocean resources beyond 200 nautical miles belong to international institutions and need international concurrence to be utilized."
         },
         {
-          "q": "In Newton's double-prism experiment, white light was reconstituted because the second prism was:",
+          "q": "For what percentage of India's total geographical area (3.28 million sq km) are land-use data actually available?",
           "options": [
-            "Placed in an inverted position relative to the first",
-            "Made of a different material with higher refractive index",
-            "Rotated by 90 degrees relative to the first",
-            "Placed with twice the refracting angle"
+            "100%",
+            "93%",
+            "85%",
+            "78%"
+          ],
+          "answer": 1,
+          "explanation": "Land use reporting is available for only 93% of the total area, as most north-eastern states (except Assam) and parts of J&K have not been surveyed fully."
+        },
+        {
+          "q": "According to the National Forest Policy (1952), what is the desired percentage of geographical area under forest cover to maintain ecological balance?",
+          "options": [
+            "21%",
+            "24%",
+            "33%",
+            "40%"
+          ],
+          "answer": 2,
+          "explanation": "The National Forest Policy of 1952 outlined that 33% of the total geographical area should be under forest cover."
+        },
+        {
+          "q": "A farmer leaves a piece of agricultural land uncultivated for 3 consecutive years to regain its fertility. Under which land-use category is this classified?",
+          "options": [
+            "Current fallow",
+            "Fallow other than current fallow",
+            "Culturable waste land",
+            "Barren land"
+          ],
+          "answer": 1,
+          "explanation": "Fallow other than current fallow refers to land left uncultivated for 1 to 5 agricultural years."
+        },
+        {
+          "q": "Agricultural land that has remained uncultivated for more than 5 agricultural years is termed as:",
+          "options": [
+            "Culturable waste land",
+            "Current fallow",
+            "Barren and waste land",
+            "Permanent pasture"
           ],
           "answer": 0,
-          "explanation": "An inverted identical prism reverses the angular dispersion produced by the first prism."
+          "explanation": "Land left uncultivated for more than 5 agricultural years is classified as culturable waste land."
         },
         {
-          "q": "The apparent shift in the position of the Sun at sunrise causes the day to be lengthened by approximately:",
+          "q": "In which pair of states is the Net Sown Area (NSA) exceptionally high, exceeding 80% of total area?",
           "options": [
-            "1 minute",
-            "2 minutes",
-            "4 minutes",
-            "8 minutes"
+            "Assam and Tripura",
+            "Punjab and Haryana",
+            "Odisha and Bihar",
+            "Kerala and Tamil Nadu"
           ],
-          "answer": 2,
-          "explanation": "Advanced sunrise (2 min) and delayed sunset (2 min) together lengthen the day by about 4 minutes."
+          "answer": 1,
+          "explanation": "Punjab and Haryana have over 80% of their total area classified as net sown area due to favorable agricultural conditions."
         },
         {
-          "q": "Planets do not twinkle because they:",
+          "q": "In which of the following states is the Net Sown Area less than 10% of the total geographical area?",
           "options": [
-            "Are too far away from the Earth",
-            "Act as point-sized sources of light",
-            "Act as extended sources consisting of multiple point sources",
-            "Emit light of only a single wavelength"
-          ],
-          "answer": 2,
-          "explanation": "The total variation in light intensity entering the eye from an extended source averages out to zero."
-        },
-        {
-          "q": "A person uses a corrective lens of power -4.5 D for distant vision. What is the focal length of this lens?",
-          "options": [
-            "-22.2 cm",
-            "+22.2 cm",
-            "-45.0 cm",
-            "-4.5 cm"
+            "Arunachal Pradesh",
+            "West Bengal",
+            "Uttar Pradesh",
+            "Maharashtra"
           ],
           "answer": 0,
-          "explanation": "f = 1/P = 1/(-4.5 D) = -0.222 m = -22.2 cm."
+          "explanation": "States like Arunachal Pradesh, Mizoram, Manipur, and the Andaman & Nicobar Islands have less than 10% net sown area."
         },
         {
-          "q": "According to Rayleigh scattering, the intensity of scattered light (I) varies with wavelength (λ) as:",
+          "q": "In states like Punjab, Haryana, and Western Uttar Pradesh, what is the primary cause of land degradation?",
           "options": [
-            "I ∝ λ^2",
-            "I ∝ 1/λ^2",
-            "I ∝ λ^4",
-            "I ∝ 1/λ^4"
-          ],
-          "answer": 3,
-          "explanation": "Rayleigh's law states that scattering intensity is inversely proportional to the fourth power of wavelength."
-        },
-        {
-          "q": "Red light is universally chosen for danger signal lights because it:",
-          "options": [
-            "Has the highest frequency in the visible spectrum",
-            "Is scattered the least by smoke and fog",
-            "Is scattered the most by fine dust particles",
-            "Moves fastest in vacuum compared to other colors"
-          ],
-          "answer": 1,
-          "explanation": "Having the longest wavelength among visible colors, red light scatters the least and remains visible at large distances."
-        },
-        {
-          "q": "The primary rainbow is formed by which combination of optical phenomena in water droplets?",
-          "options": [
-            "Reflection and absorption only",
-            "Refraction, dispersion, and internal reflection",
-            "Diffraction, total internal reflection, and scattering",
-            "Refraction and total internal reflection only"
-          ],
-          "answer": 1,
-          "explanation": "Raindrops refract, disperse, internally reflect, and again refract sunlight to produce a rainbow."
-        },
-        {
-          "q": "To an astronaut in space or on the Moon during the daytime, the sky appears black because:",
-          "options": [
-            "Sunlight cannot reach outer space",
-            "There is no atmosphere to scatter sunlight",
-            "The lunar surface absorbs all wavelengths",
-            "The human eye cannot adapt to space conditions"
-          ],
-          "answer": 1,
-          "explanation": "Without an atmosphere, no scattering of light occurs, making the sky appear dark."
-        },
-        {
-          "q": "The angle between the incident ray produced forward and the emergent ray produced backward in a prism is the:",
-          "options": [
-            "Angle of incidence",
-            "Angle of refraction",
-            "Angle of deviation",
-            "Angle of emergence"
+            "Overgrazing",
+            "Deforestation due to mining",
+            "Over-irrigation leading to salinisation",
+            "Industrial dust deposition"
           ],
           "answer": 2,
-          "explanation": "The angle between the extended incident ray and emergent ray is called the angle of deviation."
+          "explanation": "Over-irrigation leads to waterlogging, which significantly increases salinity and alkalinity in the soil."
         },
         {
-          "q": "Presbyopia is primarily caused by:",
+          "q": "Which human activity is the predominant cause of severe land degradation in Gujarat, Rajasthan, and Madhya Pradesh?",
           "options": [
-            "Elongation of the eyeball",
-            "Gradual weakening of ciliary muscles and hardening of the lens",
-            "Excessive curvature of the cornea",
-            "Defective cone cells in the retina"
+            "Mineral processing",
+            "Overgrazing",
+            "Over-irrigation",
+            "Industrial effluent discharge"
           ],
           "answer": 1,
-          "explanation": "Presbyopia arises due to the aging of ciliary muscles and decreased flexibility of the crystalline lens."
+          "explanation": "Overgrazing is the main reason for land degradation in states like Gujarat, Rajasthan, Madhya Pradesh, and Maharashtra."
         },
         {
-          "q": "A student cannot see clearly beyond 2.0 m. What type of corrective lens and power does he need?",
+          "q": "How does mineral processing, such as grinding limestone for the cement industry, contribute directly to land degradation?",
           "options": [
-            "Convex lens, +0.5 D",
-            "Concave lens, -0.5 D",
-            "Convex lens, +2.0 D",
-            "Concave lens, -2.0 D"
-          ],
-          "answer": 1,
-          "explanation": "Myopia requires a concave lens with f = -2.0 m, giving P = 1/(-2.0) = -0.5 D."
-        },
-        {
-          "q": "Due to atmospheric refraction, the apparent position of a star appears:",
-          "options": [
-            "Slightly lower than its actual position",
-            "Slightly higher than its actual position",
-            "At the exact geometric position",
-            "To shift continuously left and right only"
-          ],
-          "answer": 1,
-          "explanation": "Atmospheric density increases downward, bending starlight toward the normal and making it appear higher."
-        },
-        {
-          "q": "The Tyndall effect will NOT be observed in which of the following mixtures?",
-          "options": [
-            "Milk in water",
-            "Colloidal sulfur solution",
-            "Copper sulphate solution",
-            "Smoke-filled room"
+            "Causes severe gully formation",
+            "Releases toxic heavy metals into crops",
+            "Generates dust that retards water infiltration into soil",
+            "Induces rapid sheet erosion"
           ],
           "answer": 2,
-          "explanation": "Copper sulphate forms a true solution whose particle sizes are too small to scatter visible light."
+          "explanation": "The enormous dust settling on land retards the process of infiltration of water into the soil."
         },
         {
-          "q": "A hypermetropic person has a near point of 75 cm. What is the focal length of the corrective lens for reading at 25 cm?",
+          "q": "Which type of soil develops deep cracks during hot weather, promoting an effective self-aeration mechanism?",
           "options": [
-            "+37.5 cm",
-            "-37.5 cm",
-            "+50.0 cm",
-            "-50.0 cm"
+            "Alluvial soil",
+            "Black soil",
+            "Laterite soil",
+            "Arid soil"
+          ],
+          "answer": 1,
+          "explanation": "Black soil develops deep cracks during hot weather, which aids in proper aeration of the soil."
+        },
+        {
+          "q": "Black soil is widely known to be rich in nutrients like calcium carbonate and potash, but it is typically poor in:",
+          "options": [
+            "Lime",
+            "Magnesium",
+            "Phosphoric contents",
+            "Clay content"
+          ],
+          "answer": 2,
+          "explanation": "Black soils are generally poor in phosphoric contents while rich in calcium carbonate, magnesium, potash, and lime."
+        },
+        {
+          "q": "Which statement correctly distinguishes Khadar from Bangar?",
+          "options": [
+            "Khadar is older alluvium with higher kankar concentration",
+            "Bangar is newer alluvium found close to river banks",
+            "Bangar contains higher concentration of kankar nodules than Khadar",
+            "Khadar is less fertile and coarser than Bangar"
+          ],
+          "answer": 2,
+          "explanation": "Bangar is older alluvium with a higher concentration of calcareous kankar nodules, whereas Khadar is newer, finer, and more fertile."
+        },
+        {
+          "q": "The reddish color of Red Soil is primarily caused by:",
+          "options": [
+            "High organic humus content",
+            "Diffusion of iron in crystalline and metamorphic rocks",
+            "Excessive accumulation of calcium carbonate",
+            "Presence of hydrated aluminum silicates"
+          ],
+          "answer": 1,
+          "explanation": "Red soil develops a reddish color due to diffusion of iron in crystalline and metamorphic rocks; it looks yellow in hydrated form."
+        },
+        {
+          "q": "Which soil is formed primarily due to intense leaching under conditions of high temperature and heavy rainfall?",
+          "options": [
+            "Laterite soil",
+            "Arid soil",
+            "Black soil",
+            "Forest soil"
           ],
           "answer": 0,
-          "explanation": "1/f = 1/(-75) - 1/(-25) = (-1 + 3)/75 = 2/75 cm^-1, so f = +37.5 cm."
+          "explanation": "Laterite soil is the result of intense leaching caused by tropical heavy rains and high temperatures."
         },
         {
-          "q": "When looking at an object placed at the least distance of distinct vision (25 cm), the ciliary muscles:",
+          "q": "After adopting appropriate soil conservation techniques, red laterite soils in Tamil Nadu, Andhra Pradesh, and Kerala are most suitable for growing:",
           "options": [
-            "Relax, making the lens flatter",
-            "Contract, making the lens more rounded",
-            "Relax, increasing the focal length",
-            "Contract, decreasing the curvature"
+            "Wheat",
+            "Cashew nut",
+            "Sugarcane",
+            "Jute"
           ],
           "answer": 1,
-          "explanation": "Ciliary muscles contract to increase curvature (more rounded lens), decreasing focal length for near vision."
+          "explanation": "Red laterite soils in Tamil Nadu, Andhra Pradesh, and Kerala are particularly suitable for tree crops like cashew nut."
         },
         {
-          "q": "The apparent flattening of the Sun's disc at sunrise and sunset is a consequence of:",
+          "q": "The lower horizons of Arid soils are dominated by 'kankar' layers primarily due to the downward increasing concentration of:",
           "options": [
-            "Total internal reflection",
-            "Atmospheric refraction",
-            "Tyndall scattering",
-            "Dispersion of light"
-          ],
-          "answer": 1,
-          "explanation": "Unequal atmospheric refraction across the upper and lower edges of the Sun causes vertical compression."
-        },
-        {
-          "q": "Different colors of white light separate upon passing through a glass prism because:",
-          "options": [
-            "Glass has the same refractive index for all colors",
-            "Each color travels with a different speed in glass",
-            "Total internal reflection occurs at the first face",
-            "Light intensities change unevenly inside glass"
-          ],
-          "answer": 1,
-          "explanation": "Refractive index varies inversely with speed; different speeds cause different angles of refraction."
-        },
-        {
-          "q": "A person uses spectacles of power -2.5 D to view distant objects clearly. What is their far point without spectacles?",
-          "options": [
-            "25 cm",
-            "40 cm",
-            "50 cm",
-            "250 cm"
-          ],
-          "answer": 1,
-          "explanation": "f = 1/P = 1/(-2.5) = -0.4 m = -40 cm. For a myopic eye, the magnitude of f equals the far point distance."
-        },
-        {
-          "q": "During the formation of a primary rainbow, a ray of light entering a spherical raindrop undergoes:",
-          "options": [
-            "Two refractions and one internal reflection",
-            "One refraction and two internal reflections",
-            "Two refractions and two internal reflections",
-            "One refraction and one total internal reflection"
-          ],
-          "answer": 0,
-          "explanation": "A primary rainbow involves refraction into the drop, one internal reflection, and refraction out."
-        },
-        {
-          "q": "When entering a dark room from bright sunlight, the eye takes time to see clearly because the:",
-          "options": [
-            "Pupil takes time to constrict",
-            "Iris takes time to expand the pupil",
-            "Ciliary muscles immediately relax",
-            "Retina detaches temporarily"
-          ],
-          "answer": 1,
-          "explanation": "The pupil, which contracted in bright light, requires time to dilate via iris muscle movement in the dark."
-        },
-        {
-          "q": "Extremely fine suspended particles in the upper atmosphere predominantly scatter:",
-          "options": [
-            "Red light",
-            "Yellow light",
-            "Blue light",
-            "All wavelengths equally"
+            "Iron oxide",
+            "Silica",
+            "Calcium",
+            "Phosphorus"
           ],
           "answer": 2,
-          "explanation": "Fine particles whose sizes are smaller than the wavelength of light scatter shorter wavelengths (blue) most effectively."
+          "explanation": "The kankar layer formation in bottom horizons of arid soil is due to the increasing calcium content downwards."
+        },
+        {
+          "q": "When running water carves deep channels through clayey soils, rendering the land unfit for cultivation, it leads to the formation of:",
+          "options": [
+            "Sheet erosion and pediments",
+            "Gullies and badlands",
+            "Wind deflation hollows",
+            "Terraces and slip faces"
+          ],
+          "answer": 1,
+          "explanation": "Gully erosion cuts deep channels, turning land into badlands; in the Chambal basin, such badlands are known as ravines."
+        },
+        {
+          "q": "When topsoil is washed away over extensive areas down a gentle slope by broad water flows, this erosion is called:",
+          "options": [
+            "Gully erosion",
+            "Rill erosion",
+            "Sheet erosion",
+            "Wind erosion"
+          ],
+          "answer": 2,
+          "explanation": "Sheet erosion occurs when water flows as a broad sheet down a slope and washes away the upper layer of soil."
+        },
+        {
+          "q": "Which soil conservation method involves planting strips of grass between crops to break the force of the wind?",
+          "options": [
+            "Contour ploughing",
+            "Strip cropping",
+            "Terrace farming",
+            "Shelter belts"
+          ],
+          "answer": 1,
+          "explanation": "Strip cropping divides large fields into strips where grass is left to grow between crops to break the wind's velocity."
+        },
+        {
+          "q": "The international report titled 'Our Common Future', which introduced the concept of 'Sustainable Development', was presented in 1987 by the:",
+          "options": [
+            "Club of Rome",
+            "Brundtland Commission",
+            "Rio Earth Summit",
+            "Ramsar Convention"
+          ],
+          "answer": 1,
+          "explanation": "The Brundtland Commission Report (1987) introduced 'Sustainable Development' and was published as 'Our Common Future'."
+        },
+        {
+          "q": "Water stored in dams or forests that can be used in the future using existing technology, but is not yet fully utilized, is categorized as:",
+          "options": [
+            "Stock",
+            "Reserves",
+            "Potential resources",
+            "Developed resources"
+          ],
+          "answer": 1,
+          "explanation": "Reserves are a subset of stock that can be put into use with existing technology but their full use has not yet started."
+        },
+        {
+          "q": "The cold desert of Ladakh possesses rich cultural heritage but is critically deficient in:",
+          "options": [
+            "Solar energy and wind power",
+            "Water, infrastructure, and vital minerals",
+            "Limestone and fossil fuels",
+            "Geothermal energy potential"
+          ],
+          "answer": 1,
+          "explanation": "Ladakh is isolated from the rest of the country and lacks water, infrastructure, and crucial minerals despite cultural richness."
+        },
+        {
+          "q": "In which year did the Club of Rome advocate resource conservation systematically for the first time?",
+          "options": [
+            "1968",
+            "1972",
+            "1974",
+            "1992"
+          ],
+          "answer": 0,
+          "explanation": "At the international level, the Club of Rome advocated resource conservation for the first time in a systematic way in 1968."
         }
       ]
     }
