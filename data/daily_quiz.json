@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-14",
-  "display_date": "14 Dec 2026 (Monday)",
-  "subject": "SST (Geography)",
-  "chapter": "Ch 1: Resources and Development",
+  "date": "2026-12-15",
+  "display_date": "15 Dec 2026 (Tuesday)",
+  "subject": "Chemistry",
+  "chapter": "Ch 2: Acids, Bases and Salts",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 1: Resources and Development — Core Concepts",
+      "topic": "Ch 2: Acids, Bases and Salts — Core Concepts",
       "questions": [
         {
-          "q": "Which of the following is NOT an essential criterion for transforming things into resources?",
+          "q": "Litmus solution is a purple dye extracted from which of the following plants?",
           "options": [
-            "Technologically accessible",
-            "Economically feasible",
-            "Culturally acceptable",
-            "Politically declared"
+            "Lichen",
+            "Hydrangea",
+            "Petunia",
+            "Geranium"
+          ],
+          "answer": 0,
+          "explanation": "Litmus is a natural indicator extracted from lichens."
+        },
+        {
+          "q": "Which gas is evolved when an acid reacts with an active metal?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Hydrogen",
+            "Carbon dioxide"
+          ],
+          "answer": 2,
+          "explanation": "Acids react with active metals to liberate hydrogen gas and form a salt."
+        },
+        {
+          "q": "Which of the following is an olfactory indicator?",
+          "options": [
+            "Phenolphthalein",
+            "Litmus",
+            "Vanilla essence",
+            "Methyl orange"
+          ],
+          "answer": 2,
+          "explanation": "Substances whose odour changes in acidic or basic media, like vanilla, are olfactory indicators."
+        },
+        {
+          "q": "When carbon dioxide is passed through lime water, it turns milky due to the formation of:",
+          "options": [
+            "Calcium bicarbonate",
+            "Calcium carbonate",
+            "Calcium oxide",
+            "Calcium hydroxide"
+          ],
+          "answer": 1,
+          "explanation": "Carbon dioxide reacts with lime water to form an insoluble precipitate of calcium carbonate."
+        },
+        {
+          "q": "What is the general nature of non-metallic oxides?",
+          "options": [
+            "Basic",
+            "Acidic",
+            "Neutral only",
+            "Amphoteric only"
+          ],
+          "answer": 1,
+          "explanation": "Non-metallic oxides react with bases to give salt and water, indicating their acidic nature."
+        },
+        {
+          "q": "Metallic oxides are generally classified as:",
+          "options": [
+            "Acidic oxides",
+            "Basic oxides",
+            "Neutral oxides",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Metallic oxides react with acids to produce salt and water, showing they are basic in nature."
+        },
+        {
+          "q": "Which ion is universally produced by acids in an aqueous solution?",
+          "options": [
+            "H+ (aq)",
+            "OH- (aq)",
+            "Cl- (aq)",
+            "Na+ (aq)"
+          ],
+          "answer": 0,
+          "explanation": "Acids produce hydrogen ions (or hydronium ions, H3O+) in aqueous solution."
+        },
+        {
+          "q": "Bases that are soluble in water are specifically called:",
+          "options": [
+            "Alloys",
+            "Alkalis",
+            "Indicators",
+            "Salts"
+          ],
+          "answer": 1,
+          "explanation": "Water-soluble bases are known as alkalis."
+        },
+        {
+          "q": "The process of dissolving an acid or a base in water is highly:",
+          "options": [
+            "Endothermic",
+            "Exothermic",
+            "Photochemical",
+            "Reversible without heat change"
+          ],
+          "answer": 1,
+          "explanation": "The mixing of an acid or base with water is an extremely exothermic reaction."
+        },
+        {
+          "q": "What happens to the concentration of hydronium ions (H3O+) per unit volume during dilution?",
+          "options": [
+            "Increases",
+            "Decreases",
+            "Remains unchanged",
+            "Becomes zero"
+          ],
+          "answer": 1,
+          "explanation": "Diluting an acid decreases the concentration of H3O+ ions per unit volume."
+        },
+        {
+          "q": "What is the pH value of a neutral solution at 25 °C?",
+          "options": [
+            "0",
+            "7",
+            "14",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "A neutral solution has a pH value equal to 7."
+        },
+        {
+          "q": "A solution turns red litmus paper blue. Its pH is likely to be:",
+          "options": [
+            "1",
+            "4",
+            "5",
+            "10"
           ],
           "answer": 3,
-          "explanation": "According to NCERT, resources must be technologically accessible, economically feasible, and culturally acceptable."
+          "explanation": "Basic solutions turn red litmus blue and have a pH greater than 7."
         },
         {
-          "q": "On the basis of origin, resources are classified into which two categories?",
+          "q": "Our body works within which of the following pH ranges?",
           "options": [
-            "Biotic and Abiotic",
-            "Renewable and Non-renewable",
-            "Individual and Community",
-            "Potential and Developed"
+            "2.0 to 3.5",
+            "5.5 to 6.5",
+            "7.0 to 7.8",
+            "8.5 to 9.5"
+          ],
+          "answer": 2,
+          "explanation": "Living organisms survive within a narrow pH range, and the human body operates between 7.0 and 7.8."
+        },
+        {
+          "q": "Tooth enamel decay begins when the pH in the mouth falls below:",
+          "options": [
+            "7.0",
+            "6.5",
+            "5.5",
+            "8.0"
+          ],
+          "answer": 2,
+          "explanation": "Tooth decay starts when the mouth pH drops below 5.5, causing enamel to corrode."
+        },
+        {
+          "q": "Which acid is injected into the skin during a honeybee or ant sting?",
+          "options": [
+            "Acetic acid",
+            "Methanoic acid",
+            "Citric acid",
+            "Oxalic acid"
+          ],
+          "answer": 1,
+          "explanation": "Ant and bee stings contain methanoic acid (formic acid), causing burning pain."
+        },
+        {
+          "q": "What is the chemical name of common salt?",
+          "options": [
+            "Sodium hydroxide",
+            "Sodium chloride",
+            "Sodium carbonate",
+            "Sodium hydrogen carbonate"
+          ],
+          "answer": 1,
+          "explanation": "Common salt is chemically known as sodium chloride (NaCl)."
+        },
+        {
+          "q": "Which products are obtained during the chlor-alkali process?",
+          "options": [
+            "NaOH, Cl2, and H2",
+            "NaCl, Cl2, and O2",
+            "NaOH, H2O, and O2",
+            "NaHCO3, Cl2, and H2"
           ],
           "answer": 0,
-          "explanation": "Based on origin, resources are classified as biotic (living) and abiotic (non-living)."
+          "explanation": "Electrolysis of brine yields sodium hydroxide (NaOH), chlorine (Cl2), and hydrogen (H2)."
         },
         {
-          "q": "Up to what distance from the coast do territorial waters of a nation extend?",
+          "q": "What is the chemical formula of bleaching powder?",
           "options": [
-            "10 nautical miles",
-            "12 nautical miles",
-            "15 nautical miles",
-            "200 nautical miles"
+            "CaCl2",
+            "CaOCl2",
+            "Ca(OH)2",
+            "CaCO3"
           ],
           "answer": 1,
-          "explanation": "Oceanic area up to 12 nautical miles (22.2 km) from the coast is termed territorial water belonging to the nation."
+          "explanation": "Bleaching powder is chemically represented as calcium oxychloride, CaOCl2."
         },
         {
-          "q": "Oceanic resources beyond how many nautical miles of the Exclusive Economic Zone belong to open ocean?",
+          "q": "What is the chemical formula of baking soda?",
           "options": [
-            "100 nautical miles",
-            "150 nautical miles",
-            "200 nautical miles",
-            "500 nautical miles"
-          ],
-          "answer": 2,
-          "explanation": "Oceanic resources beyond 200 nautical miles belong to the open ocean and are international resources."
-        },
-        {
-          "q": "Resources that are surveyed and their quality and quantity have been determined for utilization are called:",
-          "options": [
-            "Potential resources",
-            "Stock",
-            "Developed resources",
-            "Reserves"
-          ],
-          "answer": 2,
-          "explanation": "Developed resources are surveyed and their quality and quantity are determined for actual utilization."
-        },
-        {
-          "q": "Materials in the environment that have the potential to satisfy human needs, but human beings lack appropriate technology to access them, are termed as:",
-          "options": [
-            "Reserves",
-            "Stock",
-            "Developed resources",
-            "Potential resources"
+            "Na2CO3",
+            "NaHCO3",
+            "Na2CO3.10H2O",
+            "NaOH"
           ],
           "answer": 1,
-          "explanation": "Stock refers to environmental materials needed by humans that cannot be accessed due to lack of technology."
+          "explanation": "Baking soda is sodium hydrogen carbonate, NaHCO3."
         },
         {
-          "q": "Where was the first International Earth Summit held in June 1992?",
+          "q": "Baking powder is a mixture of baking soda and a mild edible acid, commonly:",
           "options": [
-            "Geneva",
-            "New York",
-            "Rio de Janeiro",
-            "Johannesburg"
-          ],
-          "answer": 2,
-          "explanation": "The first International Earth Summit was convened in Rio de Janeiro, Brazil, in June 1992."
-        },
-        {
-          "q": "What was the main declaration signed at the Earth Summit 1992 to achieve global sustainable development?",
-          "options": [
-            "Kyoto Protocol",
-            "Agenda 21",
-            "Paris Agreement",
-            "Montreal Protocol"
+            "Hydrochloric acid",
+            "Tartaric acid",
+            "Sulphuric acid",
+            "Nitric acid"
           ],
           "answer": 1,
-          "explanation": "Agenda 21 was signed by world leaders in 1992 to combat environmental damage, poverty, and disease."
+          "explanation": "Baking powder consists of baking soda and an edible acid like tartaric acid."
         },
         {
-          "q": "Which Indian region is relatively isolated from the rest of the country but has a very rich cultural heritage?",
+          "q": "What is the chemical formula of washing soda?",
           "options": [
-            "Ladakh",
-            "Thar Desert",
-            "Sundarbans",
-            "Chota Nagpur"
-          ],
-          "answer": 0,
-          "explanation": "The cold desert of Ladakh is isolated from the country and deficient in water, but has a rich cultural heritage."
-        },
-        {
-          "q": "Who famously stated: 'There is enough for everybody’s need and not for anybody's greed'?",
-          "options": [
-            "Jawaharlal Nehru",
-            "Mahatma Gandhi",
-            "Subhas Chandra Bose",
-            "Rabindranath Tagore"
+            "NaHCO3",
+            "Na2CO3.10H2O",
+            "Na2CO3.5H2O",
+            "CaSO4.2H2O"
           ],
           "answer": 1,
-          "explanation": "Mahatma Gandhi placed the blame for resource depletion on human greed and modern exploitative technology."
+          "explanation": "Washing soda is sodium carbonate decahydrate, Na2CO3.10H2O."
         },
         {
-          "q": "The concept of 'Sustainable Development' was formally introduced globally in 1987 by the:",
+          "q": "How many molecules of water of crystallisation are present in copper sulphate crystals?",
           "options": [
-            "Club of Rome",
-            "Brundtland Commission Report",
-            "Ramsar Convention",
-            "Kyoto Summit"
+            "2",
+            "5",
+            "7",
+            "10"
           ],
           "answer": 1,
-          "explanation": "The Brundtland Commission Report (1987) introduced the concept of sustainable development and conservation."
+          "explanation": "Hydrated copper sulphate has the formula CuSO4.5H2O, containing 5 water molecules."
         },
         {
-          "q": "What is the total geographical area of India?",
+          "q": "What is the chemical formula of Plaster of Paris?",
           "options": [
-            "3.28 million sq km",
-            "2.84 million sq km",
-            "4.12 million sq km",
-            "3.65 million sq km"
-          ],
-          "answer": 0,
-          "explanation": "India's total geographical area is 3.28 million square kilometres."
-        },
-        {
-          "q": "According to the National Forest Policy (1952), what percentage of geographical area is desired under forests?",
-          "options": [
-            "21%",
-            "27%",
-            "33%",
-            "40"
-          ],
-          "answer": 2,
-          "explanation": "The National Forest Policy outlined 33% of the total area under forest cover to maintain ecological balance."
-        },
-        {
-          "q": "Land left uncultivated for more than five agricultural years is categorized as:",
-          "options": [
-            "Current fallow",
-            "Fallow other than current fallow",
-            "Culturable waste land",
-            "Barren land"
-          ],
-          "answer": 2,
-          "explanation": "Culturable waste land is land left uncultivated for more than five consecutive agricultural years."
-        },
-        {
-          "q": "Land left without cultivation for one or less than one agricultural year is termed as:",
-          "options": [
-            "Current fallow",
-            "Culturable waste",
-            "Pasture land",
-            "Barren land"
-          ],
-          "answer": 0,
-          "explanation": "Current fallow is land that has been kept uncultivated for one or less than one agricultural year."
-        },
-        {
-          "q": "In states like Punjab, Haryana, and western Uttar Pradesh, what is the major cause of land degradation?",
-          "options": [
-            "Deforestation",
-            "Overgrazing",
-            "Over-irrigation",
-            "Mining activities"
-          ],
-          "answer": 2,
-          "explanation": "Over-irrigation leads to waterlogging, which increases salinity and alkalinity in these northern plains."
-        },
-        {
-          "q": "In which group of states is overgrazing one of the main reasons for land degradation?",
-          "options": [
-            "Gujarat, Rajasthan, and Madhya Pradesh",
-            "Punjab, Haryana, and Uttar Pradesh",
-            "Jharkhand, Odisha, and Chhattisgarh",
-            "Assam, Meghalaya, and Nagaland"
-          ],
-          "answer": 0,
-          "explanation": "In Gujarat, Rajasthan, Madhya Pradesh, and Maharashtra, overgrazing is a primary cause of land degradation."
-        },
-        {
-          "q": "Which is the most widely spread and important soil found across the northern plains of India?",
-          "options": [
-            "Black soil",
-            "Alluvial soil",
-            "Red soil",
-            "Laterite soil"
+            "CaSO4.2H2O",
+            "CaSO4.1/2H2O",
+            "CaSO4.H2O",
+            "2CaSO4.H2O only"
           ],
           "answer": 1,
-          "explanation": "Alluvial soil is the most widespread soil in India, covering the entire northern plains."
+          "explanation": "Plaster of Paris is calcium sulphate hemihydrate, CaSO4.1/2H2O."
         },
         {
-          "q": "Old alluvial soil with a higher concentration of 'kankar' nodules is known as:",
+          "q": "When Plaster of Paris is mixed with water, it sets into a hard solid called:",
           "options": [
-            "Khadar",
-            "Bangar",
-            "Regur",
-            "Terai"
+            "Quicklime",
+            "Gypsum",
+            "Slaked lime",
+            "Limestone"
           ],
           "answer": 1,
-          "explanation": "Bangar is older alluvium with higher kankar nodules, whereas Khadar is newer and more fertile."
+          "explanation": "Plaster of Paris absorbs water to recrystallise into gypsum (CaSO4.2H2O)."
         },
         {
-          "q": "Black soil is typically found in which geological region of India?",
+          "q": "Which synthetic indicator turns pink in a basic solution?",
           "options": [
-            "Indo-Gangetic Plain",
-            "Deccan Trap (Basalt) region",
-            "Himalayan region",
-            "Coastal plains"
+            "Methyl orange",
+            "Phenolphthalein",
+            "Litmus",
+            "Turmeric"
           ],
           "answer": 1,
-          "explanation": "Black soil is characteristic of the Deccan trap region spread over the northwest Deccan plateau."
-        },
-        {
-          "q": "Which soil is also locally known as 'regur' soil and is ideal for cotton cultivation?",
-          "options": [
-            "Red soil",
-            "Laterite soil",
-            "Black soil",
-            "Arid soil"
-          ],
-          "answer": 2,
-          "explanation": "Black soil is also called regur soil and is commonly referred to as black cotton soil."
-        },
-        {
-          "q": "Why does red soil develop a reddish color?",
-          "options": [
-            "High humus content",
-            "Diffusion of iron in crystalline and metamorphic rocks",
-            "Presence of excessive calcium",
-            "High moisture retention"
-          ],
-          "answer": 1,
-          "explanation": "Red soil develops a reddish color due to the diffusion of iron in crystalline and metamorphic rocks."
-        },
-        {
-          "q": "Laterite soil develops in areas characterized by:",
-          "options": [
-            "Low temperature and heavy rainfall",
-            "High temperature and heavy rainfall",
-            "Low temperature and low rainfall",
-            "High temperature and low rainfall"
-          ],
-          "answer": 1,
-          "explanation": "Laterite soil develops under conditions of high temperature and heavy rainfall resulting in intense leaching."
-        },
-        {
-          "q": "When running water cuts through clayey soils creating deep channels, it is called:",
-          "options": [
-            "Sheet erosion",
-            "Gully erosion",
-            "Wind erosion",
-            "Strip erosion"
-          ],
-          "answer": 1,
-          "explanation": "Gully erosion occurs when running water cuts deep channels known as gullies through clayey soils."
-        },
-        {
-          "q": "Ploughing along contour lines to decelerate water flow down slopes is known as:",
-          "options": [
-            "Strip cropping",
-            "Contour ploughing",
-            "Terrace farming",
-            "Shelter belt planting"
-          ],
-          "answer": 1,
-          "explanation": "Contour ploughing involves ploughing along contour lines to slow down the flow of water down hill slopes."
+          "explanation": "Phenolphthalein remains colourless in acidic medium and turns pink in basic medium."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 1: Resources and Development — Board Level",
+      "topic": "Ch 2: Acids, Bases and Salts — Board Level",
       "questions": [
         {
-          "q": "Under the United Nations Convention on the Law of the Sea, the territorial waters of a nation extend up to what distance from the baseline?",
+          "q": "What happens when dry HCl gas is passed over dry blue litmus paper?",
           "options": [
-            "12 nautical miles",
-            "200 nautical miles",
-            "15 nautical miles",
-            "100 nautical miles"
+            "Turns red immediately",
+            "Turns pink then white",
+            "No color change occurs",
+            "Litmus paper gets bleached"
+          ],
+          "answer": 2,
+          "explanation": "HCl displays acidic properties only in the presence of water to generate hydronium ions."
+        },
+        {
+          "q": "Granulated zinc is warmed with concentrated NaOH solution. Which gas and salt are produced?",
+          "options": [
+            "O2 and NaZnO",
+            "H2 and Na2ZnO2",
+            "H2 and NaZn(OH)3",
+            "CO2 and Na2ZnO2"
+          ],
+          "answer": 1,
+          "explanation": "Zinc reacts with strong bases like NaOH to form sodium zincate (Na2ZnO2) and liberate hydrogen gas."
+        },
+        {
+          "q": "When excess CO2 gas is bubbled through lime water, the initial white precipitate dissolves due to the formation of:",
+          "options": [
+            "Ca(HCO3)2",
+            "CaO",
+            "CaCl2",
+            "Ca(OH)2"
           ],
           "answer": 0,
-          "explanation": "Territorial water extends up to 12 nautical miles (about 22.2 km) from the coast into the ocean."
+          "explanation": "Excess CO2 converts insoluble calcium carbonate into soluble calcium hydrogen carbonate [Ca(HCO3)2]."
         },
         {
-          "q": "Oceanic resources beyond 200 nautical miles of the Exclusive Economic Zone belong to which category?",
+          "q": "Solution P has a pH of 2 and Solution Q has a pH of 5. How does the H+ ion concentration of P compare to Q?",
           "options": [
-            "National Resources",
-            "Community Owned Resources",
-            "International Resources",
-            "Developed Resources"
+            "P has 3 times more H+ ions than Q",
+            "P has 30 times more H+ ions than Q",
+            "P has 1000 times more H+ ions than Q",
+            "P has 1000 times fewer H+ ions than Q"
           ],
           "answer": 2,
-          "explanation": "Open ocean resources beyond 200 nautical miles belong to international institutions and need international concurrence to be utilized."
+          "explanation": "Each unit decrease in pH corresponds to a 10-fold increase in H+ concentration; ΔpH = 3 means 10^3 = 1000 times higher."
         },
         {
-          "q": "For what percentage of India's total geographical area (3.28 million sq km) are land-use data actually available?",
+          "q": "During the chlor-alkali process, where are chlorine gas and hydrogen gas collected respectively?",
           "options": [
-            "100%",
-            "93%",
-            "85%",
-            "78%"
-          ],
-          "answer": 1,
-          "explanation": "Land use reporting is available for only 93% of the total area, as most north-eastern states (except Assam) and parts of J&K have not been surveyed fully."
-        },
-        {
-          "q": "According to the National Forest Policy (1952), what is the desired percentage of geographical area under forest cover to maintain ecological balance?",
-          "options": [
-            "21%",
-            "24%",
-            "33%",
-            "40%"
-          ],
-          "answer": 2,
-          "explanation": "The National Forest Policy of 1952 outlined that 33% of the total geographical area should be under forest cover."
-        },
-        {
-          "q": "A farmer leaves a piece of agricultural land uncultivated for 3 consecutive years to regain its fertility. Under which land-use category is this classified?",
-          "options": [
-            "Current fallow",
-            "Fallow other than current fallow",
-            "Culturable waste land",
-            "Barren land"
-          ],
-          "answer": 1,
-          "explanation": "Fallow other than current fallow refers to land left uncultivated for 1 to 5 agricultural years."
-        },
-        {
-          "q": "Agricultural land that has remained uncultivated for more than 5 agricultural years is termed as:",
-          "options": [
-            "Culturable waste land",
-            "Current fallow",
-            "Barren and waste land",
-            "Permanent pasture"
+            "Anode, Cathode",
+            "Cathode, Anode",
+            "Both at Anode",
+            "Both at Cathode"
           ],
           "answer": 0,
-          "explanation": "Land left uncultivated for more than 5 agricultural years is classified as culturable waste land."
+          "explanation": "Chlorine (anion oxidation) is released at the anode, while hydrogen (cation reduction) is released at the cathode."
         },
         {
-          "q": "In which pair of states is the Net Sown Area (NSA) exceptionally high, exceeding 80% of total area?",
+          "q": "Which of the following compounds is added to baking soda to formulate baking powder?",
           "options": [
-            "Assam and Tripura",
-            "Punjab and Haryana",
-            "Odisha and Bihar",
-            "Kerala and Tamil Nadu"
+            "Hydrochloric acid",
+            "Tartaric acid",
+            "Acetic acid",
+            "Sulfuric acid"
           ],
           "answer": 1,
-          "explanation": "Punjab and Haryana have over 80% of their total area classified as net sown area due to favorable agricultural conditions."
+          "explanation": "A mild edible acid like tartaric acid neutralizes sodium carbonate produced during heating, preventing a bitter taste."
         },
         {
-          "q": "In which of the following states is the Net Sown Area less than 10% of the total geographical area?",
+          "q": "What happens if gypsum is heated at temperatures significantly higher than 373 K?",
           "options": [
-            "Arunachal Pradesh",
-            "West Bengal",
-            "Uttar Pradesh",
-            "Maharashtra"
+            "Forms Plaster of Paris rapidly",
+            "Forms dead burnt plaster (anhydrous CaSO4)",
+            "Releases SO2 gas",
+            "Turns into calcium oxide"
+          ],
+          "answer": 1,
+          "explanation": "Heating gypsum above 373 K removes all water of crystallisation, forming dead burnt plaster (anhydrous CaSO4)."
+        },
+        {
+          "q": "What is the ratio of water molecules of crystallisation in gypsum to that in Plaster of Paris?",
+          "options": [
+            "2 : 1",
+            "4 : 1",
+            "1 : 2",
+            "1 : 4"
+          ],
+          "answer": 1,
+          "explanation": "Gypsum has 2 H2O molecules while Plaster of Paris has 1/2 H2O molecule per CaSO4 (ratio 2 : 0.5 = 4 : 1)."
+        },
+        {
+          "q": "Why is concentrated acid always added to water with constant stirring, rather than water to acid?",
+          "options": [
+            "To prevent acid from oxidizing",
+            "To prevent dangerous localized splashing due to high exothermicity",
+            "Because water cannot dissolve acid quickly",
+            "To lower the pH faster"
+          ],
+          "answer": 1,
+          "explanation": "Dilution is highly exothermic; adding water to concentrated acid causes violent boiling and splashing."
+        },
+        {
+          "q": "An olfactory indicator retains its characteristic smell in an acidic medium but loses it in:",
+          "options": [
+            "Neutral medium",
+            "Acidic medium",
+            "Basic medium",
+            "Dry state"
+          ],
+          "answer": 2,
+          "explanation": "Olfactory indicators (like onion, vanilla, clove oil) lose their characteristic smell in alkaline/basic solutions."
+        },
+        {
+          "q": "An aqueous solution of sodium acetate (CH3COONa) turns:",
+          "options": [
+            "Red litmus blue",
+            "Blue litmus red",
+            "Phenolphthalein colorless",
+            "Methyl orange red"
           ],
           "answer": 0,
-          "explanation": "States like Arunachal Pradesh, Mizoram, Manipur, and the Andaman & Nicobar Islands have less than 10% net sown area."
+          "explanation": "Sodium acetate is a salt of a weak acid and a strong base, giving an alkaline solution with pH > 7."
         },
         {
-          "q": "In states like Punjab, Haryana, and Western Uttar Pradesh, what is the primary cause of land degradation?",
+          "q": "Tooth enamel begins to undergo chemical erosion when oral cavity pH falls below:",
           "options": [
-            "Overgrazing",
-            "Deforestation due to mining",
-            "Over-irrigation leading to salinisation",
-            "Industrial dust deposition"
+            "7.0",
+            "6.5",
+            "5.5",
+            "3.2"
           ],
           "answer": 2,
-          "explanation": "Over-irrigation leads to waterlogging, which significantly increases salinity and alkalinity in the soil."
+          "explanation": "Calcium hydroxyapatite in tooth enamel begins to corrode when the oral pH drops below 5.5."
         },
         {
-          "q": "Which human activity is the predominant cause of severe land degradation in Gujarat, Rajasthan, and Madhya Pradesh?",
+          "q": "Which chemical compound is industrially employed to permanently soften hard water?",
           "options": [
-            "Mineral processing",
-            "Overgrazing",
-            "Over-irrigation",
-            "Industrial effluent discharge"
+            "NaHCO3",
+            "Na2CO3·10H2O",
+            "CaOCl2",
+            "CaSO4·2H2O"
           ],
           "answer": 1,
-          "explanation": "Overgrazing is the main reason for land degradation in states like Gujarat, Rajasthan, Madhya Pradesh, and Maharashtra."
+          "explanation": "Washing soda (Na2CO3·10H2O) precipitates dissolved calcium and magnesium ions, removing permanent hardness."
         },
         {
-          "q": "How does mineral processing, such as grinding limestone for the cement industry, contribute directly to land degradation?",
+          "q": "Bleaching powder is manufactured by passing chlorine gas through:",
           "options": [
-            "Causes severe gully formation",
-            "Releases toxic heavy metals into crops",
-            "Generates dust that retards water infiltration into soil",
-            "Induces rapid sheet erosion"
-          ],
-          "answer": 2,
-          "explanation": "The enormous dust settling on land retards the process of infiltration of water into the soil."
-        },
-        {
-          "q": "Which type of soil develops deep cracks during hot weather, promoting an effective self-aeration mechanism?",
-          "options": [
-            "Alluvial soil",
-            "Black soil",
-            "Laterite soil",
-            "Arid soil"
+            "Dilute Ca(OH)2 solution",
+            "Dry slaked lime [Ca(OH)2]",
+            "Quicklime [CaO]",
+            "Limestone [CaCO3]"
           ],
           "answer": 1,
-          "explanation": "Black soil develops deep cracks during hot weather, which aids in proper aeration of the soil."
+          "explanation": "Chlorine reacts with dry slaked lime to produce bleaching powder: Ca(OH)2 + Cl2 -> CaOCl2 + H2O."
         },
         {
-          "q": "Black soil is widely known to be rich in nutrients like calcium carbonate and potash, but it is typically poor in:",
+          "q": "As an aqueous solution of an acid is progressively diluted with distilled water, its pH:",
           "options": [
-            "Lime",
-            "Magnesium",
-            "Phosphoric contents",
-            "Clay content"
+            "Decreases towards 0",
+            "Remains constant",
+            "Increases towards 7",
+            "Increases beyond 7"
           ],
           "answer": 2,
-          "explanation": "Black soils are generally poor in phosphoric contents while rich in calcium carbonate, magnesium, potash, and lime."
+          "explanation": "Dilution lowers the concentration of H+ ions per unit volume, which causes the pH to increase toward neutral (7)."
         },
         {
-          "q": "Which statement correctly distinguishes Khadar from Bangar?",
+          "q": "Aqueous glucose solution does not conduct electricity because it:",
           "options": [
-            "Khadar is older alluvium with higher kankar concentration",
-            "Bangar is newer alluvium found close to river banks",
-            "Bangar contains higher concentration of kankar nodules than Khadar",
-            "Khadar is less fertile and coarser than Bangar"
-          ],
-          "answer": 2,
-          "explanation": "Bangar is older alluvium with a higher concentration of calcareous kankar nodules, whereas Khadar is newer, finer, and more fertile."
-        },
-        {
-          "q": "The reddish color of Red Soil is primarily caused by:",
-          "options": [
-            "High organic humus content",
-            "Diffusion of iron in crystalline and metamorphic rocks",
-            "Excessive accumulation of calcium carbonate",
-            "Presence of hydrated aluminum silicates"
+            "Is insoluble in water",
+            "Does not ionize to furnish free ions",
+            "Contains no hydrogen atoms",
+            "Acts as a strong base"
           ],
           "answer": 1,
-          "explanation": "Red soil develops a reddish color due to diffusion of iron in crystalline and metamorphic rocks; it looks yellow in hydrated form."
+          "explanation": "Even though glucose contains hydrogen, it is a covalent compound that does not dissociate into ions in water."
         },
         {
-          "q": "Which soil is formed primarily due to intense leaching under conditions of high temperature and heavy rainfall?",
+          "q": "A stinging sensation caused by nettle leaf hair injection is chemically relieved by rubbing dock plant leaves because dock leaves:",
           "options": [
-            "Laterite soil",
-            "Arid soil",
-            "Black soil",
-            "Forest soil"
+            "Contain basic substances that neutralize methanoic acid",
+            "Are highly acidic and kill bacteria",
+            "Contain tartaric acid",
+            "Act as an oxidizing agent"
           ],
           "answer": 0,
-          "explanation": "Laterite soil is the result of intense leaching caused by tropical heavy rains and high temperatures."
+          "explanation": "Nettle hairs inject methanoic acid; dock leaves contain mild alkaline juices that neutralize the acid."
         },
         {
-          "q": "After adopting appropriate soil conservation techniques, red laterite soils in Tamil Nadu, Andhra Pradesh, and Kerala are most suitable for growing:",
+          "q": "When blue copper sulphate crystals are strongly heated in a dry test tube, they:",
           "options": [
-            "Wheat",
-            "Cashew nut",
-            "Sugarcane",
-            "Jute"
+            "Turn green and release CO2",
+            "Turn white and lose water of crystallisation",
+            "Turn black due to carbonization",
+            "Melt without changing color"
           ],
           "answer": 1,
-          "explanation": "Red laterite soils in Tamil Nadu, Andhra Pradesh, and Kerala are particularly suitable for tree crops like cashew nut."
+          "explanation": "CuSO4·5H2O loses its five water molecules upon heating, transforming into white anhydrous copper sulphate."
         },
         {
-          "q": "The lower horizons of Arid soils are dominated by 'kankar' layers primarily due to the downward increasing concentration of:",
+          "q": "Equal volumes of 0.1 M HCl and 0.05 M NaOH are mixed. The resulting solution turns universal indicator:",
           "options": [
-            "Iron oxide",
-            "Silica",
-            "Calcium",
-            "Phosphorus"
+            "Dark blue",
+            "Violet",
+            "Red/Orange",
+            "Green"
           ],
           "answer": 2,
-          "explanation": "The kankar layer formation in bottom horizons of arid soil is due to the increasing calcium content downwards."
+          "explanation": "HCl is in stoichiometric excess; unreacted H+ ions make the final solution acidic, turning universal indicator orange/red."
         },
         {
-          "q": "When running water carves deep channels through clayey soils, rendering the land unfit for cultivation, it leads to the formation of:",
+          "q": "When washing soda crystals are exposed to ambient air for a prolonged period, they lose 9 water molecules. This phenomenon is called:",
           "options": [
-            "Sheet erosion and pediments",
-            "Gullies and badlands",
-            "Wind deflation hollows",
-            "Terraces and slip faces"
-          ],
-          "answer": 1,
-          "explanation": "Gully erosion cuts deep channels, turning land into badlands; in the Chambal basin, such badlands are known as ravines."
-        },
-        {
-          "q": "When topsoil is washed away over extensive areas down a gentle slope by broad water flows, this erosion is called:",
-          "options": [
-            "Gully erosion",
-            "Rill erosion",
-            "Sheet erosion",
-            "Wind erosion"
+            "Deliquescence",
+            "Hygroscopy",
+            "Efflorescence",
+            "Sublimation"
           ],
           "answer": 2,
-          "explanation": "Sheet erosion occurs when water flows as a broad sheet down a slope and washes away the upper layer of soil."
+          "explanation": "Efflorescence is the spontaneous loss of water of crystallisation from hydrated salts when exposed to air."
         },
         {
-          "q": "Which soil conservation method involves planting strips of grass between crops to break the force of the wind?",
+          "q": "A salt X has pH = 7. Both its parent acid and parent base are strong. Which of the following is X?",
           "options": [
-            "Contour ploughing",
-            "Strip cropping",
-            "Terrace farming",
-            "Shelter belts"
+            "NH4Cl",
+            "Na2CO3",
+            "K2SO4",
+            "CH3COONa"
+          ],
+          "answer": 2,
+          "explanation": "K2SO4 is formed from the strong acid H2SO4 and the strong base KOH, resulting in a neutral salt (pH 7)."
+        },
+        {
+          "q": "Which of the following gas tests uniquely confirms the evolution of carbon dioxide gas?",
+          "options": [
+            "Pops with a burning splint",
+            "Rekindles a glowing splint",
+            "Turns moist starch iodide paper blue",
+            "Turns clear lime water milky and extinguishes a flame"
+          ],
+          "answer": 3,
+          "explanation": "CO2 does not support combustion and reacts with lime water to precipitate insoluble CaCO3."
+        },
+        {
+          "q": "Which indicator turns pink when added to sodium hydroxide solution?",
+          "options": [
+            "Methyl orange",
+            "Phenolphthalein",
+            "Litmus",
+            "Turmeric"
           ],
           "answer": 1,
-          "explanation": "Strip cropping divides large fields into strips where grass is left to grow between crops to break the wind's velocity."
+          "explanation": "Phenolphthalein remains colorless in acidic solutions and turns bright pink in basic/alkaline solutions."
         },
         {
-          "q": "The international report titled 'Our Common Future', which introduced the concept of 'Sustainable Development', was presented in 1987 by the:",
+          "q": "What is the nature of non-metallic oxides like SO2 and CO2 when dissolved in water?",
           "options": [
-            "Club of Rome",
-            "Brundtland Commission",
-            "Rio Earth Summit",
-            "Ramsar Convention"
-          ],
-          "answer": 1,
-          "explanation": "The Brundtland Commission Report (1987) introduced 'Sustainable Development' and was published as 'Our Common Future'."
-        },
-        {
-          "q": "Water stored in dams or forests that can be used in the future using existing technology, but is not yet fully utilized, is categorized as:",
-          "options": [
-            "Stock",
-            "Reserves",
-            "Potential resources",
-            "Developed resources"
-          ],
-          "answer": 1,
-          "explanation": "Reserves are a subset of stock that can be put into use with existing technology but their full use has not yet started."
-        },
-        {
-          "q": "The cold desert of Ladakh possesses rich cultural heritage but is critically deficient in:",
-          "options": [
-            "Solar energy and wind power",
-            "Water, infrastructure, and vital minerals",
-            "Limestone and fossil fuels",
-            "Geothermal energy potential"
-          ],
-          "answer": 1,
-          "explanation": "Ladakh is isolated from the rest of the country and lacks water, infrastructure, and crucial minerals despite cultural richness."
-        },
-        {
-          "q": "In which year did the Club of Rome advocate resource conservation systematically for the first time?",
-          "options": [
-            "1968",
-            "1972",
-            "1974",
-            "1992"
+            "Acidic",
+            "Basic",
+            "Amphoteric",
+            "Neutral"
           ],
           "answer": 0,
-          "explanation": "At the international level, the Club of Rome advocated resource conservation for the first time in a systematic way in 1968."
+          "explanation": "Non-metallic oxides dissolve in water to form acids (e.g., H2SO3, H2CO3), turning blue litmus red."
+        },
+        {
+          "q": "During the chlor-alkali process, sodium hydroxide solution is formed:",
+          "options": [
+            "At the surface of the anode",
+            "Near the cathode",
+            "Evenly distributed in the middle chamber only",
+            "In the chlorine exhaust pipe"
+          ],
+          "answer": 1,
+          "explanation": "H+ ions are discharged at the cathode to form H2 gas, leaving behind OH- ions to form NaOH near the cathode."
         }
       ]
     }
