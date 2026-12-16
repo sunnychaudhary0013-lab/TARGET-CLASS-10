@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-15",
-  "display_date": "15 Dec 2026 (Tuesday)",
-  "subject": "Chemistry",
-  "chapter": "Ch 2: Acids, Bases and Salts",
+  "date": "2026-12-16",
+  "display_date": "16 Dec 2026 (Wednesday)",
+  "subject": "Biology",
+  "chapter": "Ch 6: Control and Coordination",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 2: Acids, Bases and Salts — Core Concepts",
+      "topic": "Ch 6: Control and Coordination — Core Concepts",
       "questions": [
         {
-          "q": "Litmus solution is a purple dye extracted from which of the following plants?",
+          "q": "What is the structural and functional unit of the nervous system?",
           "options": [
-            "Lichen",
-            "Hydrangea",
-            "Petunia",
-            "Geranium"
+            "Nephron",
+            "Neuron",
+            "Axon",
+            "Alveolus"
+          ],
+          "answer": 1,
+          "explanation": "Neurons are the fundamental structural and functional units that conduct electrical impulses in the nervous system."
+        },
+        {
+          "q": "In a neuron, where is the electrical signal converted into a chemical signal?",
+          "options": [
+            "Dendrite",
+            "Cell body",
+            "Axon end",
+            "Nucleus"
+          ],
+          "answer": 2,
+          "explanation": "At the axon terminal, electrical impulses trigger the release of neurotransmitters into the synapse."
+        },
+        {
+          "q": "Which part of the neuron acquires information from the environment?",
+          "options": [
+            "Dendritic tip",
+            "Axon",
+            "Nerve ending",
+            "Cell body"
           ],
           "answer": 0,
-          "explanation": "Litmus is a natural indicator extracted from lichens."
+          "explanation": "Information is typically acquired at the dendritic tip of a nerve cell."
         },
         {
-          "q": "Which gas is evolved when an acid reacts with an active metal?",
+          "q": "The microscopic gap between two adjacent neurons is known as a:",
           "options": [
-            "Oxygen",
-            "Nitrogen",
-            "Hydrogen",
-            "Carbon dioxide"
-          ],
-          "answer": 2,
-          "explanation": "Acids react with active metals to liberate hydrogen gas and form a salt."
-        },
-        {
-          "q": "Which of the following is an olfactory indicator?",
-          "options": [
-            "Phenolphthalein",
-            "Litmus",
-            "Vanilla essence",
-            "Methyl orange"
-          ],
-          "answer": 2,
-          "explanation": "Substances whose odour changes in acidic or basic media, like vanilla, are olfactory indicators."
-        },
-        {
-          "q": "When carbon dioxide is passed through lime water, it turns milky due to the formation of:",
-          "options": [
-            "Calcium bicarbonate",
-            "Calcium carbonate",
-            "Calcium oxide",
-            "Calcium hydroxide"
-          ],
-          "answer": 1,
-          "explanation": "Carbon dioxide reacts with lime water to form an insoluble precipitate of calcium carbonate."
-        },
-        {
-          "q": "What is the general nature of non-metallic oxides?",
-          "options": [
-            "Basic",
-            "Acidic",
-            "Neutral only",
-            "Amphoteric only"
-          ],
-          "answer": 1,
-          "explanation": "Non-metallic oxides react with bases to give salt and water, indicating their acidic nature."
-        },
-        {
-          "q": "Metallic oxides are generally classified as:",
-          "options": [
-            "Acidic oxides",
-            "Basic oxides",
-            "Neutral oxides",
-            "None of these"
-          ],
-          "answer": 1,
-          "explanation": "Metallic oxides react with acids to produce salt and water, showing they are basic in nature."
-        },
-        {
-          "q": "Which ion is universally produced by acids in an aqueous solution?",
-          "options": [
-            "H+ (aq)",
-            "OH- (aq)",
-            "Cl- (aq)",
-            "Na+ (aq)"
+            "Synapse",
+            "Axon",
+            "Dendrite",
+            "Node of Ranvier"
           ],
           "answer": 0,
-          "explanation": "Acids produce hydrogen ions (or hydronium ions, H3O+) in aqueous solution."
+          "explanation": "A synapse is the tiny gap across which nerve impulses pass from one neuron to the next via chemicals."
         },
         {
-          "q": "Bases that are soluble in water are specifically called:",
+          "q": "Which of the following represents the correct sequence of a reflex arc?",
           "options": [
-            "Alloys",
-            "Alkalis",
-            "Indicators",
-            "Salts"
+            "Receptor → Motor neuron → Spinal cord → Sensory neuron → Effector",
+            "Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector",
+            "Effector → Motor neuron → Spinal cord → Sensory neuron → Receptor",
+            "Receptor → Sensory neuron → Brain → Motor neuron → Effector"
           ],
           "answer": 1,
-          "explanation": "Water-soluble bases are known as alkalis."
+          "explanation": "The reflex arc pathway goes from receptor to sensory neuron, then spinal cord, motor neuron, and finally the effector."
         },
         {
-          "q": "The process of dissolving an acid or a base in water is highly:",
+          "q": "Which part of the human brain is the main thinking centre?",
           "options": [
-            "Endothermic",
-            "Exothermic",
-            "Photochemical",
-            "Reversible without heat change"
+            "Midbrain",
+            "Forebrain",
+            "Hindbrain",
+            "Spinal cord"
           ],
           "answer": 1,
-          "explanation": "The mixing of an acid or base with water is an extremely exothermic reaction."
+          "explanation": "The forebrain (specifically the cerebrum) is the main thinking and sensory-processing region of the brain."
         },
         {
-          "q": "What happens to the concentration of hydronium ions (H3O+) per unit volume during dilution?",
+          "q": "Posture and balance of the body are controlled by which part of the brain?",
           "options": [
-            "Increases",
-            "Decreases",
-            "Remains unchanged",
-            "Becomes zero"
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla",
+            "Pons"
           ],
           "answer": 1,
-          "explanation": "Diluting an acid decreases the concentration of H3O+ ions per unit volume."
+          "explanation": "The cerebellum, located in the hindbrain, is responsible for precision of voluntary actions and maintaining body equilibrium."
         },
         {
-          "q": "What is the pH value of a neutral solution at 25 °C?",
+          "q": "Involuntary actions like blood pressure, salivation, and vomiting are controlled by the:",
           "options": [
-            "0",
-            "7",
-            "14",
-            "1"
-          ],
-          "answer": 1,
-          "explanation": "A neutral solution has a pH value equal to 7."
-        },
-        {
-          "q": "A solution turns red litmus paper blue. Its pH is likely to be:",
-          "options": [
-            "1",
-            "4",
-            "5",
-            "10"
-          ],
-          "answer": 3,
-          "explanation": "Basic solutions turn red litmus blue and have a pH greater than 7."
-        },
-        {
-          "q": "Our body works within which of the following pH ranges?",
-          "options": [
-            "2.0 to 3.5",
-            "5.5 to 6.5",
-            "7.0 to 7.8",
-            "8.5 to 9.5"
-          ],
-          "answer": 2,
-          "explanation": "Living organisms survive within a narrow pH range, and the human body operates between 7.0 and 7.8."
-        },
-        {
-          "q": "Tooth enamel decay begins when the pH in the mouth falls below:",
-          "options": [
-            "7.0",
-            "6.5",
-            "5.5",
-            "8.0"
-          ],
-          "answer": 2,
-          "explanation": "Tooth decay starts when the mouth pH drops below 5.5, causing enamel to corrode."
-        },
-        {
-          "q": "Which acid is injected into the skin during a honeybee or ant sting?",
-          "options": [
-            "Acetic acid",
-            "Methanoic acid",
-            "Citric acid",
-            "Oxalic acid"
-          ],
-          "answer": 1,
-          "explanation": "Ant and bee stings contain methanoic acid (formic acid), causing burning pain."
-        },
-        {
-          "q": "What is the chemical name of common salt?",
-          "options": [
-            "Sodium hydroxide",
-            "Sodium chloride",
-            "Sodium carbonate",
-            "Sodium hydrogen carbonate"
-          ],
-          "answer": 1,
-          "explanation": "Common salt is chemically known as sodium chloride (NaCl)."
-        },
-        {
-          "q": "Which products are obtained during the chlor-alkali process?",
-          "options": [
-            "NaOH, Cl2, and H2",
-            "NaCl, Cl2, and O2",
-            "NaOH, H2O, and O2",
-            "NaHCO3, Cl2, and H2"
+            "Medulla",
+            "Cerebrum",
+            "Cerebellum",
+            "Pons"
           ],
           "answer": 0,
-          "explanation": "Electrolysis of brine yields sodium hydroxide (NaOH), chlorine (Cl2), and hydrogen (H2)."
+          "explanation": "The medulla oblongata in the hindbrain controls vital involuntary actions such as blood pressure and vomiting."
         },
         {
-          "q": "What is the chemical formula of bleaching powder?",
+          "q": "The spinal cord is protected by which bony structure?",
           "options": [
-            "CaCl2",
-            "CaOCl2",
-            "Ca(OH)2",
-            "CaCO3"
+            "Cranium",
+            "Vertebral column",
+            "Rib cage",
+            "Pelvis"
           ],
           "answer": 1,
-          "explanation": "Bleaching powder is chemically represented as calcium oxychloride, CaOCl2."
+          "explanation": "The vertebral column (backbone) surrounds and protects the delicate spinal cord."
         },
         {
-          "q": "What is the chemical formula of baking soda?",
+          "q": "Which fluid surrounds the brain to cushion it against mechanical shocks?",
           "options": [
-            "Na2CO3",
-            "NaHCO3",
-            "Na2CO3.10H2O",
-            "NaOH"
+            "Lymph",
+            "Amniotic fluid",
+            "Cerebrospinal fluid",
+            "Synovial fluid"
           ],
-          "answer": 1,
-          "explanation": "Baking soda is sodium hydrogen carbonate, NaHCO3."
+          "answer": 2,
+          "explanation": "Cerebrospinal fluid fills the spaces around the brain and acts as a shock absorber."
         },
         {
-          "q": "Baking powder is a mixture of baking soda and a mild edible acid, commonly:",
+          "q": "Receptors responsible for detecting taste are called:",
           "options": [
-            "Hydrochloric acid",
-            "Tartaric acid",
-            "Sulphuric acid",
-            "Nitric acid"
+            "Olfactory receptors",
+            "Gustatory receptors",
+            "Thermoreceptors",
+            "Photoreceptors"
           ],
           "answer": 1,
-          "explanation": "Baking powder consists of baking soda and an edible acid like tartaric acid."
+          "explanation": "Gustatory receptors detect taste, whereas olfactory receptors detect smell."
         },
         {
-          "q": "What is the chemical formula of washing soda?",
+          "q": "The movement of sunflower towards sunlight is an example of:",
           "options": [
-            "NaHCO3",
-            "Na2CO3.10H2O",
-            "Na2CO3.5H2O",
-            "CaSO4.2H2O"
+            "Geotropism",
+            "Phototropism",
+            "Hydrotropism",
+            "Chemotropism"
           ],
           "answer": 1,
-          "explanation": "Washing soda is sodium carbonate decahydrate, Na2CO3.10H2O."
+          "explanation": "Phototropism is directional growth movement in response to the stimulus of light."
         },
         {
-          "q": "How many molecules of water of crystallisation are present in copper sulphate crystals?",
+          "q": "The movement of a pollen tube towards the ovule is an example of:",
           "options": [
-            "2",
-            "5",
-            "7",
-            "10"
+            "Chemotropism",
+            "Phototropism",
+            "Geotropism",
+            "Thigmotropism"
           ],
-          "answer": 1,
-          "explanation": "Hydrated copper sulphate has the formula CuSO4.5H2O, containing 5 water molecules."
+          "answer": 0,
+          "explanation": "Chemotropism is directional plant growth in response to chemical stimuli, such as pollen tube elongation."
         },
         {
-          "q": "What is the chemical formula of Plaster of Paris?",
+          "q": "The folding up and drooping of leaves in 'Touch-me-not' (Mimosa pudica) is due to:",
           "options": [
-            "CaSO4.2H2O",
-            "CaSO4.1/2H2O",
-            "CaSO4.H2O",
-            "2CaSO4.H2O only"
+            "Directional growth",
+            "Change in the amount of water in cells",
+            "Chemical synthesis of auxin",
+            "Cell division at the leaf tip"
           ],
           "answer": 1,
-          "explanation": "Plaster of Paris is calcium sulphate hemihydrate, CaSO4.1/2H2O."
+          "explanation": "Plant cells change shape by changing their water content (turgor pressure), resulting in rapid swelling or shrinking."
         },
         {
-          "q": "When Plaster of Paris is mixed with water, it sets into a hard solid called:",
+          "q": "Which plant hormone is synthesised at the shoot tip and promotes cell elongation?",
           "options": [
-            "Quicklime",
-            "Gypsum",
-            "Slaked lime",
-            "Limestone"
+            "Cytokinin",
+            "Auxin",
+            "Abscisic acid",
+            "Gibberellin"
           ],
           "answer": 1,
-          "explanation": "Plaster of Paris absorbs water to recrystallise into gypsum (CaSO4.2H2O)."
+          "explanation": "Auxin is produced at the shoot tip and promotes cell elongation towards the shady side."
         },
         {
-          "q": "Which synthetic indicator turns pink in a basic solution?",
+          "q": "Which phytohormone is primarily responsible for promoting cell division in fruits and seeds?",
           "options": [
-            "Methyl orange",
-            "Phenolphthalein",
-            "Litmus",
-            "Turmeric"
+            "Cytokinin",
+            "Abscisic acid",
+            "Auxin",
+            "Ethylene"
+          ],
+          "answer": 0,
+          "explanation": "Cytokinins promote cell division and are naturally present in high concentrations in rapidly dividing regions."
+        },
+        {
+          "q": "Which plant hormone acts as a growth inhibitor and causes wilting of leaves?",
+          "options": [
+            "Gibberellin",
+            "Auxin",
+            "Abscisic acid",
+            "Cytokinin"
+          ],
+          "answer": 2,
+          "explanation": "Abscisic acid (ABA) inhibits growth and causes stress responses such as the wilting and falling of leaves."
+        },
+        {
+          "q": "Iodine is necessary for the thyroid gland to produce which hormone?",
+          "options": [
+            "Insulin",
+            "Thyroxin",
+            "Adrenaline",
+            "Estrogen"
           ],
           "answer": 1,
-          "explanation": "Phenolphthalein remains colourless in acidic medium and turns pink in basic medium."
+          "explanation": "Iodine is an essential mineral component needed for the synthesis of thyroxin hormone."
+        },
+        {
+          "q": "Deficiency of iodine in the diet commonly leads to which disorder?",
+          "options": [
+            "Diabetes",
+            "Goitre",
+            "Dwarfism",
+            "Gigantism"
+          ],
+          "answer": 1,
+          "explanation": "A deficiency of iodine leads to goitre, characterized by an enlarged, swollen neck region."
+        },
+        {
+          "q": "Which gland is responsible for the secretion of growth hormone?",
+          "options": [
+            "Pituitary gland",
+            "Thyroid gland",
+            "Pancreas",
+            "Adrenal gland"
+          ],
+          "answer": 0,
+          "explanation": "The pituitary gland, located at the base of the brain, secretes growth hormone."
+        },
+        {
+          "q": "A deficiency of insulin hormone causes which condition?",
+          "options": [
+            "Goitre",
+            "Diabetes",
+            "Gigantism",
+            "Acromegaly"
+          ],
+          "answer": 1,
+          "explanation": "Insulin regulates blood glucose; its insufficient production results in high blood sugar levels (diabetes)."
+        },
+        {
+          "q": "Which hormone prepares the animal body to face 'fight or flight' emergency situations?",
+          "options": [
+            "Adrenaline",
+            "Thyroxin",
+            "Growth hormone",
+            "Insulin"
+          ],
+          "answer": 0,
+          "explanation": "Adrenaline is secreted directly into the blood by the adrenal glands to prepare the body for intense physical action."
+        },
+        {
+          "q": "Which endocrine gland secretes the hormone insulin?",
+          "options": [
+            "Adrenal gland",
+            "Pancreas",
+            "Thyroid gland",
+            "Pituitary gland"
+          ],
+          "answer": 1,
+          "explanation": "The pancreas produces insulin to regulate blood sugar levels."
+        },
+        {
+          "q": "Which male sex hormone is responsible for development of secondary sexual characteristics?",
+          "options": [
+            "Estrogen",
+            "Progesterone",
+            "Testosterone",
+            "Insulin"
+          ],
+          "answer": 2,
+          "explanation": "Testosterone, produced by the testes, regulates sperm production and changes associated with puberty in males."
+        },
+        {
+          "q": "The timing and amount of hormone released by endocrine glands are regulated by:",
+          "options": [
+            "Reflex actions",
+            "Feedback mechanisms",
+            "Photosynthesis",
+            "Enzyme synthesis"
+          ],
+          "answer": 1,
+          "explanation": "Feedback mechanisms monitor body conditions (e.g., blood glucose levels) to regulate hormone release precisely."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 2: Acids, Bases and Salts — Board Level",
+      "topic": "Ch 6: Control and Coordination — Board Level",
       "questions": [
         {
-          "q": "What happens when dry HCl gas is passed over dry blue litmus paper?",
+          "q": "Which of the following is the correct sequence of the flow of an electrical impulse in a neuron?",
           "options": [
-            "Turns red immediately",
-            "Turns pink then white",
-            "No color change occurs",
-            "Litmus paper gets bleached"
+            "Dendrite → Axon → Cell body → Axonal end",
+            "Axonal end → Axon → Cell body → Dendrite",
+            "Dendrite → Cell body → Axon → Axonal end",
+            "Cell body → Dendrite → Axon → Axonal end"
           ],
           "answer": 2,
-          "explanation": "HCl displays acidic properties only in the presence of water to generate hydronium ions."
+          "explanation": "Impulses are acquired at the dendritic tip, travel to the cell body, then along the axon to its terminal end."
         },
         {
-          "q": "Granulated zinc is warmed with concentrated NaOH solution. Which gas and salt are produced?",
+          "q": "At a chemical synapse, conversion of the electrical signal to a chemical signal occurs at the:",
           "options": [
-            "O2 and NaZnO",
-            "H2 and Na2ZnO2",
-            "H2 and NaZn(OH)3",
-            "CO2 and Na2ZnO2"
+            "Dendritic tip",
+            "Axonal end",
+            "Cell body",
+            "Nuclear membrane"
           ],
           "answer": 1,
-          "explanation": "Zinc reacts with strong bases like NaOH to form sodium zincate (Na2ZnO2) and liberate hydrogen gas."
+          "explanation": "At the axonal end of a neuron, electrical impulses trigger the release of chemicals across the synapse."
         },
         {
-          "q": "When excess CO2 gas is bubbled through lime water, the initial white precipitate dissolves due to the formation of:",
+          "q": "In a reflex arc, if the motor neuron is severed, what will be the immediate consequence?",
           "options": [
-            "Ca(HCO3)2",
-            "CaO",
-            "CaCl2",
-            "Ca(OH)2"
+            "Receptor cannot detect stimulus",
+            "Sensory neuron cannot carry impulse to spinal cord",
+            "Effector muscle fails to respond",
+            "Brain stops processing all signals"
+          ],
+          "answer": 2,
+          "explanation": "A motor neuron carries the response command from the CNS to the effector; severing it stops the muscle response."
+        },
+        {
+          "q": "A person has difficulty maintaining balance and cannot walk along a straight line after an injury. Which brain region is damaged?",
+          "options": [
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla",
+            "Pons"
+          ],
+          "answer": 1,
+          "explanation": "The cerebellum in the hindbrain is responsible for precision of voluntary actions and maintaining body posture and balance."
+        },
+        {
+          "q": "Which part of the human brain controls involuntary actions like salivation, vomiting, and blood pressure?",
+          "options": [
+            "Medulla in hindbrain",
+            "Cerebrum in forebrain",
+            "Cerebellum in hindbrain",
+            "Hypothalamus in midbrain"
           ],
           "answer": 0,
-          "explanation": "Excess CO2 converts insoluble calcium carbonate into soluble calcium hydrogen carbonate [Ca(HCO3)2]."
+          "explanation": "Involuntary actions including blood pressure, salivation, and vomiting are controlled by the medulla in the hindbrain."
         },
         {
-          "q": "Solution P has a pH of 2 and Solution Q has a pH of 5. How does the H+ ion concentration of P compare to Q?",
+          "q": "The sensation of feeling full (hunger satiety) is controlled by a specialized centre located in the:",
           "options": [
-            "P has 3 times more H+ ions than Q",
-            "P has 30 times more H+ ions than Q",
-            "P has 1000 times more H+ ions than Q",
-            "P has 1000 times fewer H+ ions than Q"
-          ],
-          "answer": 2,
-          "explanation": "Each unit decrease in pH corresponds to a 10-fold increase in H+ concentration; ΔpH = 3 means 10^3 = 1000 times higher."
-        },
-        {
-          "q": "During the chlor-alkali process, where are chlorine gas and hydrogen gas collected respectively?",
-          "options": [
-            "Anode, Cathode",
-            "Cathode, Anode",
-            "Both at Anode",
-            "Both at Cathode"
+            "Forebrain",
+            "Midbrain",
+            "Hindbrain",
+            "Spinal cord"
           ],
           "answer": 0,
-          "explanation": "Chlorine (anion oxidation) is released at the anode, while hydrogen (cation reduction) is released at the cathode."
+          "explanation": "The centre associated with hunger and feeling full is located in a separate part of the forebrain."
         },
         {
-          "q": "Which of the following compounds is added to baking soda to formulate baking powder?",
+          "q": "How does a tendril of a pea plant coil around an object it comes in contact with?",
           "options": [
-            "Hydrochloric acid",
-            "Tartaric acid",
-            "Acetic acid",
-            "Sulfuric acid"
+            "Contact side grows faster due to auxin accumulation",
+            "Side away from contact grows faster as auxin diffuses there",
+            "Both sides stop growing entirely",
+            "Cells in contact lose water and shrink instantly"
           ],
           "answer": 1,
-          "explanation": "A mild edible acid like tartaric acid neutralizes sodium carbonate produced during heating, preventing a bitter taste."
+          "explanation": "Auxin diffuses towards the side away from contact, causing rapid cell elongation there and bending the tendril around the support."
         },
         {
-          "q": "What happens if gypsum is heated at temperatures significantly higher than 373 K?",
+          "q": "Growth of a pollen tube towards an ovule during fertilization is an example of:",
           "options": [
-            "Forms Plaster of Paris rapidly",
-            "Forms dead burnt plaster (anhydrous CaSO4)",
-            "Releases SO2 gas",
-            "Turns into calcium oxide"
+            "Hydrotropism",
+            "Chemotropism",
+            "Phototropism",
+            "Geotropism"
           ],
           "answer": 1,
-          "explanation": "Heating gypsum above 373 K removes all water of crystallisation, forming dead burnt plaster (anhydrous CaSO4)."
+          "explanation": "Pollen tube growth directed by chemicals released by the ovule is a classic example of chemotropism."
         },
         {
-          "q": "What is the ratio of water molecules of crystallisation in gypsum to that in Plaster of Paris?",
+          "q": "The droop of leaves in Mimosa pudica upon touch is fast because it involves:",
           "options": [
-            "2 : 1",
-            "4 : 1",
-            "1 : 2",
-            "1 : 4"
+            "Directional cell growth mediated by auxins",
+            "Change in water amount causing turgor changes",
+            "Breakdown of cell walls in petiole",
+            "Release of abscisic acid causing wilting"
           ],
           "answer": 1,
-          "explanation": "Gypsum has 2 H2O molecules while Plaster of Paris has 1/2 H2O molecule per CaSO4 (ratio 2 : 0.5 = 4 : 1)."
+          "explanation": "Cells in Mimosa change shape by changing the amount of water in them, resulting in swelling or shrinking."
         },
         {
-          "q": "Why is concentrated acid always added to water with constant stirring, rather than water to acid?",
+          "q": "Which phytohormone promotes cell division and is present in higher concentrations in fruits and seeds?",
           "options": [
-            "To prevent acid from oxidizing",
-            "To prevent dangerous localized splashing due to high exothermicity",
-            "Because water cannot dissolve acid quickly",
-            "To lower the pH faster"
-          ],
-          "answer": 1,
-          "explanation": "Dilution is highly exothermic; adding water to concentrated acid causes violent boiling and splashing."
-        },
-        {
-          "q": "An olfactory indicator retains its characteristic smell in an acidic medium but loses it in:",
-          "options": [
-            "Neutral medium",
-            "Acidic medium",
-            "Basic medium",
-            "Dry state"
+            "Auxin",
+            "Gibberellin",
+            "Cytokinin",
+            "Abscisic acid"
           ],
           "answer": 2,
-          "explanation": "Olfactory indicators (like onion, vanilla, clove oil) lose their characteristic smell in alkaline/basic solutions."
+          "explanation": "Cytokinins naturally promote cell division and are concentrated in areas of rapid division like fruits and seeds."
         },
         {
-          "q": "An aqueous solution of sodium acetate (CH3COONa) turns:",
+          "q": "During acute drought, wilting of leaves in plants is primarily promoted by:",
           "options": [
-            "Red litmus blue",
-            "Blue litmus red",
-            "Phenolphthalein colorless",
-            "Methyl orange red"
+            "Abscisic acid",
+            "Gibberellin",
+            "Auxin",
+            "Cytokinin"
           ],
           "answer": 0,
-          "explanation": "Sodium acetate is a salt of a weak acid and a strong base, giving an alkaline solution with pH > 7."
+          "explanation": "Abscisic acid is a plant growth inhibitor that causes stomatal closure and wilting of leaves during stress."
         },
         {
-          "q": "Tooth enamel begins to undergo chemical erosion when oral cavity pH falls below:",
+          "q": "Why is the use of iodised salt advised for preventing goitre?",
           "options": [
-            "7.0",
-            "6.5",
-            "5.5",
-            "3.2"
-          ],
-          "answer": 2,
-          "explanation": "Calcium hydroxyapatite in tooth enamel begins to corrode when the oral pH drops below 5.5."
-        },
-        {
-          "q": "Which chemical compound is industrially employed to permanently soften hard water?",
-          "options": [
-            "NaHCO3",
-            "Na2CO3·10H2O",
-            "CaOCl2",
-            "CaSO4·2H2O"
+            "Iodine stimulates growth hormone secretion",
+            "Iodine is essential for thyroid gland to make thyroxin",
+            "Iodine directly digests carbohydrates in the body",
+            "Iodine regulates insulin levels in the pancreas"
           ],
           "answer": 1,
-          "explanation": "Washing soda (Na2CO3·10H2O) precipitates dissolved calcium and magnesium ions, removing permanent hardness."
+          "explanation": "Iodine is necessary for the thyroid gland to synthesize thyroxin, which regulates metabolism."
         },
         {
-          "q": "Bleaching powder is manufactured by passing chlorine gas through:",
+          "q": "Under sudden stress, the hormone adrenaline prepares the body for action by causing:",
           "options": [
-            "Dilute Ca(OH)2 solution",
-            "Dry slaked lime [Ca(OH)2]",
-            "Quicklime [CaO]",
-            "Limestone [CaCO3]"
+            "Decreased heart rate and reduced blood flow to muscles",
+            "Increased breathing rate and reduced blood flow to digestive system",
+            "Constriction of rib muscles and diaphragm",
+            "Decrease in blood sugar levels"
           ],
           "answer": 1,
-          "explanation": "Chlorine reacts with dry slaked lime to produce bleaching powder: Ca(OH)2 + Cl2 -> CaOCl2 + H2O."
+          "explanation": "Adrenaline redirects blood from the digestive system/skin to skeletal muscles and increases breathing and heart rates."
         },
         {
-          "q": "As an aqueous solution of an acid is progressively diluted with distilled water, its pH:",
+          "q": "In the negative feedback mechanism of blood sugar regulation, a rise in blood glucose induces:",
           "options": [
-            "Decreases towards 0",
-            "Remains constant",
-            "Increases towards 7",
-            "Increases beyond 7"
-          ],
-          "answer": 2,
-          "explanation": "Dilution lowers the concentration of H+ ions per unit volume, which causes the pH to increase toward neutral (7)."
-        },
-        {
-          "q": "Aqueous glucose solution does not conduct electricity because it:",
-          "options": [
-            "Is insoluble in water",
-            "Does not ionize to furnish free ions",
-            "Contains no hydrogen atoms",
-            "Acts as a strong base"
-          ],
-          "answer": 1,
-          "explanation": "Even though glucose contains hydrogen, it is a covalent compound that does not dissociate into ions in water."
-        },
-        {
-          "q": "A stinging sensation caused by nettle leaf hair injection is chemically relieved by rubbing dock plant leaves because dock leaves:",
-          "options": [
-            "Contain basic substances that neutralize methanoic acid",
-            "Are highly acidic and kill bacteria",
-            "Contain tartaric acid",
-            "Act as an oxidizing agent"
+            "Pancreatic cells to produce more insulin",
+            "Liver cells to secrete glucagon",
+            "Thyroid gland to secrete more thyroxin",
+            "Pituitary gland to release growth hormone"
           ],
           "answer": 0,
-          "explanation": "Nettle hairs inject methanoic acid; dock leaves contain mild alkaline juices that neutralize the acid."
+          "explanation": "High blood glucose is detected by beta cells of the pancreas, which respond by producing more insulin."
         },
         {
-          "q": "When blue copper sulphate crystals are strongly heated in a dry test tube, they:",
+          "q": "Which structural feature protects the spinal cord from mechanical damage?",
           "options": [
-            "Turn green and release CO2",
-            "Turn white and lose water of crystallisation",
-            "Turn black due to carbonization",
-            "Melt without changing color"
+            "Cranium",
+            "Vertebral column",
+            "Rib cage",
+            "Pelvic girdle"
           ],
           "answer": 1,
-          "explanation": "CuSO4·5H2O loses its five water molecules upon heating, transforming into white anhydrous copper sulphate."
+          "explanation": "The spinal cord lies within and is protected by the bony vertebral column (backbone)."
         },
         {
-          "q": "Equal volumes of 0.1 M HCl and 0.05 M NaOH are mixed. The resulting solution turns universal indicator:",
+          "q": "Why cannot electrical impulses alone serve all communication needs in multicellular animals?",
           "options": [
-            "Dark blue",
-            "Violet",
-            "Red/Orange",
-            "Green"
+            "Electrical impulses travel too slowly across neurons",
+            "Impulses reach only cells connected by nervous tissue, not every cell",
+            "Impulses cannot generate chemical changes",
+            "Electrical impulses permanently damage axon membranes"
           ],
-          "answer": 2,
-          "explanation": "HCl is in stoichiometric excess; unreacted H+ ions make the final solution acidic, turning universal indicator orange/red."
+          "answer": 1,
+          "explanation": "Nervous tissue does not connect to every single cell, whereas chemical signals can diffuse body-wide."
         },
         {
-          "q": "When washing soda crystals are exposed to ambient air for a prolonged period, they lose 9 water molecules. This phenomenon is called:",
+          "q": "Olfactory receptors and gustatory receptors in humans are responsible for detecting, respectively:",
           "options": [
-            "Deliquescence",
-            "Hygroscopy",
-            "Efflorescence",
-            "Sublimation"
+            "Light and Sound",
+            "Smell and Taste",
+            "Taste and Smell",
+            "Touch and Pressure"
           ],
-          "answer": 2,
-          "explanation": "Efflorescence is the spontaneous loss of water of crystallisation from hydrated salts when exposed to air."
+          "answer": 1,
+          "explanation": "Olfactory receptors detect smell, while gustatory receptors detect taste."
         },
         {
-          "q": "A salt X has pH = 7. Both its parent acid and parent base are strong. Which of the following is X?",
+          "q": "A potted plant is placed horizontally. What tropic responses will be exhibited by its shoot and root?",
           "options": [
-            "NH4Cl",
-            "Na2CO3",
-            "K2SO4",
-            "CH3COONa"
+            "Shoot: negatively geotropic; Root: positively geotropic",
+            "Shoot: positively geotropic; Root: negatively geotropic",
+            "Both shoot and root are positively geotropic",
+            "Both shoot and root are negatively geotropic"
           ],
-          "answer": 2,
-          "explanation": "K2SO4 is formed from the strong acid H2SO4 and the strong base KOH, resulting in a neutral salt (pH 7)."
+          "answer": 0,
+          "explanation": "Shoots grow upwards away from gravity (negatively geotropic), while roots grow downwards towards gravity (positively geotropic)."
         },
         {
-          "q": "Which of the following gas tests uniquely confirms the evolution of carbon dioxide gas?",
+          "q": "A dwarf individual has normal intelligence and body proportions. This condition is most likely caused by deficiency of:",
           "options": [
-            "Pops with a burning splint",
-            "Rekindles a glowing splint",
-            "Turns moist starch iodide paper blue",
-            "Turns clear lime water milky and extinguishes a flame"
+            "Thyroxin in adulthood",
+            "Growth hormone during childhood",
+            "Insulin during infancy",
+            "Adrenaline during puberty"
+          ],
+          "answer": 1,
+          "explanation": "Deficiency of growth hormone secreted by the pituitary gland during childhood results in dwarfism."
+        },
+        {
+          "q": "Why is the transmission of a nerve impulse across a synapse strictly unidirectional?",
+          "options": [
+            "Myelin sheath is absent on dendrites",
+            "Neurotransmitter chemicals are released only from the axon terminal",
+            "Electrical currents can only flow backwards in a circuit",
+            "Dendrites actively repel incoming electrical signals"
+          ],
+          "answer": 1,
+          "explanation": "Synaptic vesicles containing neurotransmitters are present only at axonal terminals, ensuring unidirectional flow."
+        },
+        {
+          "q": "Which fluid fills the spaces within the brain and acts as a mechanical shock absorber?",
+          "options": [
+            "Synovial fluid",
+            "Cerebrospinal fluid",
+            "Pericardial fluid",
+            "Pleural fluid"
+          ],
+          "answer": 1,
+          "explanation": "The brain is cushioned inside a fluid-filled balloon containing cerebrospinal fluid (CSF) for shock absorption."
+        },
+        {
+          "q": "Identify the mismatched pair of endocrine gland and its corresponding hormone:",
+          "options": [
+            "Testis - Testosterone",
+            "Ovary - Estrogen",
+            "Pancreas - Insulin",
+            "Pituitary - Thyroxin"
           ],
           "answer": 3,
-          "explanation": "CO2 does not support combustion and reacts with lime water to precipitate insoluble CaCO3."
+          "explanation": "Thyroxin is secreted by the thyroid gland, not the pituitary gland."
         },
         {
-          "q": "Which indicator turns pink when added to sodium hydroxide solution?",
+          "q": "Which of the following movements in plants is non-directional and independent of growth?",
           "options": [
-            "Methyl orange",
-            "Phenolphthalein",
-            "Litmus",
-            "Turmeric"
+            "Bending of a shoot towards light",
+            "Drooping of Mimosa pudica leaflets on touch",
+            "Downward growth of primary roots",
+            "Movement of sunflower following the sun"
           ],
           "answer": 1,
-          "explanation": "Phenolphthalein remains colorless in acidic solutions and turns bright pink in basic/alkaline solutions."
+          "explanation": "The thigmonastic response of Mimosa pudica involves turgor changes and is completely independent of growth."
         },
         {
-          "q": "What is the nature of non-metallic oxides like SO2 and CO2 when dissolved in water?",
+          "q": "After a neuron transmits an electrical impulse, it cannot immediately generate another because:",
           "options": [
-            "Acidic",
-            "Basic",
-            "Amphoteric",
-            "Neutral"
-          ],
-          "answer": 0,
-          "explanation": "Non-metallic oxides dissolve in water to form acids (e.g., H2SO3, H2CO3), turning blue litmus red."
-        },
-        {
-          "q": "During the chlor-alkali process, sodium hydroxide solution is formed:",
-          "options": [
-            "At the surface of the anode",
-            "Near the cathode",
-            "Evenly distributed in the middle chamber only",
-            "In the chlorine exhaust pipe"
+            "The cell body loses its nucleus permanently",
+            "The cell needs time to reset its chemical and electrical mechanisms",
+            "Neurotransmitters permanently block the dendrite receptors",
+            "The axon completely exhausts its cytoplasmic content"
           ],
           "answer": 1,
-          "explanation": "H+ ions are discharged at the cathode to form H2 gas, leaving behind OH- ions to form NaOH near the cathode."
+          "explanation": "Once an impulse is generated and transmitted, the cell requires a brief period to reset its ionic/chemical mechanisms."
+        },
+        {
+          "q": "When a seedling is illuminated by unidirectional light from the right side, auxin accumulates:",
+          "options": [
+            "Equally on all sides of the stem",
+            "On the right (illuminated) side of the shoot",
+            "On the left (shaded) side of the shoot",
+            "Only in the root elongation zone"
+          ],
+          "answer": 2,
+          "explanation": "Auxin diffuses towards the shaded side of the shoot, stimulating greater cell elongation there and bending the shoot towards the light."
         }
       ]
     }
