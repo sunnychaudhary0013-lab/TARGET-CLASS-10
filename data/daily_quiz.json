@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-16",
-  "display_date": "16 Dec 2026 (Wednesday)",
-  "subject": "Biology",
-  "chapter": "Ch 6: Control and Coordination",
+  "date": "2026-12-17",
+  "display_date": "17 Dec 2026 (Thursday)",
+  "subject": "SST (Economics)",
+  "chapter": "Ch 1: Development",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 6: Control and Coordination — Core Concepts",
+      "topic": "Ch 1: Development — Core Concepts",
       "questions": [
         {
-          "q": "What is the structural and functional unit of the nervous system?",
+          "q": "What is the most common indicator used to compare the economic development of different nations?",
           "options": [
-            "Nephron",
-            "Neuron",
-            "Axon",
-            "Alveolus"
+            "Total Income",
+            "Per Capita Income",
+            "National Wealth",
+            "Population Growth"
           ],
           "answer": 1,
-          "explanation": "Neurons are the fundamental structural and functional units that conduct electrical impulses in the nervous system."
+          "explanation": "Per capita income (average income) is the primary criterion used to compare development among nations."
         },
         {
-          "q": "In a neuron, where is the electrical signal converted into a chemical signal?",
+          "q": "Which international organisation publishes the annual World Development Report?",
           "options": [
-            "Dendrite",
-            "Cell body",
-            "Axon end",
-            "Nucleus"
+            "United Nations",
+            "World Bank",
+            "International Monetary Fund",
+            "World Health Organization"
+          ],
+          "answer": 1,
+          "explanation": "The World Bank publishes the World Development Report using per capita income to classify countries."
+        },
+        {
+          "q": "Per capita income of a country is calculated by dividing total income of the country by its:",
+          "options": [
+            "Total area",
+            "Total working population",
+            "Total population",
+            "Adult population"
           ],
           "answer": 2,
-          "explanation": "At the axon terminal, electrical impulses trigger the release of neurotransmitters into the synapse."
+          "explanation": "Per capita income is calculated by dividing total national income by the total population."
         },
         {
-          "q": "Which part of the neuron acquires information from the environment?",
+          "q": "What is a major limitation of using average income as the sole measure of development?",
           "options": [
-            "Dendritic tip",
-            "Axon",
-            "Nerve ending",
-            "Cell body"
-          ],
-          "answer": 0,
-          "explanation": "Information is typically acquired at the dendritic tip of a nerve cell."
-        },
-        {
-          "q": "The microscopic gap between two adjacent neurons is known as a:",
-          "options": [
-            "Synapse",
-            "Axon",
-            "Dendrite",
-            "Node of Ranvier"
-          ],
-          "answer": 0,
-          "explanation": "A synapse is the tiny gap across which nerve impulses pass from one neuron to the next via chemicals."
-        },
-        {
-          "q": "Which of the following represents the correct sequence of a reflex arc?",
-          "options": [
-            "Receptor → Motor neuron → Spinal cord → Sensory neuron → Effector",
-            "Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector",
-            "Effector → Motor neuron → Spinal cord → Sensory neuron → Receptor",
-            "Receptor → Sensory neuron → Brain → Motor neuron → Effector"
+            "It is difficult to compute",
+            "It hides disparities in distribution",
+            "It ignores industrial output",
+            "It changes too frequently"
           ],
           "answer": 1,
-          "explanation": "The reflex arc pathway goes from receptor to sensory neuron, then spinal cord, motor neuron, and finally the effector."
+          "explanation": "While averages are useful for comparison, they hide how income is distributed among people."
         },
         {
-          "q": "Which part of the human brain is the main thinking centre?",
+          "q": "Which organisation publishes the Human Development Report (HDR)?",
           "options": [
-            "Midbrain",
-            "Forebrain",
-            "Hindbrain",
-            "Spinal cord"
+            "World Bank",
+            "UNDP",
+            "UNESCO",
+            "UNICEF"
           ],
           "answer": 1,
-          "explanation": "The forebrain (specifically the cerebrum) is the main thinking and sensory-processing region of the brain."
+          "explanation": "The Human Development Report is published annually by the United Nations Development Programme (UNDP)."
         },
         {
-          "q": "Posture and balance of the body are controlled by which part of the brain?",
+          "q": "Which set of indicators is used by the UNDP to measure the Human Development Index (HDI)?",
           "options": [
-            "Cerebrum",
-            "Cerebellum",
-            "Medulla",
-            "Pons"
+            "Income, defence, and trade",
+            "Health, education, and per capita income",
+            "Industrialisation, electricity, and water",
+            "Export, import, and gold reserves"
           ],
           "answer": 1,
-          "explanation": "The cerebellum, located in the hindbrain, is responsible for precision of voluntary actions and maintaining body equilibrium."
+          "explanation": "UNDP compares countries based on educational levels, health status, and per capita income."
         },
         {
-          "q": "Involuntary actions like blood pressure, salivation, and vomiting are controlled by the:",
+          "q": "Developmental goals that clash with each other are known as:",
           "options": [
-            "Medulla",
-            "Cerebrum",
-            "Cerebellum",
-            "Pons"
-          ],
-          "answer": 0,
-          "explanation": "The medulla oblongata in the hindbrain controls vital involuntary actions such as blood pressure and vomiting."
-        },
-        {
-          "q": "The spinal cord is protected by which bony structure?",
-          "options": [
-            "Cranium",
-            "Vertebral column",
-            "Rib cage",
-            "Pelvis"
+            "Shared goals",
+            "Conflicting goals",
+            "National goals",
+            "Universal goals"
           ],
           "answer": 1,
-          "explanation": "The vertebral column (backbone) surrounds and protects the delicate spinal cord."
+          "explanation": "Goals can be conflicting when what is development for one group is destructive or undesirable for another."
         },
         {
-          "q": "Which fluid surrounds the brain to cushion it against mechanical shocks?",
+          "q": "What is meant by Infant Mortality Rate (IMR)?",
           "options": [
-            "Lymph",
-            "Amniotic fluid",
-            "Cerebrospinal fluid",
-            "Synovial fluid"
+            "Deaths of children before age 5 per 1,000 live births",
+            "Deaths of children before age 1 per 1,000 live births",
+            "Deaths of mothers during childbirth per 1,000 births",
+            "Deaths of infants per 100 live births"
+          ],
+          "answer": 1,
+          "explanation": "IMR indicates the number of children that die before completing one year of age per 1,000 live births."
+        },
+        {
+          "q": "Literacy Rate measures the proportion of literate population in which age group?",
+          "options": [
+            "5 and above",
+            "7 and above",
+            "10 and above",
+            "14 and above"
+          ],
+          "answer": 1,
+          "explanation": "Literacy rate measures the proportion of the literate population in the 7 years and above age group."
+        },
+        {
+          "q": "Net Attendance Ratio is the total number of children attending school in which age group as a percentage of total children in that group?",
+          "options": [
+            "6–10 years",
+            "11–13 years",
+            "14–15 years",
+            "16–18 years"
           ],
           "answer": 2,
-          "explanation": "Cerebrospinal fluid fills the spaces around the brain and acts as a shock absorber."
+          "explanation": "Net Attendance Ratio is defined for children of the 14–15 years age group attending school."
         },
         {
-          "q": "Receptors responsible for detecting taste are called:",
+          "q": "Why does Kerala have a lower Infant Mortality Rate compared to Haryana?",
           "options": [
-            "Olfactory receptors",
-            "Gustatory receptors",
-            "Thermoreceptors",
-            "Photoreceptors"
-          ],
-          "answer": 1,
-          "explanation": "Gustatory receptors detect taste, whereas olfactory receptors detect smell."
-        },
-        {
-          "q": "The movement of sunflower towards sunlight is an example of:",
-          "options": [
-            "Geotropism",
-            "Phototropism",
-            "Hydrotropism",
-            "Chemotropism"
-          ],
-          "answer": 1,
-          "explanation": "Phototropism is directional growth movement in response to the stimulus of light."
-        },
-        {
-          "q": "The movement of a pollen tube towards the ovule is an example of:",
-          "options": [
-            "Chemotropism",
-            "Phototropism",
-            "Geotropism",
-            "Thigmotropism"
-          ],
-          "answer": 0,
-          "explanation": "Chemotropism is directional plant growth in response to chemical stimuli, such as pollen tube elongation."
-        },
-        {
-          "q": "The folding up and drooping of leaves in 'Touch-me-not' (Mimosa pudica) is due to:",
-          "options": [
-            "Directional growth",
-            "Change in the amount of water in cells",
-            "Chemical synthesis of auxin",
-            "Cell division at the leaf tip"
-          ],
-          "answer": 1,
-          "explanation": "Plant cells change shape by changing their water content (turgor pressure), resulting in rapid swelling or shrinking."
-        },
-        {
-          "q": "Which plant hormone is synthesised at the shoot tip and promotes cell elongation?",
-          "options": [
-            "Cytokinin",
-            "Auxin",
-            "Abscisic acid",
-            "Gibberellin"
-          ],
-          "answer": 1,
-          "explanation": "Auxin is produced at the shoot tip and promotes cell elongation towards the shady side."
-        },
-        {
-          "q": "Which phytohormone is primarily responsible for promoting cell division in fruits and seeds?",
-          "options": [
-            "Cytokinin",
-            "Abscisic acid",
-            "Auxin",
-            "Ethylene"
-          ],
-          "answer": 0,
-          "explanation": "Cytokinins promote cell division and are naturally present in high concentrations in rapidly dividing regions."
-        },
-        {
-          "q": "Which plant hormone acts as a growth inhibitor and causes wilting of leaves?",
-          "options": [
-            "Gibberellin",
-            "Auxin",
-            "Abscisic acid",
-            "Cytokinin"
+            "Higher per capita income",
+            "Better geographical climate",
+            "Adequate provision of basic health and educational facilities",
+            "Abundance of natural resources"
           ],
           "answer": 2,
-          "explanation": "Abscisic acid (ABA) inhibits growth and causes stress responses such as the wilting and falling of leaves."
+          "explanation": "Kerala has a low IMR because it has adequate basic public provisions for health and education."
         },
         {
-          "q": "Iodine is necessary for the thyroid gland to produce which hormone?",
+          "q": "Which of the following cannot be bought directly with money?",
           "options": [
-            "Insulin",
-            "Thyroxin",
-            "Adrenaline",
-            "Estrogen"
+            "Luxury cars",
+            "Pollution-free environment",
+            "Modern houses",
+            "Packaged food"
           ],
           "answer": 1,
-          "explanation": "Iodine is an essential mineral component needed for the synthesis of thyroxin hormone."
+          "explanation": "Money cannot buy a pollution-free environment or ensure disease-free living without community action."
         },
         {
-          "q": "Deficiency of iodine in the diet commonly leads to which disorder?",
+          "q": "What does PDS stand for in the context of public facilities?",
           "options": [
-            "Diabetes",
-            "Goitre",
-            "Dwarfism",
-            "Gigantism"
+            "Public Development Scheme",
+            "Public Distribution System",
+            "Private Delivery Service",
+            "People's Democratic System"
           ],
           "answer": 1,
-          "explanation": "A deficiency of iodine leads to goitre, characterized by an enlarged, swollen neck region."
+          "explanation": "PDS stands for Public Distribution System, which supplies rationed food grains to citizens."
         },
         {
-          "q": "Which gland is responsible for the secretion of growth hormone?",
+          "q": "Body Mass Index (BMI) is calculated by dividing weight in kilograms by:",
           "options": [
-            "Pituitary gland",
-            "Thyroid gland",
-            "Pancreas",
-            "Adrenal gland"
+            "Square of height in metres",
+            "Height in centimetres",
+            "Square root of height in metres",
+            "Cube of height in metres"
           ],
           "answer": 0,
-          "explanation": "The pituitary gland, located at the base of the brain, secretes growth hormone."
+          "explanation": "BMI is calculated by taking weight in kg and dividing it by the square of the height in metres."
         },
         {
-          "q": "A deficiency of insulin hormone causes which condition?",
+          "q": "According to nutritionists, an adult having a BMI of less than 18.5 is considered:",
           "options": [
-            "Goitre",
-            "Diabetes",
-            "Gigantism",
-            "Acromegaly"
+            "Overweight",
+            "Undernourished",
+            "Normal",
+            "Obese"
           ],
           "answer": 1,
-          "explanation": "Insulin regulates blood glucose; its insufficient production results in high blood sugar levels (diabetes)."
+          "explanation": "A BMI below 18.5 indicates that a person is undernourished."
         },
         {
-          "q": "Which hormone prepares the animal body to face 'fight or flight' emergency situations?",
+          "q": "An adult whose BMI is more than 25 is classified as:",
           "options": [
-            "Adrenaline",
-            "Thyroxin",
-            "Growth hormone",
-            "Insulin"
-          ],
-          "answer": 0,
-          "explanation": "Adrenaline is secreted directly into the blood by the adrenal glands to prepare the body for intense physical action."
-        },
-        {
-          "q": "Which endocrine gland secretes the hormone insulin?",
-          "options": [
-            "Adrenal gland",
-            "Pancreas",
-            "Thyroid gland",
-            "Pituitary gland"
-          ],
-          "answer": 1,
-          "explanation": "The pancreas produces insulin to regulate blood sugar levels."
-        },
-        {
-          "q": "Which male sex hormone is responsible for development of secondary sexual characteristics?",
-          "options": [
-            "Estrogen",
-            "Progesterone",
-            "Testosterone",
-            "Insulin"
+            "Undernourished",
+            "Healthy",
+            "Overweight",
+            "Extremely fit"
           ],
           "answer": 2,
-          "explanation": "Testosterone, produced by the testes, regulates sperm production and changes associated with puberty in males."
+          "explanation": "A person with a BMI greater than 25 is considered overweight."
         },
         {
-          "q": "The timing and amount of hormone released by endocrine glands are regulated by:",
+          "q": "Groundwater is an example of which category of resources?",
           "options": [
-            "Reflex actions",
-            "Feedback mechanisms",
-            "Photosynthesis",
-            "Enzyme synthesis"
+            "Non-renewable resources",
+            "Renewable resources",
+            "Exhaustible resources",
+            "Synthetic resources"
           ],
           "answer": 1,
-          "explanation": "Feedback mechanisms monitor body conditions (e.g., blood glucose levels) to regulate hormone release precisely."
+          "explanation": "Groundwater is replenished by nature through rainfall and is a renewable resource."
+        },
+        {
+          "q": "Crude oil is classified as which type of resource?",
+          "options": [
+            "Renewable resource",
+            "Non-renewable resource",
+            "Inexhaustible resource",
+            "Biotic replenishable resource"
+          ],
+          "answer": 1,
+          "explanation": "Crude oil reserves are fixed and non-renewable; once consumed, they cannot be replaced."
+        },
+        {
+          "q": "Sustainable development primarily focuses on:",
+          "options": [
+            "Maximising short-term economic profit",
+            "Development without damaging the environment and keeping future needs in mind",
+            "Exploiting non-renewable resources rapidly",
+            "Industrialisation at all costs"
+          ],
+          "answer": 1,
+          "explanation": "Sustainable development meets present needs without compromising the ability of future generations to meet theirs."
+        },
+        {
+          "q": "In which region of India is groundwater severely overused due to agricultural intensification?",
+          "options": [
+            "North-eastern hill states",
+            "Western Uttar Pradesh and Punjab",
+            "Thar Desert",
+            "Chota Nagpur Plateau"
+          ],
+          "answer": 1,
+          "explanation": "Groundwater overuse is particularly acute in agriculturally prosperous areas like Punjab and Western UP."
+        },
+        {
+          "q": "Why is total income not an appropriate measure to compare the development levels of different countries?",
+          "options": [
+            "Different countries have different currencies",
+            "Countries have different population sizes",
+            "Income data is confidential",
+            "Total income does not account for taxes"
+          ],
+          "answer": 1,
+          "explanation": "Because countries have different populations, total income does not show what an average citizen is likely to earn."
+        },
+        {
+          "q": "Besides income, which of the following is an essential non-material goal for people?",
+          "options": [
+            "Gold reserves",
+            "Equal treatment and freedom",
+            "Higher salary",
+            "Expensive assets"
+          ],
+          "answer": 1,
+          "explanation": "Non-material goals like equal treatment, security, freedom, and respect are vital components of development."
+        },
+        {
+          "q": "An industrialist wanting more dams to generate electricity while tribals oppose displacement illustrates:",
+          "options": [
+            "Common development goals",
+            "Conflicting development goals",
+            "Sustainable resource planning",
+            "Uniform national progress"
+          ],
+          "answer": 1,
+          "explanation": "Dams may benefit industrialists but submerge tribal lands, showing that goals can conflict."
+        },
+        {
+          "q": "Which neighbouring country of India ranked higher than India in the HDI ranking presented in the chapter?",
+          "options": [
+            "Nepal",
+            "Pakistan",
+            "Sri Lanka",
+            "Bangladesh"
+          ],
+          "answer": 2,
+          "explanation": "Sri Lanka has consistently ranked higher than India in Human Development Index indicators."
+        },
+        {
+          "q": "Life Expectancy at birth denotes:",
+          "options": [
+            "Average expected length of life of a person at birth",
+            "Maximum age achieved in a country",
+            "Total years lived by senior citizens",
+            "Infant survival rate after 5 years"
+          ],
+          "answer": 0,
+          "explanation": "Life expectancy at birth indicates the average number of years a newborn is expected to live."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 6: Control and Coordination — Board Level",
+      "topic": "Ch 1: Development — Board Level",
       "questions": [
         {
-          "q": "Which of the following is the correct sequence of the flow of an electrical impulse in a neuron?",
+          "q": "Assume a country has 4 families. The incomes of three families are ₹4,000, ₹7,000, and ₹3,000. If the average per capita income is ₹5,000, what is the income of the fourth family?",
           "options": [
-            "Dendrite → Axon → Cell body → Axonal end",
-            "Axonal end → Axon → Cell body → Dendrite",
-            "Dendrite → Cell body → Axon → Axonal end",
-            "Cell body → Dendrite → Axon → Axonal end"
+            "₹7,500",
+            "₹6,000",
+            "₹2,000",
+            "₹5,000"
+          ],
+          "answer": 1,
+          "explanation": "Total income needed = 4 × ₹5,000 = ₹20,000. Fourth family income = ₹20,000 - (₹4,000 + ₹7,000 + ₹3,000) = ₹6,000."
+        },
+        {
+          "q": "Country A and Country B have identical average incomes of ₹20,000. In Country A, all citizens earn between ₹18,000 and ₹22,000. In Country B, four citizens earn ₹500 and one earns ₹98,000. Which inference is correct?",
+          "options": [
+            "Country B has a higher standard of living than Country A.",
+            "Average income hides gross disparities in income distribution.",
+            "Country B has no poor citizens.",
+            "Average income always accurately reflects personal welfare."
+          ],
+          "answer": 1,
+          "explanation": "Per capita income hides extreme disparities, making a highly unequal country appear equal to an egalitarian one on average."
+        },
+        {
+          "q": "A person has a body weight of 36 kg and a height of 1.5 metres. Based on the Body Mass Index (BMI) criterion, which category does this adult fall into?",
+          "options": [
+            "Severely overweight",
+            "Normal weight",
+            "Undernourished",
+            "Obese"
           ],
           "answer": 2,
-          "explanation": "Impulses are acquired at the dendritic tip, travel to the cell body, then along the axon to its terminal end."
+          "explanation": "BMI = 36 / (1.5 × 1.5) = 16 kg/m², which is below the 18.5 threshold, indicating undernourishment."
         },
         {
-          "q": "At a chemical synapse, conversion of the electrical signal to a chemical signal occurs at the:",
+          "q": "An adult male has a height of 1.6 metres and a weight of 72 kg. What is his BMI status?",
           "options": [
-            "Dendritic tip",
-            "Axonal end",
-            "Cell body",
-            "Nuclear membrane"
-          ],
-          "answer": 1,
-          "explanation": "At the axonal end of a neuron, electrical impulses trigger the release of chemicals across the synapse."
-        },
-        {
-          "q": "In a reflex arc, if the motor neuron is severed, what will be the immediate consequence?",
-          "options": [
-            "Receptor cannot detect stimulus",
-            "Sensory neuron cannot carry impulse to spinal cord",
-            "Effector muscle fails to respond",
-            "Brain stops processing all signals"
+            "Undernourished (< 18.5)",
+            "Normal weight (18.5 - 24.9)",
+            "Overweight (> 25)",
+            "Extremely underweight"
           ],
           "answer": 2,
-          "explanation": "A motor neuron carries the response command from the CNS to the effector; severing it stops the muscle response."
+          "explanation": "BMI = 72 / (1.6 × 1.6) = 28.125 kg/m², which exceeds 25, classifying the person as overweight."
         },
         {
-          "q": "A person has difficulty maintaining balance and cannot walk along a straight line after an injury. Which brain region is damaged?",
+          "q": "Country X and Country Y have identical national incomes. However, the population of Country X is double that of Country Y. What is the relation between their Per Capita Incomes (PCI)?",
           "options": [
-            "Cerebrum",
-            "Cerebellum",
-            "Medulla",
-            "Pons"
+            "PCI of X is equal to PCI of Y",
+            "PCI of X is half of PCI of Y",
+            "PCI of X is double that of PCI of Y",
+            "PCI of X is four times that of PCI of Y"
           ],
           "answer": 1,
-          "explanation": "The cerebellum in the hindbrain is responsible for precision of voluntary actions and maintaining body posture and balance."
+          "explanation": "Per capita income equals total national income divided by population; doubling the population halves the per capita income."
         },
         {
-          "q": "Which part of the human brain controls involuntary actions like salivation, vomiting, and blood pressure?",
+          "q": "A country has five families earning ₹10,000, ₹20,000, ₹30,000, ₹40,000, and ₹X. If the mean per capita income is ₹30,000, what is the value of X?",
           "options": [
-            "Medulla in hindbrain",
-            "Cerebrum in forebrain",
-            "Cerebellum in hindbrain",
-            "Hypothalamus in midbrain"
-          ],
-          "answer": 0,
-          "explanation": "Involuntary actions including blood pressure, salivation, and vomiting are controlled by the medulla in the hindbrain."
-        },
-        {
-          "q": "The sensation of feeling full (hunger satiety) is controlled by a specialized centre located in the:",
-          "options": [
-            "Forebrain",
-            "Midbrain",
-            "Hindbrain",
-            "Spinal cord"
-          ],
-          "answer": 0,
-          "explanation": "The centre associated with hunger and feeling full is located in a separate part of the forebrain."
-        },
-        {
-          "q": "How does a tendril of a pea plant coil around an object it comes in contact with?",
-          "options": [
-            "Contact side grows faster due to auxin accumulation",
-            "Side away from contact grows faster as auxin diffuses there",
-            "Both sides stop growing entirely",
-            "Cells in contact lose water and shrink instantly"
-          ],
-          "answer": 1,
-          "explanation": "Auxin diffuses towards the side away from contact, causing rapid cell elongation there and bending the tendril around the support."
-        },
-        {
-          "q": "Growth of a pollen tube towards an ovule during fertilization is an example of:",
-          "options": [
-            "Hydrotropism",
-            "Chemotropism",
-            "Phototropism",
-            "Geotropism"
-          ],
-          "answer": 1,
-          "explanation": "Pollen tube growth directed by chemicals released by the ovule is a classic example of chemotropism."
-        },
-        {
-          "q": "The droop of leaves in Mimosa pudica upon touch is fast because it involves:",
-          "options": [
-            "Directional cell growth mediated by auxins",
-            "Change in water amount causing turgor changes",
-            "Breakdown of cell walls in petiole",
-            "Release of abscisic acid causing wilting"
-          ],
-          "answer": 1,
-          "explanation": "Cells in Mimosa change shape by changing the amount of water in them, resulting in swelling or shrinking."
-        },
-        {
-          "q": "Which phytohormone promotes cell division and is present in higher concentrations in fruits and seeds?",
-          "options": [
-            "Auxin",
-            "Gibberellin",
-            "Cytokinin",
-            "Abscisic acid"
+            "₹30,000",
+            "₹40,000",
+            "₹50,000",
+            "₹60,000"
           ],
           "answer": 2,
-          "explanation": "Cytokinins naturally promote cell division and are concentrated in areas of rapid division like fruits and seeds."
+          "explanation": "Total income needed = 5 × ₹30,000 = ₹1,50,000. Sum of known incomes is ₹1,00,000, so X = ₹50,000."
         },
         {
-          "q": "During acute drought, wilting of leaves in plants is primarily promoted by:",
+          "q": "A builder wants to build a multi-storey dam for electricity generation, but local tribals protest because it submerges their land. This situation demonstrates that:",
           "options": [
-            "Abscisic acid",
-            "Gibberellin",
-            "Auxin",
-            "Cytokinin"
-          ],
-          "answer": 0,
-          "explanation": "Abscisic acid is a plant growth inhibitor that causes stomatal closure and wilting of leaves during stress."
-        },
-        {
-          "q": "Why is the use of iodised salt advised for preventing goitre?",
-          "options": [
-            "Iodine stimulates growth hormone secretion",
-            "Iodine is essential for thyroid gland to make thyroxin",
-            "Iodine directly digests carbohydrates in the body",
-            "Iodine regulates insulin levels in the pancreas"
+            "Developmental goals are always non-conflicting.",
+            "What may be development for one may be destructive for another.",
+            "Tribals do not require economic development.",
+            "Industrialists and tribals have identical developmental aspirations."
           ],
           "answer": 1,
-          "explanation": "Iodine is necessary for the thyroid gland to synthesize thyroxin, which regulates metabolism."
+          "explanation": "People have conflicting developmental goals; large infrastructure projects may benefit industrialists while displacing marginalized locals."
         },
         {
-          "q": "Under sudden stress, the hormone adrenaline prepares the body for action by causing:",
+          "q": "Haryana has a higher per capita income than Kerala, yet Kerala ranks higher on the Human Development Index. What primarily explains this discrepancy?",
           "options": [
-            "Decreased heart rate and reduced blood flow to muscles",
-            "Increased breathing rate and reduced blood flow to digestive system",
-            "Constriction of rib muscles and diaphragm",
-            "Decrease in blood sugar levels"
+            "Kerala has a much higher infant mortality rate than Haryana.",
+            "Income alone cannot ensure adequate provisioning of health and educational facilities.",
+            "Haryana allocates all its income to building schools and hospitals.",
+            "Kerala has larger reserves of crude oil and minerals."
           ],
           "answer": 1,
-          "explanation": "Adrenaline redirects blood from the digestive system/skin to skeletal muscles and increases breathing and heart rates."
+          "explanation": "Money cannot buy all essential public goods; Kerala has superior public healthcare and education systems despite lower per capita income."
         },
         {
-          "q": "In the negative feedback mechanism of blood sugar regulation, a rise in blood glucose induces:",
+          "q": "What is the exact definition of 'Infant Mortality Rate' (IMR)?",
           "options": [
-            "Pancreatic cells to produce more insulin",
-            "Liver cells to secrete glucagon",
-            "Thyroid gland to secrete more thyroxin",
-            "Pituitary gland to release growth hormone"
-          ],
-          "answer": 0,
-          "explanation": "High blood glucose is detected by beta cells of the pancreas, which respond by producing more insulin."
-        },
-        {
-          "q": "Which structural feature protects the spinal cord from mechanical damage?",
-          "options": [
-            "Cranium",
-            "Vertebral column",
-            "Rib cage",
-            "Pelvic girdle"
+            "Number of children dying before age 5 per 1,000 live births",
+            "Number of children dying before completing one year of age per 1,000 live births",
+            "Number of children dying before completing one year of age per 100 live births",
+            "Percentage of infants dying due to malnutrition annually"
           ],
           "answer": 1,
-          "explanation": "The spinal cord lies within and is protected by the bony vertebral column (backbone)."
+          "explanation": "IMR indicates the number of children that die before completing one year of age per 1,000 live children born in that particular year."
         },
         {
-          "q": "Why cannot electrical impulses alone serve all communication needs in multicellular animals?",
+          "q": "How does the Census of India define the 'Literacy Rate'?",
           "options": [
-            "Electrical impulses travel too slowly across neurons",
-            "Impulses reach only cells connected by nervous tissue, not every cell",
-            "Impulses cannot generate chemical changes",
-            "Electrical impulses permanently damage axon membranes"
+            "Proportion of literate population in the 5 and above age group",
+            "Proportion of literate population in the 7 and above age group",
+            "Proportion of children completing secondary education",
+            "Proportion of adult population capable of signing their name"
           ],
           "answer": 1,
-          "explanation": "Nervous tissue does not connect to every single cell, whereas chemical signals can diffuse body-wide."
+          "explanation": "Literacy Rate measures the proportion of literate population in the 7-and-above age group."
         },
         {
-          "q": "Olfactory receptors and gustatory receptors in humans are responsible for detecting, respectively:",
+          "q": "What does the 'Net Attendance Ratio' measure?",
           "options": [
-            "Light and Sound",
-            "Smell and Taste",
-            "Taste and Smell",
-            "Touch and Pressure"
+            "Total students attending primary school irrespective of age",
+            "Percentage of total school-going children passing final exams",
+            "Number of children aged 14–15 attending school as a percentage of total children in that age group",
+            "Proportion of children aged 6–10 who never dropped out of primary school"
+          ],
+          "answer": 2,
+          "explanation": "Net Attendance Ratio is the total number of children of age group 14 and 15 years attending school as a percentage of total children in that age group."
+        },
+        {
+          "q": "Which criterion is exclusively used by the World Bank in its World Development Reports to classify countries into income categories?",
+          "options": [
+            "Gross Domestic Product at factor cost",
+            "Per Capita Income (Average Income)",
+            "Human Development Index value",
+            "Literacy and Life Expectancy Rates"
           ],
           "answer": 1,
-          "explanation": "Olfactory receptors detect smell, while gustatory receptors detect taste."
+          "explanation": "The World Bank classifies countries solely on the basis of Per Capita Income (in US Dollars)."
         },
         {
-          "q": "A potted plant is placed horizontally. What tropic responses will be exhibited by its shoot and root?",
+          "q": "Unlike the World Bank, which set of parameters is combined by the UNDP in its Human Development Report?",
           "options": [
-            "Shoot: negatively geotropic; Root: positively geotropic",
-            "Shoot: positively geotropic; Root: negatively geotropic",
-            "Both shoot and root are positively geotropic",
-            "Both shoot and root are negatively geotropic"
-          ],
-          "answer": 0,
-          "explanation": "Shoots grow upwards away from gravity (negatively geotropic), while roots grow downwards towards gravity (positively geotropic)."
-        },
-        {
-          "q": "A dwarf individual has normal intelligence and body proportions. This condition is most likely caused by deficiency of:",
-          "options": [
-            "Thyroxin in adulthood",
-            "Growth hormone during childhood",
-            "Insulin during infancy",
-            "Adrenaline during puberty"
+            "Per Capita Income, Defense Spending, and Export Volume",
+            "Educational levels, Health status, and Per Capita Income",
+            "Industrial output, Agricultural yield, and Poverty headcount",
+            "Employment rate, Foreign exchange reserves, and Infrastructure"
           ],
           "answer": 1,
-          "explanation": "Deficiency of growth hormone secreted by the pituitary gland during childhood results in dwarfism."
+          "explanation": "UNDP evaluates development using a composite of educational attainment, life expectancy (health), and per capita income."
         },
         {
-          "q": "Why is the transmission of a nerve impulse across a synapse strictly unidirectional?",
+          "q": "According to the HDR comparison of India and its neighbours, which country has a higher HDI rank and higher per capita income than India despite having a far smaller economy?",
           "options": [
-            "Myelin sheath is absent on dendrites",
-            "Neurotransmitter chemicals are released only from the axon terminal",
-            "Electrical currents can only flow backwards in a circuit",
-            "Dendrites actively repel incoming electrical signals"
-          ],
-          "answer": 1,
-          "explanation": "Synaptic vesicles containing neurotransmitters are present only at axonal terminals, ensuring unidirectional flow."
-        },
-        {
-          "q": "Which fluid fills the spaces within the brain and acts as a mechanical shock absorber?",
-          "options": [
-            "Synovial fluid",
-            "Cerebrospinal fluid",
-            "Pericardial fluid",
-            "Pleural fluid"
-          ],
-          "answer": 1,
-          "explanation": "The brain is cushioned inside a fluid-filled balloon containing cerebrospinal fluid (CSF) for shock absorption."
-        },
-        {
-          "q": "Identify the mismatched pair of endocrine gland and its corresponding hormone:",
-          "options": [
-            "Testis - Testosterone",
-            "Ovary - Estrogen",
-            "Pancreas - Insulin",
-            "Pituitary - Thyroxin"
+            "Nepal",
+            "Pakistan",
+            "Bangladesh",
+            "Sri Lanka"
           ],
           "answer": 3,
-          "explanation": "Thyroxin is secreted by the thyroid gland, not the pituitary gland."
+          "explanation": "Sri Lanka ranks substantially higher than India in HDI and per capita income in South Asia."
         },
         {
-          "q": "Which of the following movements in plants is non-directional and independent of growth?",
+          "q": "A region in western Uttar Pradesh is experiencing severe decline in water tables due to excessive tube-well irrigation. This is an example of:",
           "options": [
-            "Bending of a shoot towards light",
-            "Drooping of Mimosa pudica leaflets on touch",
-            "Downward growth of primary roots",
-            "Movement of sunflower following the sun"
-          ],
-          "answer": 1,
-          "explanation": "The thigmonastic response of Mimosa pudica involves turgor changes and is completely independent of growth."
-        },
-        {
-          "q": "After a neuron transmits an electrical impulse, it cannot immediately generate another because:",
-          "options": [
-            "The cell body loses its nucleus permanently",
-            "The cell needs time to reset its chemical and electrical mechanisms",
-            "Neurotransmitters permanently block the dendrite receptors",
-            "The axon completely exhausts its cytoplasmic content"
-          ],
-          "answer": 1,
-          "explanation": "Once an impulse is generated and transmitted, the cell requires a brief period to reset its ionic/chemical mechanisms."
-        },
-        {
-          "q": "When a seedling is illuminated by unidirectional light from the right side, auxin accumulates:",
-          "options": [
-            "Equally on all sides of the stem",
-            "On the right (illuminated) side of the shoot",
-            "On the left (shaded) side of the shoot",
-            "Only in the root elongation zone"
+            "Sustainable management of natural flow resources",
+            "Depletion of a non-renewable mineral resource",
+            "Overuse of a renewable natural resource beyond its replenishment rate",
+            "Underutilization of potential ground aquifers"
           ],
           "answer": 2,
-          "explanation": "Auxin diffuses towards the shaded side of the shoot, stimulating greater cell elongation there and bending the shoot towards the light."
+          "explanation": "Groundwater is a renewable resource, but extracting it faster than rain can replenish it results in overuse."
+        },
+        {
+          "q": "Why is crude oil considered a non-renewable resource in the context of sustainable development?",
+          "options": [
+            "It cannot be transported to developing nations efficiently.",
+            "Its fixed stock takes millions of years to form and cannot be quickly replenished.",
+            "It dissolves completely when coming in contact with water.",
+            "It is owned exclusively by high-income countries."
+          ],
+          "answer": 1,
+          "explanation": "Crude oil is a non-renewable resource with a finite stock that cannot be replenished once consumed."
+        },
+        {
+          "q": "What does 'Life Expectancy at birth' denote?",
+          "options": [
+            "Average age up to which citizens in a country actually survive retirement",
+            "Average expected length of life of a person at the time of birth",
+            "Maximum age recorded among elderly citizens in a nation",
+            "Total number of years a mother lives after delivering her first child"
+          ],
+          "answer": 1,
+          "explanation": "Life expectancy at birth denotes the average expected length of life of a person at the time of birth."
+        },
+        {
+          "q": "Which of the following is a non-material goal that people seek alongside high income?",
+          "options": [
+            "Higher salary bonus",
+            "Equal treatment and freedom",
+            "More gold jewellery",
+            "A bigger apartment"
+          ],
+          "answer": 1,
+          "explanation": "Besides income, people seek non-material aspects of life such as equality, freedom, security, and respect."
+        },
+        {
+          "q": "Why is the Public Distribution System (PDS) considered a vital public facility?",
+          "options": [
+            "It allows private traders to hoard staple food grains legally.",
+            "It ensures food security and maintains nutritional health at subsidized rates.",
+            "It replaces the need for schools and hospitals in rural areas.",
+            "It generates foreign direct investment for state governments."
+          ],
+          "answer": 1,
+          "explanation": "PDS supplies essential food grains at affordable prices, directly protecting the nutritional and health status of lower-income groups."
+        },
+        {
+          "q": "Why are incomes of different countries converted to US Dollars using Purchasing Power Parity (PPP) in UNDP comparisons?",
+          "options": [
+            "To artificially inflate the economic size of developing nations",
+            "Because the US dollar is the only valid currency worldwide",
+            "To ensure that one dollar buys the same basket of goods and services in any country",
+            "To comply with international tax laws enforced by the WTO"
+          ],
+          "answer": 2,
+          "explanation": "Using PPP allows realistic comparisons by measuring what a given amount of money can actually purchase inside each domestic economy."
+        },
+        {
+          "q": "Which scenario best highlights the principle that 'collective provision is cheaper and more effective'?",
+          "options": [
+            "Every resident in a colony hiring their own personal armed bodyguard",
+            "A housing society hiring a single security service for the whole gate",
+            "Each household digging its own independent sewage treatment pit",
+            "Each family operating an independent thermal power generator"
+          ],
+          "answer": 1,
+          "explanation": "Collective security or public provisioning is far more cost-effective and viable than individual private provisions."
+        },
+        {
+          "q": "A landless rural labourer's primary developmental goal is most likely to be:",
+          "options": [
+            "Cheaper foreign education for his children",
+            "More days of work and better daily wages",
+            "Higher support prices for wheat produce",
+            "Modern combine harvesters on rent"
+          ],
+          "answer": 1,
+          "explanation": "For a landless rural labourer, survival and basic prosperity depend directly on more days of work and fair wages."
+        },
+        {
+          "q": "If rich farmers in Punjab demand higher Minimum Support Prices (MSP) for crops, and poor urban workers want cheaper flour prices, this shows that:",
+          "options": [
+            "Different groups of people can have conflicting development desires.",
+            "Both groups share the exact same national development priority.",
+            "Economic growth naturally harmonizes all social conflicts.",
+            "Urban workers do not consume wheat products."
+          ],
+          "answer": 0,
+          "explanation": "An increase in food grain prices benefits crop-producing farmers but penalizes urban consumers, highlighting conflicting interests."
+        },
+        {
+          "q": "'We have not inherited the world from our forefathers; we have borrowed it from our children.' This famous environmental adage underpins which concept?",
+          "options": [
+            "Per Capita Income Maximization",
+            "Gross National Product Growth",
+            "Sustainable Development",
+            "Unrestricted Natural Resource Exploitation"
+          ],
+          "answer": 2,
+          "explanation": "Sustainable development demands that current growth does not compromise the resources and welfare of future generations."
+        },
+        {
+          "q": "In Tamil Nadu, 90% of rural people use ration shops, whereas in Jharkhand, only 20% do so. Which outcome is directly predictable from this data?",
+          "options": [
+            "Jharkhand will have lower child undernourishment than Tamil Nadu.",
+            "People in Tamil Nadu will likely have better nutritional and health indicators.",
+            "Tamil Nadu's agricultural yield will drastically collapse.",
+            "Jharkhand will automatically surpass Tamil Nadu in per capita income."
+          ],
+          "answer": 1,
+          "explanation": "Effective functioning of PDS directly correlates with better nutritional and health outcomes among the rural population."
         }
       ]
     }
