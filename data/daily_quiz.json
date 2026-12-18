@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-17",
-  "display_date": "17 Dec 2026 (Thursday)",
-  "subject": "SST (Economics)",
-  "chapter": "Ch 1: Development",
+  "date": "2026-12-18",
+  "display_date": "18 Dec 2026 (Friday)",
+  "subject": "Hindi",
+  "chapter": "व्याकरण: रचना के आधार पर वाक्य भेद, वाच्य और पद परिचय",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 1: Development — Core Concepts",
+      "topic": "व्याकरण: रचना के आधार पर वाक्य भेद, वाच्य और पद परिचय — Core Concepts",
       "questions": [
         {
-          "q": "What is the most common indicator used to compare the economic development of different nations?",
+          "q": "रचना के आधार पर वाक्य के कितने भेद होते हैं?",
           "options": [
-            "Total Income",
-            "Per Capita Income",
-            "National Wealth",
-            "Population Growth"
+            "दो",
+            "तीन",
+            "चार",
+            "आठ"
           ],
           "answer": 1,
-          "explanation": "Per capita income (average income) is the primary criterion used to compare development among nations."
+          "explanation": "रचना के आधार पर वाक्य के तीन भेद होते हैं: सरल, संयुक्त और मिश्र वाक्य।"
         },
         {
-          "q": "Which international organisation publishes the annual World Development Report?",
+          "q": "जिस वाक्य में केवल एक ही मुख्य समापिका क्रिया होती है, उसे क्या कहते हैं?",
           "options": [
-            "United Nations",
-            "World Bank",
-            "International Monetary Fund",
-            "World Health Organization"
-          ],
-          "answer": 1,
-          "explanation": "The World Bank publishes the World Development Report using per capita income to classify countries."
-        },
-        {
-          "q": "Per capita income of a country is calculated by dividing total income of the country by its:",
-          "options": [
-            "Total area",
-            "Total working population",
-            "Total population",
-            "Adult population"
-          ],
-          "answer": 2,
-          "explanation": "Per capita income is calculated by dividing total national income by the total population."
-        },
-        {
-          "q": "What is a major limitation of using average income as the sole measure of development?",
-          "options": [
-            "It is difficult to compute",
-            "It hides disparities in distribution",
-            "It ignores industrial output",
-            "It changes too frequently"
-          ],
-          "answer": 1,
-          "explanation": "While averages are useful for comparison, they hide how income is distributed among people."
-        },
-        {
-          "q": "Which organisation publishes the Human Development Report (HDR)?",
-          "options": [
-            "World Bank",
-            "UNDP",
-            "UNESCO",
-            "UNICEF"
-          ],
-          "answer": 1,
-          "explanation": "The Human Development Report is published annually by the United Nations Development Programme (UNDP)."
-        },
-        {
-          "q": "Which set of indicators is used by the UNDP to measure the Human Development Index (HDI)?",
-          "options": [
-            "Income, defence, and trade",
-            "Health, education, and per capita income",
-            "Industrialisation, electricity, and water",
-            "Export, import, and gold reserves"
-          ],
-          "answer": 1,
-          "explanation": "UNDP compares countries based on educational levels, health status, and per capita income."
-        },
-        {
-          "q": "Developmental goals that clash with each other are known as:",
-          "options": [
-            "Shared goals",
-            "Conflicting goals",
-            "National goals",
-            "Universal goals"
-          ],
-          "answer": 1,
-          "explanation": "Goals can be conflicting when what is development for one group is destructive or undesirable for another."
-        },
-        {
-          "q": "What is meant by Infant Mortality Rate (IMR)?",
-          "options": [
-            "Deaths of children before age 5 per 1,000 live births",
-            "Deaths of children before age 1 per 1,000 live births",
-            "Deaths of mothers during childbirth per 1,000 births",
-            "Deaths of infants per 100 live births"
-          ],
-          "answer": 1,
-          "explanation": "IMR indicates the number of children that die before completing one year of age per 1,000 live births."
-        },
-        {
-          "q": "Literacy Rate measures the proportion of literate population in which age group?",
-          "options": [
-            "5 and above",
-            "7 and above",
-            "10 and above",
-            "14 and above"
-          ],
-          "answer": 1,
-          "explanation": "Literacy rate measures the proportion of the literate population in the 7 years and above age group."
-        },
-        {
-          "q": "Net Attendance Ratio is the total number of children attending school in which age group as a percentage of total children in that group?",
-          "options": [
-            "6–10 years",
-            "11–13 years",
-            "14–15 years",
-            "16–18 years"
-          ],
-          "answer": 2,
-          "explanation": "Net Attendance Ratio is defined for children of the 14–15 years age group attending school."
-        },
-        {
-          "q": "Why does Kerala have a lower Infant Mortality Rate compared to Haryana?",
-          "options": [
-            "Higher per capita income",
-            "Better geographical climate",
-            "Adequate provision of basic health and educational facilities",
-            "Abundance of natural resources"
-          ],
-          "answer": 2,
-          "explanation": "Kerala has a low IMR because it has adequate basic public provisions for health and education."
-        },
-        {
-          "q": "Which of the following cannot be bought directly with money?",
-          "options": [
-            "Luxury cars",
-            "Pollution-free environment",
-            "Modern houses",
-            "Packaged food"
-          ],
-          "answer": 1,
-          "explanation": "Money cannot buy a pollution-free environment or ensure disease-free living without community action."
-        },
-        {
-          "q": "What does PDS stand for in the context of public facilities?",
-          "options": [
-            "Public Development Scheme",
-            "Public Distribution System",
-            "Private Delivery Service",
-            "People's Democratic System"
-          ],
-          "answer": 1,
-          "explanation": "PDS stands for Public Distribution System, which supplies rationed food grains to citizens."
-        },
-        {
-          "q": "Body Mass Index (BMI) is calculated by dividing weight in kilograms by:",
-          "options": [
-            "Square of height in metres",
-            "Height in centimetres",
-            "Square root of height in metres",
-            "Cube of height in metres"
+            "सरल वाक्य",
+            "संयुक्त वाक्य",
+            "मिश्र वाक्य",
+            "उपवाक्य"
           ],
           "answer": 0,
-          "explanation": "BMI is calculated by taking weight in kg and dividing it by the square of the height in metres."
+          "explanation": "जिस वाक्य में एक उद्देश्य और एक ही मुख्य क्रिया (विधेय) हो, उसे सरल वाक्य कहते हैं।"
         },
         {
-          "q": "According to nutritionists, an adult having a BMI of less than 18.5 is considered:",
+          "q": "दो या दो से अधिक स्वतंत्र उपवाक्य जब समानाधिकरण समुच्चयबोधक (और, तथा, किंतु आदि) से जुड़े हों, तो वह क्या कहलाता है?",
           "options": [
-            "Overweight",
-            "Undernourished",
-            "Normal",
-            "Obese"
-          ],
-          "answer": 1,
-          "explanation": "A BMI below 18.5 indicates that a person is undernourished."
-        },
-        {
-          "q": "An adult whose BMI is more than 25 is classified as:",
-          "options": [
-            "Undernourished",
-            "Healthy",
-            "Overweight",
-            "Extremely fit"
+            "सरल वाक्य",
+            "मिश्र वाक्य",
+            "संयुक्त वाक्य",
+            "संज्ञा उपवाक्य"
           ],
           "answer": 2,
-          "explanation": "A person with a BMI greater than 25 is considered overweight."
+          "explanation": "समानाधिकरण योजकों से जुड़े दो स्वतंत्र उपवाक्य मिलकर संयुक्त वाक्य बनाते हैं।"
         },
         {
-          "q": "Groundwater is an example of which category of resources?",
+          "q": "'यदि परिश्रम करोगे, तो अवश्य सफल होगे।' यह किस प्रकार का वाक्य है?",
           "options": [
-            "Non-renewable resources",
-            "Renewable resources",
-            "Exhaustible resources",
-            "Synthetic resources"
-          ],
-          "answer": 1,
-          "explanation": "Groundwater is replenished by nature through rainfall and is a renewable resource."
-        },
-        {
-          "q": "Crude oil is classified as which type of resource?",
-          "options": [
-            "Renewable resource",
-            "Non-renewable resource",
-            "Inexhaustible resource",
-            "Biotic replenishable resource"
-          ],
-          "answer": 1,
-          "explanation": "Crude oil reserves are fixed and non-renewable; once consumed, they cannot be replaced."
-        },
-        {
-          "q": "Sustainable development primarily focuses on:",
-          "options": [
-            "Maximising short-term economic profit",
-            "Development without damaging the environment and keeping future needs in mind",
-            "Exploiting non-renewable resources rapidly",
-            "Industrialisation at all costs"
-          ],
-          "answer": 1,
-          "explanation": "Sustainable development meets present needs without compromising the ability of future generations to meet theirs."
-        },
-        {
-          "q": "In which region of India is groundwater severely overused due to agricultural intensification?",
-          "options": [
-            "North-eastern hill states",
-            "Western Uttar Pradesh and Punjab",
-            "Thar Desert",
-            "Chota Nagpur Plateau"
-          ],
-          "answer": 1,
-          "explanation": "Groundwater overuse is particularly acute in agriculturally prosperous areas like Punjab and Western UP."
-        },
-        {
-          "q": "Why is total income not an appropriate measure to compare the development levels of different countries?",
-          "options": [
-            "Different countries have different currencies",
-            "Countries have different population sizes",
-            "Income data is confidential",
-            "Total income does not account for taxes"
-          ],
-          "answer": 1,
-          "explanation": "Because countries have different populations, total income does not show what an average citizen is likely to earn."
-        },
-        {
-          "q": "Besides income, which of the following is an essential non-material goal for people?",
-          "options": [
-            "Gold reserves",
-            "Equal treatment and freedom",
-            "Higher salary",
-            "Expensive assets"
-          ],
-          "answer": 1,
-          "explanation": "Non-material goals like equal treatment, security, freedom, and respect are vital components of development."
-        },
-        {
-          "q": "An industrialist wanting more dams to generate electricity while tribals oppose displacement illustrates:",
-          "options": [
-            "Common development goals",
-            "Conflicting development goals",
-            "Sustainable resource planning",
-            "Uniform national progress"
-          ],
-          "answer": 1,
-          "explanation": "Dams may benefit industrialists but submerge tribal lands, showing that goals can conflict."
-        },
-        {
-          "q": "Which neighbouring country of India ranked higher than India in the HDI ranking presented in the chapter?",
-          "options": [
-            "Nepal",
-            "Pakistan",
-            "Sri Lanka",
-            "Bangladesh"
+            "सरल वाक्य",
+            "संयुक्त वाक्य",
+            "मिश्र वाक्य",
+            "आज्ञावाचक वाक्य"
           ],
           "answer": 2,
-          "explanation": "Sri Lanka has consistently ranked higher than India in Human Development Index indicators."
+          "explanation": "जिस वाक्य में एक प्रधान उपवाक्य और उस पर आश्रित उपवाक्य हो, वह मिश्र वाक्य कहलाता है।"
         },
         {
-          "q": "Life Expectancy at birth denotes:",
+          "q": "'की' योजक से प्रारंभ होने वाले आश्रित उपवाक्य प्रायः कौन-से होते हैं?",
           "options": [
-            "Average expected length of life of a person at birth",
-            "Maximum age achieved in a country",
-            "Total years lived by senior citizens",
-            "Infant survival rate after 5 years"
+            "संज्ञा उपवाक्य",
+            "विशेषण उपवाक्य",
+            "क्रियाविशेषण उपवाक्य",
+            "सर्वनाम उपवाक्य"
           ],
           "answer": 0,
-          "explanation": "Life expectancy at birth indicates the average number of years a newborn is expected to live."
+          "explanation": "संज्ञा आश्रित उपवाक्य प्रायः 'की' समुच्चयबोधक से प्रारंभ होते हैं।"
+        },
+        {
+          "q": "'जो लड़का कल आया था, वह बहुत होशियार है।' रेखांकित अंश किस उपवाक्य का उदाहरण है?",
+          "options": [
+            "संज्ञा उपवाक्य",
+            "विशेषण उपवाक्य",
+            "क्रियाविशेषण उपवाक्य",
+            "प्रधान उपवाक्य"
+          ],
+          "answer": 1,
+          "explanation": "यह उपवाक्य प्रधान उपवाक्य के संज्ञा शब्द 'लड़का' की विशेषता बता रहा है, अतः विशेषण उपवाक्य है।"
+        },
+        {
+          "q": "क्रियाविशेषण आश्रित उपवाक्य का मुख्य कार्य क्या होता है?",
+          "options": [
+            "कर्ता का अर्थ बताना",
+            "प्रधान उपवाक्य की क्रिया की विशेषता बताना",
+            "संज्ञा के स्थान पर प्रयुक्त होना",
+            "कर्म को निर्धारित करना"
+          ],
+          "answer": 1,
+          "explanation": "क्रियाविशेषण उपवाक्य प्रधान उपवाक्य की क्रिया के समय, स्थान, रीति आदि की विशेषता बताता है।"
+        },
+        {
+          "q": "'सूर्योदय होने पर अंधकार नष्ट हो गया।'—इसका संयुक्त वाक्य में सही रूपांतरण क्या होगा?",
+          "options": [
+            "जब सूर्योदय हुआ तब अंधकार नष्ट हो गया।",
+            "सूर्योदय हुआ और अंधकार नष्ट हो गया।",
+            "सूर्योदय होते ही अंधकार नष्ट हुआ।",
+            "क्योंकि सूर्योदय हुआ इसलिए अंधकार नष्ट हुआ।"
+          ],
+          "answer": 1,
+          "explanation": "'और' योजक द्वारा दोनों स्वतंत्र उपवाक्यों को जोड़कर संयुक्त वाक्य बनाया जाता है।"
+        },
+        {
+          "q": "क्रिया के जिस रूप से यह जाना जाए कि वाक्य में क्रिया का मुख्य विषय कर्ता, कर्म या भाव है, उसे क्या कहते हैं?",
+          "options": [
+            "कारक",
+            "वाच्य",
+            "काल",
+            "पद"
+          ],
+          "answer": 1,
+          "explanation": "क्रिया के विधान का विषय कर्ता, कर्म अथवा भाव होने के बोध को वाच्य कहते हैं।"
+        },
+        {
+          "q": "हिंदी व्याकरण में वाच्य के कुल कितने भेद होते हैं?",
+          "options": [
+            "दो",
+            "तीन",
+            "चार",
+            "पाँच"
+          ],
+          "answer": 1,
+          "explanation": "वाच्य के तीन भेद होते हैं: कर्तृवाच्य, कर्मवाच्य और भाववाच्य।"
+        },
+        {
+          "q": "कर्तृवाच्य में क्रिया का लिंग और वचन किसके अनुसार निर्धारित होता है?",
+          "options": [
+            "कर्म के अनुसार",
+            "कर्ता के अनुसार",
+            "भाव के अनुसार",
+            "क्रियाविशेषण के अनुसार"
+          ],
+          "answer": 1,
+          "explanation": "कर्तृवाच्य में क्रिया का सीधा संबंध कर्ता से होता है, इसलिए क्रिया कर्ता के अनुसार बदलती है।"
+        },
+        {
+          "q": "कर्मवाच्य की रचना केवल किस प्रकार की क्रियाओं से संभव है?",
+          "options": [
+            "केवल अकर्मक",
+            "केवल सकर्मक",
+            "अकर्मक और सकर्मक दोनों",
+            "द्विकर्मक रहित"
+          ],
+          "answer": 1,
+          "explanation": "कर्मवाच्य में कर्म की प्रधानता होती है, अतः यह केवल सकर्मक क्रियाओं से ही बन सकता है।"
+        },
+        {
+          "q": "भाववाच्य में क्रिया सदैव किस रूप में रहती है?",
+          "options": [
+            "अन्य पुरुष, पुल्लिंग, एकवचन",
+            "उत्तम पुरुष, स्त्रीलिंग, बहुवचन",
+            "मध्यम पुरुष, पुल्लिंग, एकवचन",
+            "कर्म के लिंग और वचन अनुसार"
+          ],
+          "answer": 0,
+          "explanation": "भाववाच्य में क्रिया सदा अकर्मक, अन्य पुरुष, पुल्लिंग तथा एकवचन में प्रयुक्त होती है।"
+        },
+        {
+          "q": "'रोगी से उठा नहीं जाता।' यह वाक्य किस वाच्य का उदाहरण है?",
+          "options": [
+            "कर्तृवाच्य",
+            "कर्मवाच्य",
+            "भाववाच्य",
+            "मिश्र वाच्य"
+          ],
+          "answer": 2,
+          "explanation": "यहाँ अकर्मक क्रिया है और असमर्थता का भाव प्रधान है, अतः यह भाववाच्य है।"
+        },
+        {
+          "q": "'माली द्वारा पौधे सींचे जाते हैं।' यह वाक्य किस वाच्य के अंतर्गत आता है?",
+          "options": [
+            "कर्तृवाच्य",
+            "कर्मवाच्य",
+            "भाववाच्य",
+            "अकर्मक वाच्य"
+          ],
+          "answer": 1,
+          "explanation": "यहाँ 'पौधे' कर्म प्रधान है और क्रिया कर्म के अनुसार है, अतः यह कर्मवाच्य है।"
+        },
+        {
+          "q": "'किसान फसल काटता है।'—इस वाक्य का कर्मवाच्य में सही रूप क्या होगा?",
+          "options": [
+            "किसान द्वारा फसल काटी जाती है।",
+            "किसान फसल को काटेगा।",
+            "किसान से फसल नहीं काटी जाती।",
+            "फसल किसान ने काट ली।"
+          ],
+          "answer": 0,
+          "explanation": "कर्मवाच्य में कर्ता के साथ 'द्वारा' जोड़कर क्रिया को कर्म ('फसल') के अनुसार 'काटी जाती है' किया जाएगा।"
+        },
+        {
+          "q": "जब कोई शब्द वाक्य में प्रयुक्त होकर व्याकरणिक नियमों में बँध जाता है, तो वह क्या कहलाता है?",
+          "options": [
+            "वर्ण",
+            "पद",
+            "ध्वनि",
+            "पदबंध"
+          ],
+          "answer": 1,
+          "explanation": "वाक्य में प्रयुक्त शब्द को 'पद' कहा जाता है क्योंकि वह व्याकरणिक नियमों से बँध जाता है।"
+        },
+        {
+          "q": "'पद परिचय' से क्या तात्पर्य है?",
+          "options": [
+            "वाक्य के पदों को अलग करना",
+            "वाक्य में प्रयुक्त पदों का व्याकरणिक परिचय देना",
+            "नए शब्दों का निर्माण करना",
+            "पदों का अर्थ स्पष्ट करना"
+          ],
+          "answer": 1,
+          "explanation": "वाक्य में आए प्रत्येक पद का व्याकरण की दृष्टि से पूर्ण परिचय देना ही पद परिचय कहलाता है।"
+        },
+        {
+          "q": "संज्ञा पद के परिचय में मुख्य रूप से किन बातों का उल्लेख किया जाता है?",
+          "options": [
+            "भेद, लिंग, वचन, कारक और क्रिया से संबंध",
+            "केवल लिंग और वचन",
+            "काल, वाच्य और पुरुष",
+            "उपसर्ग और प्रत्यय"
+          ],
+          "answer": 0,
+          "explanation": "संज्ञा पद परिचय में संज्ञा का भेद, उसका लिंग, वचन, कारक तथा अन्य पदों से संबंध बताया जाता है।"
+        },
+        {
+          "q": "'हम' पद का सही व्याकरणिक परिचय क्या होगा?",
+          "options": [
+            "पुरुषवाचक सर्वनाम (उत्तम पुरुष), बहुवचन",
+            "मध्यम पुरुषवाचक सर्वनाम, एकवचन",
+            "निजवाचक सर्वनाम, बहुवचन",
+            "निश्चयवाचक सर्वनाम, एकवचन"
+          ],
+          "answer": 0,
+          "explanation": "'हम' उत्तम पुरुषवाचक सर्वनाम का बहुवचन रूप है।"
+        },
+        {
+          "q": "विशेषण पद के परिचय में निम्नलिखित में से किसका उल्लेख आवश्यक होता है?",
+          "options": [
+            "धातु और काल",
+            "भेद, लिंग, वचन और विशेष्य",
+            "कारक और विभक्ति",
+            "वाच्य और पुरुष"
+          ],
+          "answer": 1,
+          "explanation": "विशेषण पद के परिचय में उसका भेद, लिंग, वचन और उसका विशेष्य बताना अनिवार्य होता है।"
+        },
+        {
+          "q": "क्रिया पद के परिचय में किन व्याकरणिक कोटियों का परिचय दिया जाता है?",
+          "options": [
+            "सकर्मक/अकर्मक, काल, वाच्य, लिंग, वचन, कर्ता/कर्म",
+            "केवल काल और कारक",
+            "केवल धातु और उपसर्ग",
+            "अव्यय और उसका भेद"
+          ],
+          "answer": 0,
+          "explanation": "क्रिया के परिचय में क्रिया का भेद (सकर्मक/अकर्मक), काल, वाच्य, लिंग, वचन और धातु का उल्लेख होता है।"
+        },
+        {
+          "q": "अव्यय (अविकारी) शब्दों के पद परिचय में मुख्य रूप से क्या बताया जाता है?",
+          "options": [
+            "लिंग, वचन और कारक",
+            "अव्यय का भेद और उससे संबंधित पद",
+            "केवल धातु रूप",
+            "पुरुष और वाच्य"
+          ],
+          "answer": 1,
+          "explanation": "अव्यय में लिंग, वचन, कारक का विकार नहीं होता, अतः केवल अव्यय का भेद और संबंधित पद बताया जाता है।"
+        },
+        {
+          "q": "'कछुआ धीरे-धीरे चलता है।' वाक्य में 'धीरे-धीरे' पद का परिचय क्या है?",
+          "options": [
+            "रीतिवाचक क्रियाविशेषण, 'चलता है' क्रिया की विशेषता",
+            "स्थानवाचक क्रियाविशेषण",
+            "गुणवाचक विशेषण, पुल्लिंग",
+            "परिमाणवाचक क्रियाविशेषण"
+          ],
+          "answer": 0,
+          "explanation": "'धीरे-धीरे' क्रिया के होने की रीति बता रहा है, अतः यह रीतिवाचक क्रियाविशेषण है।"
+        },
+        {
+          "q": "निम्नलिखित में से कौन-सा योजक संयुक्त वाक्य में प्रयुक्त नहीं होता (अर्थात व्यधिकरण योजक है)?",
+          "options": [
+            "और",
+            "परंतु",
+            "इसलिए",
+            "क्योंकि"
+          ],
+          "answer": 3,
+          "explanation": "'क्योंकि' व्यधिकरण समुच्चयबोधक है, जो मिश्र वाक्यों में कारण दर्शाने के लिए प्रयुक्त होता है।"
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 1: Development — Board Level",
+      "topic": "व्याकरण: रचना के आधार पर वाक्य भेद, वाच्य और पद परिचय — Board Level",
       "questions": [
         {
-          "q": "Assume a country has 4 families. The incomes of three families are ₹4,000, ₹7,000, and ₹3,000. If the average per capita income is ₹5,000, what is the income of the fourth family?",
+          "q": "'मैंने एक भिखारी को देखा जो बहुत दुर्बल था।' रचना के आधार पर इस वाक्य का भेद बताइए।",
           "options": [
-            "₹7,500",
-            "₹6,000",
-            "₹2,000",
-            "₹5,000"
-          ],
-          "answer": 1,
-          "explanation": "Total income needed = 4 × ₹5,000 = ₹20,000. Fourth family income = ₹20,000 - (₹4,000 + ₹7,000 + ₹3,000) = ₹6,000."
-        },
-        {
-          "q": "Country A and Country B have identical average incomes of ₹20,000. In Country A, all citizens earn between ₹18,000 and ₹22,000. In Country B, four citizens earn ₹500 and one earns ₹98,000. Which inference is correct?",
-          "options": [
-            "Country B has a higher standard of living than Country A.",
-            "Average income hides gross disparities in income distribution.",
-            "Country B has no poor citizens.",
-            "Average income always accurately reflects personal welfare."
-          ],
-          "answer": 1,
-          "explanation": "Per capita income hides extreme disparities, making a highly unequal country appear equal to an egalitarian one on average."
-        },
-        {
-          "q": "A person has a body weight of 36 kg and a height of 1.5 metres. Based on the Body Mass Index (BMI) criterion, which category does this adult fall into?",
-          "options": [
-            "Severely overweight",
-            "Normal weight",
-            "Undernourished",
-            "Obese"
+            "सरल वाक्य",
+            "संयुक्त वाक्य",
+            "मिश्र वाक्य",
+            "उपवाक्य"
           ],
           "answer": 2,
-          "explanation": "BMI = 36 / (1.5 × 1.5) = 16 kg/m², which is below the 18.5 threshold, indicating undernourishment."
+          "explanation": "इस वाक्य में एक प्रधान उपवाक्य तथा 'जो' योजक से जुड़ा एक आश्रित उपवाक्य है, अतः यह मिश्र वाक्य है।"
         },
         {
-          "q": "An adult male has a height of 1.6 metres and a weight of 72 kg. What is his BMI status?",
+          "q": "'गांधीजी ने कहा कि सदा सत्य बोलना चाहिए।' वाक्य में 'कि सदा सत्य बोलना चाहिए' किस प्रकार का आश्रित उपवाक्य है?",
           "options": [
-            "Undernourished (< 18.5)",
-            "Normal weight (18.5 - 24.9)",
-            "Overweight (> 25)",
-            "Extremely underweight"
-          ],
-          "answer": 2,
-          "explanation": "BMI = 72 / (1.6 × 1.6) = 28.125 kg/m², which exceeds 25, classifying the person as overweight."
-        },
-        {
-          "q": "Country X and Country Y have identical national incomes. However, the population of Country X is double that of Country Y. What is the relation between their Per Capita Incomes (PCI)?",
-          "options": [
-            "PCI of X is equal to PCI of Y",
-            "PCI of X is half of PCI of Y",
-            "PCI of X is double that of PCI of Y",
-            "PCI of X is four times that of PCI of Y"
-          ],
-          "answer": 1,
-          "explanation": "Per capita income equals total national income divided by population; doubling the population halves the per capita income."
-        },
-        {
-          "q": "A country has five families earning ₹10,000, ₹20,000, ₹30,000, ₹40,000, and ₹X. If the mean per capita income is ₹30,000, what is the value of X?",
-          "options": [
-            "₹30,000",
-            "₹40,000",
-            "₹50,000",
-            "₹60,000"
-          ],
-          "answer": 2,
-          "explanation": "Total income needed = 5 × ₹30,000 = ₹1,50,000. Sum of known incomes is ₹1,00,000, so X = ₹50,000."
-        },
-        {
-          "q": "A builder wants to build a multi-storey dam for electricity generation, but local tribals protest because it submerges their land. This situation demonstrates that:",
-          "options": [
-            "Developmental goals are always non-conflicting.",
-            "What may be development for one may be destructive for another.",
-            "Tribals do not require economic development.",
-            "Industrialists and tribals have identical developmental aspirations."
-          ],
-          "answer": 1,
-          "explanation": "People have conflicting developmental goals; large infrastructure projects may benefit industrialists while displacing marginalized locals."
-        },
-        {
-          "q": "Haryana has a higher per capita income than Kerala, yet Kerala ranks higher on the Human Development Index. What primarily explains this discrepancy?",
-          "options": [
-            "Kerala has a much higher infant mortality rate than Haryana.",
-            "Income alone cannot ensure adequate provisioning of health and educational facilities.",
-            "Haryana allocates all its income to building schools and hospitals.",
-            "Kerala has larger reserves of crude oil and minerals."
-          ],
-          "answer": 1,
-          "explanation": "Money cannot buy all essential public goods; Kerala has superior public healthcare and education systems despite lower per capita income."
-        },
-        {
-          "q": "What is the exact definition of 'Infant Mortality Rate' (IMR)?",
-          "options": [
-            "Number of children dying before age 5 per 1,000 live births",
-            "Number of children dying before completing one year of age per 1,000 live births",
-            "Number of children dying before completing one year of age per 100 live births",
-            "Percentage of infants dying due to malnutrition annually"
-          ],
-          "answer": 1,
-          "explanation": "IMR indicates the number of children that die before completing one year of age per 1,000 live children born in that particular year."
-        },
-        {
-          "q": "How does the Census of India define the 'Literacy Rate'?",
-          "options": [
-            "Proportion of literate population in the 5 and above age group",
-            "Proportion of literate population in the 7 and above age group",
-            "Proportion of children completing secondary education",
-            "Proportion of adult population capable of signing their name"
-          ],
-          "answer": 1,
-          "explanation": "Literacy Rate measures the proportion of literate population in the 7-and-above age group."
-        },
-        {
-          "q": "What does the 'Net Attendance Ratio' measure?",
-          "options": [
-            "Total students attending primary school irrespective of age",
-            "Percentage of total school-going children passing final exams",
-            "Number of children aged 14–15 attending school as a percentage of total children in that age group",
-            "Proportion of children aged 6–10 who never dropped out of primary school"
-          ],
-          "answer": 2,
-          "explanation": "Net Attendance Ratio is the total number of children of age group 14 and 15 years attending school as a percentage of total children in that age group."
-        },
-        {
-          "q": "Which criterion is exclusively used by the World Bank in its World Development Reports to classify countries into income categories?",
-          "options": [
-            "Gross Domestic Product at factor cost",
-            "Per Capita Income (Average Income)",
-            "Human Development Index value",
-            "Literacy and Life Expectancy Rates"
-          ],
-          "answer": 1,
-          "explanation": "The World Bank classifies countries solely on the basis of Per Capita Income (in US Dollars)."
-        },
-        {
-          "q": "Unlike the World Bank, which set of parameters is combined by the UNDP in its Human Development Report?",
-          "options": [
-            "Per Capita Income, Defense Spending, and Export Volume",
-            "Educational levels, Health status, and Per Capita Income",
-            "Industrial output, Agricultural yield, and Poverty headcount",
-            "Employment rate, Foreign exchange reserves, and Infrastructure"
-          ],
-          "answer": 1,
-          "explanation": "UNDP evaluates development using a composite of educational attainment, life expectancy (health), and per capita income."
-        },
-        {
-          "q": "According to the HDR comparison of India and its neighbours, which country has a higher HDI rank and higher per capita income than India despite having a far smaller economy?",
-          "options": [
-            "Nepal",
-            "Pakistan",
-            "Bangladesh",
-            "Sri Lanka"
-          ],
-          "answer": 3,
-          "explanation": "Sri Lanka ranks substantially higher than India in HDI and per capita income in South Asia."
-        },
-        {
-          "q": "A region in western Uttar Pradesh is experiencing severe decline in water tables due to excessive tube-well irrigation. This is an example of:",
-          "options": [
-            "Sustainable management of natural flow resources",
-            "Depletion of a non-renewable mineral resource",
-            "Overuse of a renewable natural resource beyond its replenishment rate",
-            "Underutilization of potential ground aquifers"
-          ],
-          "answer": 2,
-          "explanation": "Groundwater is a renewable resource, but extracting it faster than rain can replenish it results in overuse."
-        },
-        {
-          "q": "Why is crude oil considered a non-renewable resource in the context of sustainable development?",
-          "options": [
-            "It cannot be transported to developing nations efficiently.",
-            "Its fixed stock takes millions of years to form and cannot be quickly replenished.",
-            "It dissolves completely when coming in contact with water.",
-            "It is owned exclusively by high-income countries."
-          ],
-          "answer": 1,
-          "explanation": "Crude oil is a non-renewable resource with a finite stock that cannot be replenished once consumed."
-        },
-        {
-          "q": "What does 'Life Expectancy at birth' denote?",
-          "options": [
-            "Average age up to which citizens in a country actually survive retirement",
-            "Average expected length of life of a person at the time of birth",
-            "Maximum age recorded among elderly citizens in a nation",
-            "Total number of years a mother lives after delivering her first child"
-          ],
-          "answer": 1,
-          "explanation": "Life expectancy at birth denotes the average expected length of life of a person at the time of birth."
-        },
-        {
-          "q": "Which of the following is a non-material goal that people seek alongside high income?",
-          "options": [
-            "Higher salary bonus",
-            "Equal treatment and freedom",
-            "More gold jewellery",
-            "A bigger apartment"
-          ],
-          "answer": 1,
-          "explanation": "Besides income, people seek non-material aspects of life such as equality, freedom, security, and respect."
-        },
-        {
-          "q": "Why is the Public Distribution System (PDS) considered a vital public facility?",
-          "options": [
-            "It allows private traders to hoard staple food grains legally.",
-            "It ensures food security and maintains nutritional health at subsidized rates.",
-            "It replaces the need for schools and hospitals in rural areas.",
-            "It generates foreign direct investment for state governments."
-          ],
-          "answer": 1,
-          "explanation": "PDS supplies essential food grains at affordable prices, directly protecting the nutritional and health status of lower-income groups."
-        },
-        {
-          "q": "Why are incomes of different countries converted to US Dollars using Purchasing Power Parity (PPP) in UNDP comparisons?",
-          "options": [
-            "To artificially inflate the economic size of developing nations",
-            "Because the US dollar is the only valid currency worldwide",
-            "To ensure that one dollar buys the same basket of goods and services in any country",
-            "To comply with international tax laws enforced by the WTO"
-          ],
-          "answer": 2,
-          "explanation": "Using PPP allows realistic comparisons by measuring what a given amount of money can actually purchase inside each domestic economy."
-        },
-        {
-          "q": "Which scenario best highlights the principle that 'collective provision is cheaper and more effective'?",
-          "options": [
-            "Every resident in a colony hiring their own personal armed bodyguard",
-            "A housing society hiring a single security service for the whole gate",
-            "Each household digging its own independent sewage treatment pit",
-            "Each family operating an independent thermal power generator"
-          ],
-          "answer": 1,
-          "explanation": "Collective security or public provisioning is far more cost-effective and viable than individual private provisions."
-        },
-        {
-          "q": "A landless rural labourer's primary developmental goal is most likely to be:",
-          "options": [
-            "Cheaper foreign education for his children",
-            "More days of work and better daily wages",
-            "Higher support prices for wheat produce",
-            "Modern combine harvesters on rent"
-          ],
-          "answer": 1,
-          "explanation": "For a landless rural labourer, survival and basic prosperity depend directly on more days of work and fair wages."
-        },
-        {
-          "q": "If rich farmers in Punjab demand higher Minimum Support Prices (MSP) for crops, and poor urban workers want cheaper flour prices, this shows that:",
-          "options": [
-            "Different groups of people can have conflicting development desires.",
-            "Both groups share the exact same national development priority.",
-            "Economic growth naturally harmonizes all social conflicts.",
-            "Urban workers do not consume wheat products."
+            "संज्ञा उपवाक्य",
+            "विशेषण उपवाक्य",
+            "क्रियाविशेषण उपवाक्य",
+            "प्रधान उपवाक्य"
           ],
           "answer": 0,
-          "explanation": "An increase in food grain prices benefits crop-producing farmers but penalizes urban consumers, highlighting conflicting interests."
+          "explanation": "'कि' से प्रारंभ होकर मुख्य उपवाक्य के कर्म के रूप में प्रयुक्त होने वाला उपवाक्य संज्ञा उपवाक्य कहलाता है।"
         },
         {
-          "q": "'We have not inherited the world from our forefathers; we have borrowed it from our children.' This famous environmental adage underpins which concept?",
+          "q": "'सूर्योदय होने पर कुहासा छंट गया।' इस सरल वाक्य का सही संयुक्त वाक्य रूपांतरण क्या होगा?",
           "options": [
-            "Per Capita Income Maximization",
-            "Gross National Product Growth",
-            "Sustainable Development",
-            "Unrestricted Natural Resource Exploitation"
-          ],
-          "answer": 2,
-          "explanation": "Sustainable development demands that current growth does not compromise the resources and welfare of future generations."
-        },
-        {
-          "q": "In Tamil Nadu, 90% of rural people use ration shops, whereas in Jharkhand, only 20% do so. Which outcome is directly predictable from this data?",
-          "options": [
-            "Jharkhand will have lower child undernourishment than Tamil Nadu.",
-            "People in Tamil Nadu will likely have better nutritional and health indicators.",
-            "Tamil Nadu's agricultural yield will drastically collapse.",
-            "Jharkhand will automatically surpass Tamil Nadu in per capita income."
+            "जैसे ही सूर्योदय हुआ, वैसे ही कुहासा छंट गया।",
+            "सूर्योदय हुआ और कुहासा छंट गया।",
+            "क्योंकि सूर्योदय हुआ था, इसलिए कुहासा छंटा।",
+            "जब सूर्योदय हुआ, तब कुहासा छंट गया।"
           ],
           "answer": 1,
-          "explanation": "Effective functioning of PDS directly correlates with better nutritional and health outcomes among the rural population."
+          "explanation": "संयुक्त वाक्य में दो स्वतंत्र उपवाक्यों को 'और' समुच्चयबोधक अव्यय से जोड़ा जाता है।"
+        },
+        {
+          "q": "निम्नलिखित में से संयुक्त वाक्य का सही उदाहरण चुनिए:",
+          "options": [
+            "परिश्रमी व्यक्ति सदैव सफल होते हैं।",
+            "यदि तुम परिश्रम करोगे, तो अवश्य सफल होगे।",
+            "उसने बहुत परिश्रम किया, किंतु उसे सफलता नहीं मिली।",
+            "जो व्यक्ति परिश्रम करते हैं, वे सफल होते हैं।"
+          ],
+          "answer": 2,
+          "explanation": "'किंतु' विरोधदर्शक समानाधिकरण समुच्चयबोधक से जुड़े दो स्वतंत्र उपवाक्य संयुक्त वाक्य बनाते हैं।"
+        },
+        {
+          "q": "'जब वर्षा शुरू हुई, तब मोर नाचने लगे।' रेखांकित उपवाक्य ('जब वर्षा शुरू हुई') का भेद है:",
+          "options": [
+            "संज्ञा उपवाक्य",
+            "विशेषण उपवाक्य",
+            "कालवाचक क्रियाविशेषण उपवाक्य",
+            "रीतिवाचक क्रियाविशेषण उपवाक्य"
+          ],
+          "answer": 2,
+          "explanation": "यह उपवाक्य मुख्य क्रिया के होने के समय (काल) की विशेषता बता रहा है।"
+        },
+        {
+          "q": "'जो छात्र कक्षा में शांत बैठते हैं, वे ध्यानपूर्वक पढ़ते हैं।' इस वाक्य का सरल वाक्य रूपांतरण क्या होगा?",
+          "options": [
+            "छात्र कक्षा में शांत बैठते हैं और ध्यानपूर्वक पढ़ते हैं।",
+            "कक्षा में शांत बैठने वाले छात्र ध्यानपूर्वक पढ़ते हैं।",
+            "क्योंकि छात्र शांत बैठते हैं, इसलिए ध्यानपूर्वक पढ़ते हैं।",
+            "छात्र शांत बैठते हैं तभी ध्यानपूर्वक पढ़ते हैं।"
+          ],
+          "answer": 1,
+          "explanation": "सरल वाक्य में केवल एक ही मुख्य उद्देश्य और एक ही विधेय होता है।"
+        },
+        {
+          "q": "'यह वही घड़ी है, जो पिताजी ने मुझे जन्मदिन पर दी थी।' वाक्य में 'जो पिताजी ने मुझे जन्मदिन पर दी थी' कौन-सा उपवाक्य है?",
+          "options": [
+            "संज्ञा उपवाक्य",
+            "विशेषण उपवाक्य",
+            "क्रियाविशेषण उपवाक्य",
+            "प्रधान उपवाक्य"
+          ],
+          "answer": 1,
+          "explanation": "यह उपवाक्य प्रधान उपवाक्य की संज्ञा 'घड़ी' की विशेषता बता रहा है, अतः विशेषण उपवाक्य है।"
+        },
+        {
+          "q": "'चलो, अब सोया जाए।' इस वाक्य में कौन-सा वाच्य प्रयुक्त हुआ है?",
+          "options": [
+            "कर्तृवाच्य",
+            "कर्मवाच्य",
+            "भाववाच्य",
+            "मिश्र वाच्य"
+          ],
+          "answer": 2,
+          "explanation": "जहाँ क्रिया अकर्मक हो और भाव की प्रधानता हो, वहाँ भाववाच्य होता है।"
+        },
+        {
+          "q": "'मरीज से चला भी नहीं जाता।' यह वाक्य वाच्य के किस भेद के अंतर्गत आता है?",
+          "options": [
+            "कर्तृवाच्य",
+            "कर्मवाच्य",
+            "भाववाच्य",
+            "अकर्मक वाच्य"
+          ],
+          "answer": 2,
+          "explanation": "असमर्थता व्यक्त करने और अकर्मक क्रिया के प्रयोग के कारण यह भाववाच्य है।"
+        },
+        {
+          "q": "'पुलिस ने चोर को पकड़ा।' इस वाक्य का शुद्ध कर्मवाच्य रूपांतरण होगा:",
+          "options": [
+            "पुलिस से चोर पकड़ा गया।",
+            "पुलिस द्वारा चोर को पकड़ा जा रहा है।",
+            "पुलिस द्वारा चोर पकड़ा गया।",
+            "पुलिस चोर को पकड़ती है।"
+          ],
+          "answer": 2,
+          "explanation": "भूतकाल की सकर्मक क्रिया में कर्ता के साथ 'द्वारा' जोड़कर क्रिया कर्म के लिंग-वचन अनुसार 'पकड़ा गया' बनेगी।"
+        },
+        {
+          "q": "'पक्षी आकाश में उड़ते हैं।' यह वाक्य किस वाच्य का उदाहरण है?",
+          "options": [
+            "कर्तृवाच्य",
+            "कर्मवाच्य",
+            "भाववाच्य",
+            "करणवाच्य"
+          ],
+          "answer": 0,
+          "explanation": "इस वाक्य में क्रिया 'उड़ते हैं' का सीधा संबंध कर्ता 'पक्षी' से है, अतः यह कर्तृवाच्य है।"
+        },
+        {
+          "q": "'दादी जी द्वारा कहानी सुनाई जाती है।' इस वाक्य को कर्तृवाच्य में बदलिए:",
+          "options": [
+            "दादी जी कहानी सुनाएंगी।",
+            "दादी जी कहानी सुनाती हैं।",
+            "दादी जी से कहानी सुनाई गई।",
+            "दादी जी ने कहानी सुनाई।"
+          ],
+          "answer": 1,
+          "explanation": "सामान्य वर्तमान काल के कर्मवाच्य 'सुनाई जाती है' का कर्तृवाच्य रूप 'सुनाती हैं' होगा।"
+        },
+        {
+          "q": "भाववाच्य में प्रयुक्त क्रिया का रूप सदैव कैसा होता है?",
+          "options": [
+            "एकवचन, पुल्लिंग, अन्य पुरुष",
+            "बहुवचन, पुल्लिंग, उत्तम पुरुष",
+            "एकवचन, स्त्रीलिंग, मध्यम पुरुष",
+            "कर्म के लिंग और वचन के अनुसार"
+          ],
+          "answer": 0,
+          "explanation": "भाववाच्य की क्रिया सदा अकर्मक, एकवचन, पुल्लिंग और अन्य पुरुष में रहती है।"
+        },
+        {
+          "q": "निम्नलिखित में से कौन-सा वाक्य कर्मवाच्य का उदाहरण नहीं है?",
+          "options": [
+            "अध्यापक द्वारा पाठ पढ़ाया गया।",
+            "मजदूरों द्वारा सड़क बनाई जा रही है।",
+            "बच्चा रात भर रोता रहा।",
+            "नाई द्वारा बाल काटे गए।"
+          ],
+          "answer": 2,
+          "explanation": "'बच्चा रात भर रोता रहा' में कर्ता की प्रधानता और अकर्मक क्रिया होने से यह कर्तृवाच्य है।"
+        },
+        {
+          "q": "'<u>रोहन</u> प्रतिदिन विद्यालय जाता है।' रेखांकित पद का सही पद-परिचय चुनिए:",
+          "options": [
+            "जातिवाचक संज्ञा, पुल्लिंग, एकवचन, कर्म कारक",
+            "व्यक्तिवाचक संज्ञा, पुल्लिंग, एकवचन, कर्ता कारक",
+            "व्यक्तिवाचक संज्ञा, स्त्रीलिंग, एकवचन, कर्ता कारक",
+            "भाववाचक संज्ञा, पुल्लिंग, एकवचन, करण कारक"
+          ],
+          "answer": 1,
+          "explanation": "'रोहन' एक विशेष व्यक्ति का नाम है और क्रिया का संपादन करने वाला कर्ता कारक है।"
+        },
+        {
+          "q": "'<u>वह</u> कल मुंबई जाएगा।' रेखांकित पद का सही पद-परिचय क्या है?",
+          "options": [
+            "निश्चयवाचक सर्वनाम, पुल्लिंग, एकवचन, कर्ता कारक",
+            "अन्य पुरुषवाचक सर्वनाम, पुल्लिंग, एकवचन, कर्ता कारक",
+            "मध्यम पुरुषवाचक सर्वनाम, स्त्रीलिंग, एकवचन, कर्ता कारक",
+            "निजवाचक सर्वनाम, पुल्लिंग, एकवचन, कर्म कारक"
+          ],
+          "answer": 1,
+          "explanation": "'वह' तीसरे व्यक्ति के लिए प्रयुक्त अन्य पुरुषवाचक सर्वनाम और क्रिया का कर्ता है।"
+        },
+        {
+          "q": "'बाग में <u>लाल</u> गुलाब खिले हैं।' रेखांकित पद का सही पद-परिचय चुनिए:",
+          "options": [
+            "गुणवाचक विशेषण, पुल्लिंग, बहुवचन, विशेष्य 'गुलाब'",
+            "संख्यावाचक विशेषण, पुल्लिंग, एकवचन, विशेष्य 'गुलाब'",
+            "सार्वनामिक विशेषण, पुल्लिंग, बहुवचन, विशेष्य 'गुलाब'",
+            "परिमाणवाचक विशेषण, पुल्लिंग, बहुवचन, विशेष्य 'बाग'"
+          ],
+          "answer": 0,
+          "explanation": "'लाल' रंग रूपी गुण को दर्शा रहा है तथा बहुवचन विशेष्य 'गुलाब' से संबंधित है।"
+        },
+        {
+          "q": "'घोड़ा मैदान में <u>तेज</u> दौड़ता है।' रेखांकित पद का व्याकरणिक परिचय है:",
+          "options": [
+            "स्थानवाचक क्रियाविशेषण",
+            "कालवाचक क्रियाविशेषण",
+            "रीतिवाचक क्रियाविशेषण, 'दौड़ता है' क्रिया की विशेषता",
+            "परिमाणवाचक क्रियाविशेषण"
+          ],
+          "answer": 2,
+          "explanation": "'तेज' शब्द दौड़ने की रीति/ढंग को बता रहा है, अतः यह रीतिवाचक क्रियाविशेषण है।"
+        },
+        {
+          "q": "'बच्चा जोर-जोर से <u>हँस रहा है</u>।' रेखांकित पद का सही परिचय है:",
+          "options": [
+            "सकर्मक क्रिया, वर्तमान काल, एकवचन, पुल्लिंग",
+            "अकर्मक क्रिया, वर्तमान काल, एकवचन, पुल्लिंग, कर्तृवाच्य",
+            "अकर्मक क्रिया, भूतकाल, बहुवचन, स्त्रीलिंग",
+            "सकर्मक क्रिया, भविष्यत् काल, एकवचन, पुल्लिंग"
+          ],
+          "answer": 1,
+          "explanation": "'हँसना' अकर्मक क्रिया है तथा वर्तमान काल, पुल्लिंग, एकवचन में कर्तृवाच्य रूप में प्रयुक्त है।"
+        },
+        {
+          "q": "'गीता <u>और</u> बबीता दोनों सगी बहनें हैं।' रेखांकित पद का परिचय क्या है?",
+          "options": [
+            "समानाधिकरण समुच्चयबोधक अव्यय",
+            "व्यधिकरण समुच्चयबोधक अव्यय",
+            "संबंधबोधक अव्यय",
+            "विस्मयादिबोधक अव्यय"
+          ],
+          "answer": 0,
+          "explanation": "'और' दो समान पदों (संज्ञाओं) को जोड़ने वाला समानाधिकरण योजक अव्यय है।"
+        },
+        {
+          "q": "'पेड़ के <u>नीचे</u> एक गाय बैठी है।' रेखांकित पद का सही व्याकरणिक परिचय है:",
+          "options": [
+            "रीतिवाचक क्रियाविशेषण",
+            "संबंधबोधक अव्यय, 'पेड़' संज्ञा से संबंध दर्शाने वाला",
+            "समुच्चयबोधक अव्यय",
+            "विस्मयादिबोधक अव्यय"
+          ],
+          "answer": 1,
+          "explanation": "'के नीचे' संज्ञा के बाद आकर वाक्य के अन्य शब्दों से संबंध जोड़ने वाला संबंधबोधक अव्यय है।"
+        },
+        {
+          "q": "'तुमने <u>ही</u> यह शीशा तोड़ा है।' रेखांकित पद 'ही' का व्याकरणिक परिचय क्या है?",
+          "options": [
+            "क्रियाविशेषण अव्यय",
+            "निपात अव्यय (बल प्रदायक)",
+            "संबंधबोधक अव्यय",
+            "विस्मयादिबोधक अव्यय"
+          ],
+          "answer": 1,
+          "explanation": "'ही' पद पर विशेष बल देने के लिए प्रयुक्त निपात अव्यय है।"
+        },
+        {
+          "q": "'घंटी बजी और सभी विद्यार्थी कक्षा में चले गए।' वाक्य रूपांतरण की दृष्टि से सरल वाक्य होगा:",
+          "options": [
+            "जैसे ही घंटी बजी, वैसे ही सभी विद्यार्थी कक्षा में चले गए।",
+            "घंटी बजते ही सभी विद्यार्थी कक्षा में चले गए।",
+            "क्योंकि घंटी बजी, इसलिए विद्यार्थी कक्षा में गए।",
+            "जब घंटी बजी, तब सभी विद्यार्थी कक्षा में गए।"
+          ],
+          "answer": 1,
+          "explanation": "'घंटी बजते ही...' में केवल एक मुख्य समापिका क्रिया है, जो सरल वाक्य का लक्षण है।"
+        },
+        {
+          "q": "'पक्षी रात में नहीं सोते।' इस वाक्य का भाववाच्य रूप क्या होगा?",
+          "options": [
+            "पक्षियों से रात में सोया नहीं जाता।",
+            "पक्षियों द्वारा रात में नहीं सोया गया।",
+            "पक्षी रात में सो नहीं सकते।",
+            "पक्षियों से रात में नहीं सोएंगे।"
+          ],
+          "answer": 0,
+          "explanation": "कर्तृवाच्य की सामान्य वर्तमान काल क्रिया का भाववाच्य रूप 'सोया नहीं जाता' होता है।"
+        },
+        {
+          "q": "'<u>अरे!</u> तुम कब आ गए?' रेखांकित पद का सही पद-परिचय होगा:",
+          "options": [
+            "विस्मयादिबोधक अव्यय, आश्चर्य का भाव सूचक",
+            "संबोधन कारक, पुल्लिंग, एकवचन",
+            "संबंधबोधक अव्यय, हर्ष सूचक",
+            "निपात अव्यय, बल प्रदायक"
+          ],
+          "answer": 0,
+          "explanation": "'अरे!' आश्चर्य के मनोभाव को प्रकट करने वाला विस्मयादिबोधक अव्यय है।"
         }
       ]
     }
