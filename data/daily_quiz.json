@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-18",
-  "display_date": "18 Dec 2026 (Friday)",
-  "subject": "Hindi",
-  "chapter": "व्याकरण: रचना के आधार पर वाक्य भेद, वाच्य और पद परिचय",
+  "date": "2026-12-19",
+  "display_date": "19 Dec 2026 (Saturday)",
+  "subject": "Physics",
+  "chapter": "Ch 11: Electricity",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "व्याकरण: रचना के आधार पर वाक्य भेद, वाच्य और पद परिचय — Core Concepts",
+      "topic": "Ch 11: Electricity — Core Concepts",
       "questions": [
         {
-          "q": "रचना के आधार पर वाक्य के कितने भेद होते हैं?",
+          "q": "What is the SI unit of electric charge?",
           "options": [
-            "दो",
-            "तीन",
-            "चार",
-            "आठ"
+            "Ampere",
+            "Coulomb",
+            "Volt",
+            "Ohm"
           ],
           "answer": 1,
-          "explanation": "रचना के आधार पर वाक्य के तीन भेद होते हैं: सरल, संयुक्त और मिश्र वाक्य।"
+          "explanation": "The SI unit of electric charge is the coulomb (C)."
         },
         {
-          "q": "जिस वाक्य में केवल एक ही मुख्य समापिका क्रिया होती है, उसे क्या कहते हैं?",
+          "q": "Electric current is defined as the rate of flow of:",
           "options": [
-            "सरल वाक्य",
-            "संयुक्त वाक्य",
-            "मिश्र वाक्य",
-            "उपवाक्य"
+            "Electric charges",
+            "Atoms",
+            "Photons",
+            "Neutrons"
           ],
           "answer": 0,
-          "explanation": "जिस वाक्य में एक उद्देश्य और एक ही मुख्य क्रिया (विधेय) हो, उसे सरल वाक्य कहते हैं।"
+          "explanation": "Electric current is the amount of electric charge flowing through a particular area in unit time."
         },
         {
-          "q": "दो या दो से अधिक स्वतंत्र उपवाक्य जब समानाधिकरण समुच्चयबोधक (और, तथा, किंतु आदि) से जुड़े हों, तो वह क्या कहलाता है?",
+          "q": "Which instrument is used to measure electric current in a circuit?",
           "options": [
-            "सरल वाक्य",
-            "मिश्र वाक्य",
-            "संयुक्त वाक्य",
-            "संज्ञा उपवाक्य"
+            "Voltmeter",
+            "Ammeter",
+            "Galvanometer",
+            "Rheostat"
+          ],
+          "answer": 1,
+          "explanation": "An ammeter is an instrument used to measure electric current in a circuit."
+        },
+        {
+          "q": "An ammeter is always connected in an electric circuit in:",
+          "options": [
+            "Parallel",
+            "Series",
+            "Either series or parallel",
+            "Reverse bias"
+          ],
+          "answer": 1,
+          "explanation": "An ammeter has very low resistance and must always be connected in series."
+        },
+        {
+          "q": "One ampere is defined as the flow of:",
+          "options": [
+            "1 C of charge per minute",
+            "1 C of charge per second",
+            "1 J of work per coulomb",
+            "1 V per ohm"
+          ],
+          "answer": 1,
+          "explanation": "One ampere constitutes the flow of one coulomb of charge per second (1 A = 1 C/s)."
+        },
+        {
+          "q": "The work done in moving a unit positive charge between two points defines:",
+          "options": [
+            "Electric current",
+            "Electric power",
+            "Potential difference",
+            "Electrical resistance"
           ],
           "answer": 2,
-          "explanation": "समानाधिकरण योजकों से जुड़े दो स्वतंत्र उपवाक्य मिलकर संयुक्त वाक्य बनाते हैं।"
+          "explanation": "Electric potential difference between two points is work done per unit charge (V = W/Q)."
         },
         {
-          "q": "'यदि परिश्रम करोगे, तो अवश्य सफल होगे।' यह किस प्रकार का वाक्य है?",
+          "q": "What is the SI unit of electric potential difference?",
           "options": [
-            "सरल वाक्य",
-            "संयुक्त वाक्य",
-            "मिश्र वाक्य",
-            "आज्ञावाचक वाक्य"
+            "Joule",
+            "Ohm",
+            "Volt",
+            "Ampere"
           ],
           "answer": 2,
-          "explanation": "जिस वाक्य में एक प्रधान उपवाक्य और उस पर आश्रित उपवाक्य हो, वह मिश्र वाक्य कहलाता है।"
+          "explanation": "The SI unit of electric potential difference is volt (V)."
         },
         {
-          "q": "'की' योजक से प्रारंभ होने वाले आश्रित उपवाक्य प्रायः कौन-से होते हैं?",
+          "q": "A voltmeter is connected across a component in:",
           "options": [
-            "संज्ञा उपवाक्य",
-            "विशेषण उपवाक्य",
-            "क्रियाविशेषण उपवाक्य",
-            "सर्वनाम उपवाक्य"
+            "Series",
+            "Parallel",
+            "Any orientation",
+            "Opposite to the cell"
+          ],
+          "answer": 1,
+          "explanation": "A voltmeter has high resistance and is always connected in parallel across the points to be measured."
+        },
+        {
+          "q": "According to Ohm's law, at constant temperature, the current is:",
+          "options": [
+            "Inversely proportional to voltage",
+            "Directly proportional to potential difference",
+            "Independent of resistance",
+            "Directly proportional to charge"
+          ],
+          "answer": 1,
+          "explanation": "Ohm's law states that current (I) is directly proportional to potential difference (V) at constant temperature."
+        },
+        {
+          "q": "The SI unit of electrical resistance is:",
+          "options": [
+            "Ohm",
+            "Volt",
+            "Siemens",
+            "Ohm-meter"
           ],
           "answer": 0,
-          "explanation": "संज्ञा आश्रित उपवाक्य प्रायः 'की' समुच्चयबोधक से प्रारंभ होते हैं।"
+          "explanation": "The SI unit of resistance is ohm, represented by the Greek letter omega (Ω)."
         },
         {
-          "q": "'जो लड़का कल आया था, वह बहुत होशियार है।' रेखांकित अंश किस उपवाक्य का उदाहरण है?",
+          "q": "A component used in a circuit to regulate current without changing the voltage source is a:",
           "options": [
-            "संज्ञा उपवाक्य",
-            "विशेषण उपवाक्य",
-            "क्रियाविशेषण उपवाक्य",
-            "प्रधान उपवाक्य"
-          ],
-          "answer": 1,
-          "explanation": "यह उपवाक्य प्रधान उपवाक्य के संज्ञा शब्द 'लड़का' की विशेषता बता रहा है, अतः विशेषण उपवाक्य है।"
-        },
-        {
-          "q": "क्रियाविशेषण आश्रित उपवाक्य का मुख्य कार्य क्या होता है?",
-          "options": [
-            "कर्ता का अर्थ बताना",
-            "प्रधान उपवाक्य की क्रिया की विशेषता बताना",
-            "संज्ञा के स्थान पर प्रयुक्त होना",
-            "कर्म को निर्धारित करना"
-          ],
-          "answer": 1,
-          "explanation": "क्रियाविशेषण उपवाक्य प्रधान उपवाक्य की क्रिया के समय, स्थान, रीति आदि की विशेषता बताता है।"
-        },
-        {
-          "q": "'सूर्योदय होने पर अंधकार नष्ट हो गया।'—इसका संयुक्त वाक्य में सही रूपांतरण क्या होगा?",
-          "options": [
-            "जब सूर्योदय हुआ तब अंधकार नष्ट हो गया।",
-            "सूर्योदय हुआ और अंधकार नष्ट हो गया।",
-            "सूर्योदय होते ही अंधकार नष्ट हुआ।",
-            "क्योंकि सूर्योदय हुआ इसलिए अंधकार नष्ट हुआ।"
-          ],
-          "answer": 1,
-          "explanation": "'और' योजक द्वारा दोनों स्वतंत्र उपवाक्यों को जोड़कर संयुक्त वाक्य बनाया जाता है।"
-        },
-        {
-          "q": "क्रिया के जिस रूप से यह जाना जाए कि वाक्य में क्रिया का मुख्य विषय कर्ता, कर्म या भाव है, उसे क्या कहते हैं?",
-          "options": [
-            "कारक",
-            "वाच्य",
-            "काल",
-            "पद"
-          ],
-          "answer": 1,
-          "explanation": "क्रिया के विधान का विषय कर्ता, कर्म अथवा भाव होने के बोध को वाच्य कहते हैं।"
-        },
-        {
-          "q": "हिंदी व्याकरण में वाच्य के कुल कितने भेद होते हैं?",
-          "options": [
-            "दो",
-            "तीन",
-            "चार",
-            "पाँच"
-          ],
-          "answer": 1,
-          "explanation": "वाच्य के तीन भेद होते हैं: कर्तृवाच्य, कर्मवाच्य और भाववाच्य।"
-        },
-        {
-          "q": "कर्तृवाच्य में क्रिया का लिंग और वचन किसके अनुसार निर्धारित होता है?",
-          "options": [
-            "कर्म के अनुसार",
-            "कर्ता के अनुसार",
-            "भाव के अनुसार",
-            "क्रियाविशेषण के अनुसार"
-          ],
-          "answer": 1,
-          "explanation": "कर्तृवाच्य में क्रिया का सीधा संबंध कर्ता से होता है, इसलिए क्रिया कर्ता के अनुसार बदलती है।"
-        },
-        {
-          "q": "कर्मवाच्य की रचना केवल किस प्रकार की क्रियाओं से संभव है?",
-          "options": [
-            "केवल अकर्मक",
-            "केवल सकर्मक",
-            "अकर्मक और सकर्मक दोनों",
-            "द्विकर्मक रहित"
-          ],
-          "answer": 1,
-          "explanation": "कर्मवाच्य में कर्म की प्रधानता होती है, अतः यह केवल सकर्मक क्रियाओं से ही बन सकता है।"
-        },
-        {
-          "q": "भाववाच्य में क्रिया सदैव किस रूप में रहती है?",
-          "options": [
-            "अन्य पुरुष, पुल्लिंग, एकवचन",
-            "उत्तम पुरुष, स्त्रीलिंग, बहुवचन",
-            "मध्यम पुरुष, पुल्लिंग, एकवचन",
-            "कर्म के लिंग और वचन अनुसार"
-          ],
-          "answer": 0,
-          "explanation": "भाववाच्य में क्रिया सदा अकर्मक, अन्य पुरुष, पुल्लिंग तथा एकवचन में प्रयुक्त होती है।"
-        },
-        {
-          "q": "'रोगी से उठा नहीं जाता।' यह वाक्य किस वाच्य का उदाहरण है?",
-          "options": [
-            "कर्तृवाच्य",
-            "कर्मवाच्य",
-            "भाववाच्य",
-            "मिश्र वाच्य"
+            "Fuse",
+            "Voltmeter",
+            "Rheostat",
+            "Galvanometer"
           ],
           "answer": 2,
-          "explanation": "यहाँ अकर्मक क्रिया है और असमर्थता का भाव प्रधान है, अतः यह भाववाच्य है।"
+          "explanation": "A variable resistor or rheostat is used to regulate current by varying resistance."
         },
         {
-          "q": "'माली द्वारा पौधे सींचे जाते हैं।' यह वाक्य किस वाच्य के अंतर्गत आता है?",
+          "q": "If the length of a conductor is doubled, keeping its cross-sectional area constant, its resistance:",
           "options": [
-            "कर्तृवाच्य",
-            "कर्मवाच्य",
-            "भाववाच्य",
-            "अकर्मक वाच्य"
+            "Remains unchanged",
+            "Halves",
+            "Doubles",
+            "Quadruples"
+          ],
+          "answer": 2,
+          "explanation": "Resistance is directly proportional to the length of the conductor (R ∝ l)."
+        },
+        {
+          "q": "What happens to the resistance of a wire when its cross-sectional area is doubled?",
+          "options": [
+            "It is doubled",
+            "It is halved",
+            "It becomes four times",
+            "It remains the same"
           ],
           "answer": 1,
-          "explanation": "यहाँ 'पौधे' कर्म प्रधान है और क्रिया कर्म के अनुसार है, अतः यह कर्मवाच्य है।"
+          "explanation": "Resistance is inversely proportional to the cross-sectional area of a conductor (R ∝ 1/A)."
         },
         {
-          "q": "'किसान फसल काटता है।'—इस वाक्य का कर्मवाच्य में सही रूप क्या होगा?",
+          "q": "What is the SI unit of electrical resistivity?",
           "options": [
-            "किसान द्वारा फसल काटी जाती है।",
-            "किसान फसल को काटेगा।",
-            "किसान से फसल नहीं काटी जाती।",
-            "फसल किसान ने काट ली।"
+            "Ω",
+            "Ω / m",
+            "Ω·m",
+            "Ω·m²"
           ],
-          "answer": 0,
-          "explanation": "कर्मवाच्य में कर्ता के साथ 'द्वारा' जोड़कर क्रिया को कर्म ('फसल') के अनुसार 'काटी जाती है' किया जाएगा।"
+          "answer": 2,
+          "explanation": "The SI unit of electrical resistivity (ρ) is ohm-meter (Ω·m)."
         },
         {
-          "q": "जब कोई शब्द वाक्य में प्रयुक्त होकर व्याकरणिक नियमों में बँध जाता है, तो वह क्या कहलाता है?",
+          "q": "Why are alloys like nichrome preferred in heating devices over pure metals?",
           "options": [
-            "वर्ण",
-            "पद",
-            "ध्वनि",
-            "पदबंध"
-          ],
-          "answer": 1,
-          "explanation": "वाक्य में प्रयुक्त शब्द को 'पद' कहा जाता है क्योंकि वह व्याकरणिक नियमों से बँध जाता है।"
-        },
-        {
-          "q": "'पद परिचय' से क्या तात्पर्य है?",
-          "options": [
-            "वाक्य के पदों को अलग करना",
-            "वाक्य में प्रयुक्त पदों का व्याकरणिक परिचय देना",
-            "नए शब्दों का निर्माण करना",
-            "पदों का अर्थ स्पष्ट करना"
+            "They have low melting points",
+            "They have higher resistivity and do not oxidize easily",
+            "They conduct electricity faster",
+            "They have zero resistance"
           ],
           "answer": 1,
-          "explanation": "वाक्य में आए प्रत्येक पद का व्याकरण की दृष्टि से पूर्ण परिचय देना ही पद परिचय कहलाता है।"
+          "explanation": "Alloys have high resistivity and do not oxidize (burn) readily at high temperatures."
         },
         {
-          "q": "संज्ञा पद के परिचय में मुख्य रूप से किन बातों का उल्लेख किया जाता है?",
+          "q": "In a series combination of resistors, which quantity remains constant across all resistors?",
           "options": [
-            "भेद, लिंग, वचन, कारक और क्रिया से संबंध",
-            "केवल लिंग और वचन",
-            "काल, वाच्य और पुरुष",
-            "उपसर्ग और प्रत्यय"
-          ],
-          "answer": 0,
-          "explanation": "संज्ञा पद परिचय में संज्ञा का भेद, उसका लिंग, वचन, कारक तथा अन्य पदों से संबंध बताया जाता है।"
-        },
-        {
-          "q": "'हम' पद का सही व्याकरणिक परिचय क्या होगा?",
-          "options": [
-            "पुरुषवाचक सर्वनाम (उत्तम पुरुष), बहुवचन",
-            "मध्यम पुरुषवाचक सर्वनाम, एकवचन",
-            "निजवाचक सर्वनाम, बहुवचन",
-            "निश्चयवाचक सर्वनाम, एकवचन"
-          ],
-          "answer": 0,
-          "explanation": "'हम' उत्तम पुरुषवाचक सर्वनाम का बहुवचन रूप है।"
-        },
-        {
-          "q": "विशेषण पद के परिचय में निम्नलिखित में से किसका उल्लेख आवश्यक होता है?",
-          "options": [
-            "धातु और काल",
-            "भेद, लिंग, वचन और विशेष्य",
-            "कारक और विभक्ति",
-            "वाच्य और पुरुष"
+            "Potential difference",
+            "Electric current",
+            "Electrical power",
+            "Total resistance"
           ],
           "answer": 1,
-          "explanation": "विशेषण पद के परिचय में उसका भेद, लिंग, वचन और उसका विशेष्य बताना अनिवार्य होता है।"
+          "explanation": "In a series circuit, the same current flows through every component."
         },
         {
-          "q": "क्रिया पद के परिचय में किन व्याकरणिक कोटियों का परिचय दिया जाता है?",
+          "q": "In a parallel combination of resistors, which quantity remains the same across each resistor?",
           "options": [
-            "सकर्मक/अकर्मक, काल, वाच्य, लिंग, वचन, कर्ता/कर्म",
-            "केवल काल और कारक",
-            "केवल धातु और उपसर्ग",
-            "अव्यय और उसका भेद"
-          ],
-          "answer": 0,
-          "explanation": "क्रिया के परिचय में क्रिया का भेद (सकर्मक/अकर्मक), काल, वाच्य, लिंग, वचन और धातु का उल्लेख होता है।"
-        },
-        {
-          "q": "अव्यय (अविकारी) शब्दों के पद परिचय में मुख्य रूप से क्या बताया जाता है?",
-          "options": [
-            "लिंग, वचन और कारक",
-            "अव्यय का भेद और उससे संबंधित पद",
-            "केवल धातु रूप",
-            "पुरुष और वाच्य"
+            "Current",
+            "Potential difference",
+            "Resistivity",
+            "Power dissipated"
           ],
           "answer": 1,
-          "explanation": "अव्यय में लिंग, वचन, कारक का विकार नहीं होता, अतः केवल अव्यय का भेद और संबंधित पद बताया जाता है।"
+          "explanation": "The potential difference across every resistor connected in parallel is identical."
         },
         {
-          "q": "'कछुआ धीरे-धीरे चलता है।' वाक्य में 'धीरे-धीरे' पद का परिचय क्या है?",
+          "q": "The total resistance of two identical resistors of resistance R connected in parallel is:",
           "options": [
-            "रीतिवाचक क्रियाविशेषण, 'चलता है' क्रिया की विशेषता",
-            "स्थानवाचक क्रियाविशेषण",
-            "गुणवाचक विशेषण, पुल्लिंग",
-            "परिमाणवाचक क्रियाविशेषण"
+            "2R",
+            "R",
+            "R/2",
+            "R/4"
           ],
-          "answer": 0,
-          "explanation": "'धीरे-धीरे' क्रिया के होने की रीति बता रहा है, अतः यह रीतिवाचक क्रियाविशेषण है।"
+          "answer": 2,
+          "explanation": "For parallel combination, 1/Rp = 1/R + 1/R = 2/R, which gives Rp = R/2."
         },
         {
-          "q": "निम्नलिखित में से कौन-सा योजक संयुक्त वाक्य में प्रयुक्त नहीं होता (अर्थात व्यधिकरण योजक है)?",
+          "q": "Which formula represents Joule's law of heating?",
           "options": [
-            "और",
-            "परंतु",
-            "इसलिए",
-            "क्योंकि"
+            "H = V / I",
+            "H = I²Rt",
+            "H = IRt",
+            "H = I R / t"
           ],
-          "answer": 3,
-          "explanation": "'क्योंकि' व्यधिकरण समुच्चयबोधक है, जो मिश्र वाक्यों में कारण दर्शाने के लिए प्रयुक्त होता है।"
+          "answer": 1,
+          "explanation": "Joule's law states that heat produced is given by H = I²Rt."
+        },
+        {
+          "q": "Which metal is almost exclusively used for the filament of electric lamps?",
+          "options": [
+            "Copper",
+            "Aluminium",
+            "Tungsten",
+            "Nichrome"
+          ],
+          "answer": 2,
+          "explanation": "Tungsten has a very high melting point (3380 °C), making it ideal for lamp filaments."
+        },
+        {
+          "q": "Which gases are chemically inactive and commonly filled inside electric bulbs?",
+          "options": [
+            "Hydrogen and Oxygen",
+            "Nitrogen and Argon",
+            "Carbon dioxide and Methane",
+            "Helium and Chlorine"
+          ],
+          "answer": 1,
+          "explanation": "Bulbs are usually filled with inactive nitrogen and argon gases to prolong filament life."
+        },
+        {
+          "q": "An electric fuse is a safety device based on the:",
+          "options": [
+            "Magnetic effect of current",
+            "Chemical effect of current",
+            "Heating effect of current",
+            "Optical effect of current"
+          ],
+          "answer": 2,
+          "explanation": "A fuse works on the heating effect of current and melts when excessive current flows."
+        },
+        {
+          "q": "In a household circuit, an electric fuse is always connected in:",
+          "options": [
+            "Parallel with the live wire",
+            "Series with the live wire",
+            "Series with the neutral wire",
+            "Parallel with the earth wire"
+          ],
+          "answer": 1,
+          "explanation": "The fuse is connected in series with the live wire to break the circuit upon overloading."
+        },
+        {
+          "q": "What is the SI unit of electric power?",
+          "options": [
+            "Joule",
+            "Watt",
+            "Kilowatt-hour",
+            "Volt-ampere-hour"
+          ],
+          "answer": 1,
+          "explanation": "The SI unit of electric power is the watt (W)."
+        },
+        {
+          "q": "One commercial unit of electrical energy (1 kWh) is equal to:",
+          "options": [
+            "3.6 × 10⁵ J",
+            "3.6 × 10⁶ J",
+            "1000 J",
+            "3.6 × 10³ J"
+          ],
+          "answer": 1,
+          "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "व्याकरण: रचना के आधार पर वाक्य भेद, वाच्य और पद परिचय — Board Level",
+      "topic": "Ch 11: Electricity — Board Level",
       "questions": [
         {
-          "q": "'मैंने एक भिखारी को देखा जो बहुत दुर्बल था।' रचना के आधार पर इस वाक्य का भेद बताइए।",
+          "q": "A cylindrical conductor of length 'l' and uniform area of cross-section 'A' has resistance 'R'. Another conductor of length 2.5l and resistance 0.5R of the same material has an area of cross-section:",
           "options": [
-            "सरल वाक्य",
-            "संयुक्त वाक्य",
-            "मिश्र वाक्य",
-            "उपवाक्य"
-          ],
-          "answer": 2,
-          "explanation": "इस वाक्य में एक प्रधान उपवाक्य तथा 'जो' योजक से जुड़ा एक आश्रित उपवाक्य है, अतः यह मिश्र वाक्य है।"
-        },
-        {
-          "q": "'गांधीजी ने कहा कि सदा सत्य बोलना चाहिए।' वाक्य में 'कि सदा सत्य बोलना चाहिए' किस प्रकार का आश्रित उपवाक्य है?",
-          "options": [
-            "संज्ञा उपवाक्य",
-            "विशेषण उपवाक्य",
-            "क्रियाविशेषण उपवाक्य",
-            "प्रधान उपवाक्य"
+            "5 A",
+            "2.5 A",
+            "0.5 A",
+            "1.25 A"
           ],
           "answer": 0,
-          "explanation": "'कि' से प्रारंभ होकर मुख्य उपवाक्य के कर्म के रूप में प्रयुक्त होने वाला उपवाक्य संज्ञा उपवाक्य कहलाता है।"
+          "explanation": "Since R = ρl/A, we have A' = ρl'/R' = ρ(2.5l)/(0.5R) = 5(ρl/R) = 5A."
         },
         {
-          "q": "'सूर्योदय होने पर कुहासा छंट गया।' इस सरल वाक्य का सही संयुक्त वाक्य रूपांतरण क्या होगा?",
+          "q": "A wire of resistance R is cut into 5 equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the ratio R/R' is:",
           "options": [
-            "जैसे ही सूर्योदय हुआ, वैसे ही कुहासा छंट गया।",
-            "सूर्योदय हुआ और कुहासा छंट गया।",
-            "क्योंकि सूर्योदय हुआ था, इसलिए कुहासा छंटा।",
-            "जब सूर्योदय हुआ, तब कुहासा छंट गया।"
+            "1/25",
+            "1/5",
+            "5",
+            "25"
+          ],
+          "answer": 3,
+          "explanation": "Each part has resistance R/5; connecting 5 such parts in parallel gives R' = (R/5)/5 = R/25, so R/R' = 25."
+        },
+        {
+          "q": "A uniform wire of resistance R is stretched such that its length is doubled. What is the new resistance of the wire?",
+          "options": [
+            "2 R",
+            "4 R",
+            "R/2",
+            "R/4"
           ],
           "answer": 1,
-          "explanation": "संयुक्त वाक्य में दो स्वतंत्र उपवाक्यों को 'और' समुच्चयबोधक अव्यय से जोड़ा जाता है।"
+          "explanation": "When stretched to double its length, area of cross-section halves to conserve volume, resulting in a 4-fold increase in resistance."
         },
         {
-          "q": "निम्नलिखित में से संयुक्त वाक्य का सही उदाहरण चुनिए:",
+          "q": "The V-I graph for a metallic wire at two different temperatures T1 and T2 is plotted with V on the y-axis and I on the x-axis. The slope of the line for T1 is steeper than that for T2. Which of the following is correct?",
           "options": [
-            "परिश्रमी व्यक्ति सदैव सफल होते हैं।",
-            "यदि तुम परिश्रम करोगे, तो अवश्य सफल होगे।",
-            "उसने बहुत परिश्रम किया, किंतु उसे सफलता नहीं मिली।",
-            "जो व्यक्ति परिश्रम करते हैं, वे सफल होते हैं।"
-          ],
-          "answer": 2,
-          "explanation": "'किंतु' विरोधदर्शक समानाधिकरण समुच्चयबोधक से जुड़े दो स्वतंत्र उपवाक्य संयुक्त वाक्य बनाते हैं।"
-        },
-        {
-          "q": "'जब वर्षा शुरू हुई, तब मोर नाचने लगे।' रेखांकित उपवाक्य ('जब वर्षा शुरू हुई') का भेद है:",
-          "options": [
-            "संज्ञा उपवाक्य",
-            "विशेषण उपवाक्य",
-            "कालवाचक क्रियाविशेषण उपवाक्य",
-            "रीतिवाचक क्रियाविशेषण उपवाक्य"
-          ],
-          "answer": 2,
-          "explanation": "यह उपवाक्य मुख्य क्रिया के होने के समय (काल) की विशेषता बता रहा है।"
-        },
-        {
-          "q": "'जो छात्र कक्षा में शांत बैठते हैं, वे ध्यानपूर्वक पढ़ते हैं।' इस वाक्य का सरल वाक्य रूपांतरण क्या होगा?",
-          "options": [
-            "छात्र कक्षा में शांत बैठते हैं और ध्यानपूर्वक पढ़ते हैं।",
-            "कक्षा में शांत बैठने वाले छात्र ध्यानपूर्वक पढ़ते हैं।",
-            "क्योंकि छात्र शांत बैठते हैं, इसलिए ध्यानपूर्वक पढ़ते हैं।",
-            "छात्र शांत बैठते हैं तभी ध्यानपूर्वक पढ़ते हैं।"
-          ],
-          "answer": 1,
-          "explanation": "सरल वाक्य में केवल एक ही मुख्य उद्देश्य और एक ही विधेय होता है।"
-        },
-        {
-          "q": "'यह वही घड़ी है, जो पिताजी ने मुझे जन्मदिन पर दी थी।' वाक्य में 'जो पिताजी ने मुझे जन्मदिन पर दी थी' कौन-सा उपवाक्य है?",
-          "options": [
-            "संज्ञा उपवाक्य",
-            "विशेषण उपवाक्य",
-            "क्रियाविशेषण उपवाक्य",
-            "प्रधान उपवाक्य"
-          ],
-          "answer": 1,
-          "explanation": "यह उपवाक्य प्रधान उपवाक्य की संज्ञा 'घड़ी' की विशेषता बता रहा है, अतः विशेषण उपवाक्य है।"
-        },
-        {
-          "q": "'चलो, अब सोया जाए।' इस वाक्य में कौन-सा वाच्य प्रयुक्त हुआ है?",
-          "options": [
-            "कर्तृवाच्य",
-            "कर्मवाच्य",
-            "भाववाच्य",
-            "मिश्र वाच्य"
-          ],
-          "answer": 2,
-          "explanation": "जहाँ क्रिया अकर्मक हो और भाव की प्रधानता हो, वहाँ भाववाच्य होता है।"
-        },
-        {
-          "q": "'मरीज से चला भी नहीं जाता।' यह वाक्य वाच्य के किस भेद के अंतर्गत आता है?",
-          "options": [
-            "कर्तृवाच्य",
-            "कर्मवाच्य",
-            "भाववाच्य",
-            "अकर्मक वाच्य"
-          ],
-          "answer": 2,
-          "explanation": "असमर्थता व्यक्त करने और अकर्मक क्रिया के प्रयोग के कारण यह भाववाच्य है।"
-        },
-        {
-          "q": "'पुलिस ने चोर को पकड़ा।' इस वाक्य का शुद्ध कर्मवाच्य रूपांतरण होगा:",
-          "options": [
-            "पुलिस से चोर पकड़ा गया।",
-            "पुलिस द्वारा चोर को पकड़ा जा रहा है।",
-            "पुलिस द्वारा चोर पकड़ा गया।",
-            "पुलिस चोर को पकड़ती है।"
-          ],
-          "answer": 2,
-          "explanation": "भूतकाल की सकर्मक क्रिया में कर्ता के साथ 'द्वारा' जोड़कर क्रिया कर्म के लिंग-वचन अनुसार 'पकड़ा गया' बनेगी।"
-        },
-        {
-          "q": "'पक्षी आकाश में उड़ते हैं।' यह वाक्य किस वाच्य का उदाहरण है?",
-          "options": [
-            "कर्तृवाच्य",
-            "कर्मवाच्य",
-            "भाववाच्य",
-            "करणवाच्य"
+            "T1 > T2",
+            "T1 < T2",
+            "T1 = T2",
+            "No relation between T and slope"
           ],
           "answer": 0,
-          "explanation": "इस वाक्य में क्रिया 'उड़ते हैं' का सीधा संबंध कर्ता 'पक्षी' से है, अतः यह कर्तृवाच्य है।"
+          "explanation": "The slope of a V-I graph gives resistance, and since resistance of metals increases with temperature, T1 > T2."
         },
         {
-          "q": "'दादी जी द्वारा कहानी सुनाई जाती है।' इस वाक्य को कर्तृवाच्य में बदलिए:",
+          "q": "If 10^20 electrons pass through a given cross-section of a conductor in 16 seconds, the magnitude of electric current is:",
           "options": [
-            "दादी जी कहानी सुनाएंगी।",
-            "दादी जी कहानी सुनाती हैं।",
-            "दादी जी से कहानी सुनाई गई।",
-            "दादी जी ने कहानी सुनाई।"
+            "0.1 A",
+            "1 A",
+            "1.6 A",
+            "10 A"
           ],
           "answer": 1,
-          "explanation": "सामान्य वर्तमान काल के कर्मवाच्य 'सुनाई जाती है' का कर्तृवाच्य रूप 'सुनाती हैं' होगा।"
+          "explanation": "Total charge Q = n × e = 10^20 × 1.6 × 10^-19 C = 16 C, so current I = Q/t = 16/16 = 1 A."
         },
         {
-          "q": "भाववाच्य में प्रयुक्त क्रिया का रूप सदैव कैसा होता है?",
+          "q": "Two electric bulbs rated 40 W, 220 V and 60 W, 220 V are connected in series across a 220 V supply. Which bulb will glow brighter?",
           "options": [
-            "एकवचन, पुल्लिंग, अन्य पुरुष",
-            "बहुवचन, पुल्लिंग, उत्तम पुरुष",
-            "एकवचन, स्त्रीलिंग, मध्यम पुरुष",
-            "कर्म के लिंग और वचन के अनुसार"
+            "40 W bulb",
+            "60 W bulb",
+            "Both glow equally bright",
+            "Neither bulb will glow"
           ],
           "answer": 0,
-          "explanation": "भाववाच्य की क्रिया सदा अकर्मक, एकवचन, पुल्लिंग और अन्य पुरुष में रहती है।"
+          "explanation": "In series, current is constant and P = I^2R; since the 40 W bulb has higher resistance (R = V^2/P), it dissipates more power and glows brighter."
         },
         {
-          "q": "निम्नलिखित में से कौन-सा वाक्य कर्मवाच्य का उदाहरण नहीं है?",
+          "q": "If two electric bulbs rated 40 W, 220 V and 60 W, 220 V are connected in parallel across a 220 V supply, which bulb glows brighter?",
           "options": [
-            "अध्यापक द्वारा पाठ पढ़ाया गया।",
-            "मजदूरों द्वारा सड़क बनाई जा रही है।",
-            "बच्चा रात भर रोता रहा।",
-            "नाई द्वारा बाल काटे गए।"
+            "40 W bulb",
+            "60 W bulb",
+            "Both glow equally bright",
+            "Cannot be determined"
+          ],
+          "answer": 1,
+          "explanation": "In parallel, voltage is identical across both bulbs, so the bulb with the higher power rating (60 W) consumes more power and glows brighter."
+        },
+        {
+          "q": "A uniform wire of resistance 20 Ω is bent into the form of a complete circle. The effective resistance between two diametrically opposite points is:",
+          "options": [
+            "20 Ω",
+            "10 Ω",
+            "5 Ω",
+            "2.5 Ω"
           ],
           "answer": 2,
-          "explanation": "'बच्चा रात भर रोता रहा' में कर्ता की प्रधानता और अकर्मक क्रिया होने से यह कर्तृवाच्य है।"
+          "explanation": "The circle splits into two semicircular halves of 10 Ω each connected in parallel, giving an equivalent resistance of 5 Ω."
         },
         {
-          "q": "'<u>रोहन</u> प्रतिदिन विद्यालय जाता है।' रेखांकित पद का सही पद-परिचय चुनिए:",
+          "q": "An electric heater rated 1 kW operates for 2 hours daily in the month of April. What is the total cost of electricity at ₹5 per unit (kWh)?",
           "options": [
-            "जातिवाचक संज्ञा, पुल्लिंग, एकवचन, कर्म कारक",
-            "व्यक्तिवाचक संज्ञा, पुल्लिंग, एकवचन, कर्ता कारक",
-            "व्यक्तिवाचक संज्ञा, स्त्रीलिंग, एकवचन, कर्ता कारक",
-            "भाववाचक संज्ञा, पुल्लिंग, एकवचन, करण कारक"
+            "₹150",
+            "₹300",
+            "₹310",
+            "₹600"
           ],
           "answer": 1,
-          "explanation": "'रोहन' एक विशेष व्यक्ति का नाम है और क्रिया का संपादन करने वाला कर्ता कारक है।"
+          "explanation": "Energy consumed = 1 kW × 2 h/day × 30 days = 60 kWh; total cost = 60 × 5 = ₹300."
         },
         {
-          "q": "'<u>वह</u> कल मुंबई जाएगा।' रेखांकित पद का सही पद-परिचय क्या है?",
+          "q": "How must three resistors of 6 Ω each be connected to obtain an effective resistance of 9 Ω?",
           "options": [
-            "निश्चयवाचक सर्वनाम, पुल्लिंग, एकवचन, कर्ता कारक",
-            "अन्य पुरुषवाचक सर्वनाम, पुल्लिंग, एकवचन, कर्ता कारक",
-            "मध्यम पुरुषवाचक सर्वनाम, स्त्रीलिंग, एकवचन, कर्ता कारक",
-            "निजवाचक सर्वनाम, पुल्लिंग, एकवचन, कर्म कारक"
-          ],
-          "answer": 1,
-          "explanation": "'वह' तीसरे व्यक्ति के लिए प्रयुक्त अन्य पुरुषवाचक सर्वनाम और क्रिया का कर्ता है।"
-        },
-        {
-          "q": "'बाग में <u>लाल</u> गुलाब खिले हैं।' रेखांकित पद का सही पद-परिचय चुनिए:",
-          "options": [
-            "गुणवाचक विशेषण, पुल्लिंग, बहुवचन, विशेष्य 'गुलाब'",
-            "संख्यावाचक विशेषण, पुल्लिंग, एकवचन, विशेष्य 'गुलाब'",
-            "सार्वनामिक विशेषण, पुल्लिंग, बहुवचन, विशेष्य 'गुलाब'",
-            "परिमाणवाचक विशेषण, पुल्लिंग, बहुवचन, विशेष्य 'बाग'"
-          ],
-          "answer": 0,
-          "explanation": "'लाल' रंग रूपी गुण को दर्शा रहा है तथा बहुवचन विशेष्य 'गुलाब' से संबंधित है।"
-        },
-        {
-          "q": "'घोड़ा मैदान में <u>तेज</u> दौड़ता है।' रेखांकित पद का व्याकरणिक परिचय है:",
-          "options": [
-            "स्थानवाचक क्रियाविशेषण",
-            "कालवाचक क्रियाविशेषण",
-            "रीतिवाचक क्रियाविशेषण, 'दौड़ता है' क्रिया की विशेषता",
-            "परिमाणवाचक क्रियाविशेषण"
+            "All three in series",
+            "All three in parallel",
+            "Two in parallel, connected in series with the third",
+            "Two in series, connected in parallel with the third"
           ],
           "answer": 2,
-          "explanation": "'तेज' शब्द दौड़ने की रीति/ढंग को बता रहा है, अतः यह रीतिवाचक क्रियाविशेषण है।"
+          "explanation": "Two 6 Ω resistors in parallel yield 3 Ω, which in series with the third 6 Ω resistor gives 3 + 6 = 9 Ω."
         },
         {
-          "q": "'बच्चा जोर-जोर से <u>हँस रहा है</u>।' रेखांकित पद का सही परिचय है:",
+          "q": "How much work is done in moving a charge of 4 C across two points having a potential difference of 12 V?",
           "options": [
-            "सकर्मक क्रिया, वर्तमान काल, एकवचन, पुल्लिंग",
-            "अकर्मक क्रिया, वर्तमान काल, एकवचन, पुल्लिंग, कर्तृवाच्य",
-            "अकर्मक क्रिया, भूतकाल, बहुवचन, स्त्रीलिंग",
-            "सकर्मक क्रिया, भविष्यत् काल, एकवचन, पुल्लिंग"
+            "3 J",
+            "16 J",
+            "48 J",
+            "0.33 J"
           ],
-          "answer": 1,
-          "explanation": "'हँसना' अकर्मक क्रिया है तथा वर्तमान काल, पुल्लिंग, एकवचन में कर्तृवाच्य रूप में प्रयुक्त है।"
+          "answer": 2,
+          "explanation": "Work done is given by W = V × Q = 12 V × 4 C = 48 J."
         },
         {
-          "q": "'गीता <u>और</u> बबीता दोनों सगी बहनें हैं।' रेखांकित पद का परिचय क्या है?",
+          "q": "An ammeter has a range of 0 to 2 A with 40 divisions between the 0 and 2 A marks. What is the least count of this ammeter?",
           "options": [
-            "समानाधिकरण समुच्चयबोधक अव्यय",
-            "व्यधिकरण समुच्चयबोधक अव्यय",
-            "संबंधबोधक अव्यय",
-            "विस्मयादिबोधक अव्यय"
-          ],
-          "answer": 0,
-          "explanation": "'और' दो समान पदों (संज्ञाओं) को जोड़ने वाला समानाधिकरण योजक अव्यय है।"
-        },
-        {
-          "q": "'पेड़ के <u>नीचे</u> एक गाय बैठी है।' रेखांकित पद का सही व्याकरणिक परिचय है:",
-          "options": [
-            "रीतिवाचक क्रियाविशेषण",
-            "संबंधबोधक अव्यय, 'पेड़' संज्ञा से संबंध दर्शाने वाला",
-            "समुच्चयबोधक अव्यय",
-            "विस्मयादिबोधक अव्यय"
-          ],
-          "answer": 1,
-          "explanation": "'के नीचे' संज्ञा के बाद आकर वाक्य के अन्य शब्दों से संबंध जोड़ने वाला संबंधबोधक अव्यय है।"
-        },
-        {
-          "q": "'तुमने <u>ही</u> यह शीशा तोड़ा है।' रेखांकित पद 'ही' का व्याकरणिक परिचय क्या है?",
-          "options": [
-            "क्रियाविशेषण अव्यय",
-            "निपात अव्यय (बल प्रदायक)",
-            "संबंधबोधक अव्यय",
-            "विस्मयादिबोधक अव्यय"
-          ],
-          "answer": 1,
-          "explanation": "'ही' पद पर विशेष बल देने के लिए प्रयुक्त निपात अव्यय है।"
-        },
-        {
-          "q": "'घंटी बजी और सभी विद्यार्थी कक्षा में चले गए।' वाक्य रूपांतरण की दृष्टि से सरल वाक्य होगा:",
-          "options": [
-            "जैसे ही घंटी बजी, वैसे ही सभी विद्यार्थी कक्षा में चले गए।",
-            "घंटी बजते ही सभी विद्यार्थी कक्षा में चले गए।",
-            "क्योंकि घंटी बजी, इसलिए विद्यार्थी कक्षा में गए।",
-            "जब घंटी बजी, तब सभी विद्यार्थी कक्षा में गए।"
-          ],
-          "answer": 1,
-          "explanation": "'घंटी बजते ही...' में केवल एक मुख्य समापिका क्रिया है, जो सरल वाक्य का लक्षण है।"
-        },
-        {
-          "q": "'पक्षी रात में नहीं सोते।' इस वाक्य का भाववाच्य रूप क्या होगा?",
-          "options": [
-            "पक्षियों से रात में सोया नहीं जाता।",
-            "पक्षियों द्वारा रात में नहीं सोया गया।",
-            "पक्षी रात में सो नहीं सकते।",
-            "पक्षियों से रात में नहीं सोएंगे।"
+            "0.05 A",
+            "0.02 A",
+            "0.5 A",
+            "0.1 A"
           ],
           "answer": 0,
-          "explanation": "कर्तृवाच्य की सामान्य वर्तमान काल क्रिया का भाववाच्य रूप 'सोया नहीं जाता' होता है।"
+          "explanation": "Least count = (Total range) / (Total divisions) = 2 A / 40 = 0.05 A."
         },
         {
-          "q": "'<u>अरे!</u> तुम कब आ गए?' रेखांकित पद का सही पद-परिचय होगा:",
+          "q": "A cylindrical copper wire is drawn such that its length increases by 100%. The electrical resistivity of the wire will:",
           "options": [
-            "विस्मयादिबोधक अव्यय, आश्चर्य का भाव सूचक",
-            "संबोधन कारक, पुल्लिंग, एकवचन",
-            "संबंधबोधक अव्यय, हर्ष सूचक",
-            "निपात अव्यय, बल प्रदायक"
+            "Double",
+            "Quadruple",
+            "Be halved",
+            "Remain unchanged"
+          ],
+          "answer": 3,
+          "explanation": "Resistivity is an intrinsic property of the material and does not depend on the dimensions of the conductor."
+        },
+        {
+          "q": "An electric iron draws a current of 4.54 A when connected to a 220 V mains. Which of the following standard fuse ratings should be used for safety?",
+          "options": [
+            "2 A",
+            "4 A",
+            "5 A",
+            "10 A"
+          ],
+          "answer": 2,
+          "explanation": "The fuse rating must be slightly greater than the maximum working current, making 5 A the appropriate standard fuse."
+        },
+        {
+          "q": "If the current flowing through a fixed ohmic resistor is reduced to half its initial value, the heat produced per second will become:",
+          "options": [
+            "One-half",
+            "One-fourth",
+            "Double",
+            "Four times"
+          ],
+          "answer": 1,
+          "explanation": "According to Joule's law, heat generated per second is proportional to I^2; halving current reduces heat dissipation by a factor of 4."
+        },
+        {
+          "q": "A wire of resistance R is melted and recast into a wire of half its original length. The new resistance of the wire will be:",
+          "options": [
+            "R/4",
+            "R/2",
+            "2 R",
+            "4 R"
           ],
           "answer": 0,
-          "explanation": "'अरे!' आश्चर्य के मनोभाव को प्रकट करने वाला विस्मयादिबोधक अव्यय है।"
+          "explanation": "Halving the length doubles the cross-sectional area to keep volume constant, resulting in R' = R/4."
+        },
+        {
+          "q": "A battery of 6 V is connected in series with resistors of 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω, and 10.6 Ω. How much current flows through the 10.6 Ω resistor?",
+          "options": [
+            "0.5 A",
+            "0.05 A",
+            "6 A",
+            "1.2 A"
+          ],
+          "answer": 0,
+          "explanation": "Total resistance R_total = 0.2 + 0.3 + 0.4 + 0.5 + 10.6 = 12 Ω; current is the same throughout the series circuit: I = V/R = 6/12 = 0.5 A."
+        },
+        {
+          "q": "Two metallic wires A and B of the same material have lengths in the ratio 1:2 and radii in the ratio 1:2. What is the ratio of their resistances (RA : RB)?",
+          "options": [
+            "1:1",
+            "1:2",
+            "2:1",
+            "4:1"
+          ],
+          "answer": 2,
+          "explanation": "Resistance R ∝ l/r^2; thus RA/RB = (l_A/l_B) × (r_B/r_A)^2 = (1/2) × (2/1)^2 = 2/1."
+        },
+        {
+          "q": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be:",
+          "options": [
+            "100 W",
+            "75 W",
+            "50 W",
+            "25 W"
+          ],
+          "answer": 3,
+          "explanation": "Bulb resistance R = V^2/P = 220^2/100 = 484 Ω; operated at 110 V, power P' = V'^2/R = 110^2/484 = 25 W."
+        },
+        {
+          "q": "A piece of wire of resistance R is cut into 'n' equal parts. These parts are then connected in parallel. If the equivalent resistance of this parallel combination is Rp, then the ratio R/Rp is:",
+          "options": [
+            "1/n^2",
+            "n",
+            "1/n",
+            "n^2"
+          ],
+          "answer": 3,
+          "explanation": "Resistance of each piece is R/n; when 'n' pieces are in parallel, Rp = (R/n)/n = R/n^2, so R/Rp = n^2."
+        },
+        {
+          "q": "Two conductors of the same length and cross-sectional area, one of copper and the other of nichrome, are connected in series to a battery. Which conductor generates more heat?",
+          "options": [
+            "Copper",
+            "Nichrome",
+            "Both generate equal heat",
+            "Depends on applied voltage"
+          ],
+          "answer": 1,
+          "explanation": "In series, current is identical; since nichrome has much higher resistivity and resistance, H = I^2Rt is greater for nichrome."
+        },
+        {
+          "q": "A steady current of 1 mA passes through a conductor. How many electrons pass through any cross-section of the conductor per minute?",
+          "options": [
+            "3.75 × 10^17",
+            "6.25 × 10^18",
+            "3.75 × 10^19",
+            "6.25 × 10^15"
+          ],
+          "answer": 0,
+          "explanation": "Q = I × t = 10^-3 A × 60 s = 0.06 C; number of electrons n = Q/e = 0.06 / (1.6 × 10^-19) = 3.75 × 10^17."
+        },
+        {
+          "q": "In an experiment verifying Ohm's law, a student plots V on the vertical axis and I on the horizontal axis. The graph is a straight line making an angle of 30° with the horizontal axis. The resistance is:",
+          "options": [
+            "√3 Ω",
+            "1/√3 Ω",
+            "3 Ω",
+            "1/3 Ω"
+          ],
+          "answer": 1,
+          "explanation": "The slope of the V-I line equals resistance R = tan(30°) = 1/√3 Ω."
+        },
+        {
+          "q": "Which property of a fuse wire makes it suitable for protecting domestic electrical circuits?",
+          "options": [
+            "High melting point and low resistance",
+            "High melting point and high resistance",
+            "Low melting point and appropriate resistance",
+            "Low melting point and zero resistance"
+          ],
+          "answer": 2,
+          "explanation": "A fuse must melt and break the circuit safely when current exceeds the safe limit, requiring a relatively low melting point."
+        },
+        {
+          "q": "What is the equivalent resistance between two points where three resistors of 2 Ω, 3 Ω, and 6 Ω are connected in parallel?",
+          "options": [
+            "11 Ω",
+            "1 Ω",
+            "0.5 Ω",
+            "1.5 Ω"
+          ],
+          "answer": 1,
+          "explanation": "1/Rp = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 6/6 = 1 Ω^-1, so Rp = 1 Ω."
         }
       ]
     }
