@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-19",
-  "display_date": "19 Dec 2026 (Saturday)",
-  "subject": "Physics",
-  "chapter": "Ch 11: Electricity",
+  "date": "2026-12-20",
+  "display_date": "20 Dec 2026 (Sunday)",
+  "subject": "SST (History)",
+  "chapter": "Ch 2: Nationalism in India",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 11: Electricity — Core Concepts",
+      "topic": "Ch 2: Nationalism in India — Core Concepts",
       "questions": [
         {
-          "q": "What is the SI unit of electric charge?",
+          "q": "In which month and year did Mahatma Gandhi return to India from South Africa?",
           "options": [
-            "Ampere",
-            "Coulomb",
-            "Volt",
-            "Ohm"
-          ],
-          "answer": 1,
-          "explanation": "The SI unit of electric charge is the coulomb (C)."
-        },
-        {
-          "q": "Electric current is defined as the rate of flow of:",
-          "options": [
-            "Electric charges",
-            "Atoms",
-            "Photons",
-            "Neutrons"
+            "January 1915",
+            "March 1916",
+            "August 1914",
+            "October 1915"
           ],
           "answer": 0,
-          "explanation": "Electric current is the amount of electric charge flowing through a particular area in unit time."
+          "explanation": "Mahatma Gandhi returned to India from South Africa in January 1915."
         },
         {
-          "q": "Which instrument is used to measure electric current in a circuit?",
+          "q": "Gandhiji organised his first Satyagraha movement in 1917 at Champaran in Bihar to support:",
           "options": [
-            "Voltmeter",
-            "Ammeter",
-            "Galvanometer",
-            "Rheostat"
+            "Cotton mill workers",
+            "Peasants against the oppressive plantation system",
+            "Tribal forest dwellers",
+            "Railway workers"
           ],
           "answer": 1,
-          "explanation": "An ammeter is an instrument used to measure electric current in a circuit."
+          "explanation": "The Champaran Satyagraha of 1917 was organised to inspire peasants against the oppressive indigo plantation system."
         },
         {
-          "q": "An ammeter is always connected in an electric circuit in:",
+          "q": "The Kheda Satyagraha of 1917 was organised by Gandhiji to support peasants affected by:",
           "options": [
-            "Parallel",
-            "Series",
-            "Either series or parallel",
-            "Reverse bias"
+            "High salt taxes",
+            "Crop failure and plague epidemic",
+            "Forced army recruitment",
+            "Low market prices of indigo"
           ],
           "answer": 1,
-          "explanation": "An ammeter has very low resistance and must always be connected in series."
+          "explanation": "Peasants in Kheda could not pay revenue due to crop failure and a plague epidemic, demanding revenue collection be relaxed."
         },
         {
-          "q": "One ampere is defined as the flow of:",
+          "q": "In 1918, Mahatma Gandhi went to Ahmedabad to organise a Satyagraha movement amongst:",
           "options": [
-            "1 C of charge per minute",
-            "1 C of charge per second",
-            "1 J of work per coulomb",
-            "1 V per ohm"
+            "Tea garden labourers",
+            "Cotton mill workers",
+            "Mine workers",
+            "Peasant farmers"
           ],
           "answer": 1,
-          "explanation": "One ampere constitutes the flow of one coulomb of charge per second (1 A = 1 C/s)."
+          "explanation": "Gandhiji went to Ahmedabad in 1918 to intervene in a dispute between cotton mill owners and workers."
         },
         {
-          "q": "The work done in moving a unit positive charge between two points defines:",
+          "q": "What power did the Rowlatt Act of 1919 give to the British government?",
           "options": [
-            "Electric current",
-            "Electric power",
-            "Potential difference",
-            "Electrical resistance"
+            "To collect salt taxes without limits",
+            "To detain political prisoners without trial for two years",
+            "To censor all vernacular newspapers",
+            "To disband the Indian National Congress"
+          ],
+          "answer": 1,
+          "explanation": "The Rowlatt Act allowed detention of political prisoners without trial for up to two years."
+        },
+        {
+          "q": "On which fateful date did the Jallianwala Bagh massacre take place in Amritsar?",
+          "options": [
+            "10 April 1919",
+            "13 April 1919",
+            "6 April 1919",
+            "1 May 1919"
+          ],
+          "answer": 1,
+          "explanation": "The infamous Jallianwala Bagh massacre occurred on 13 April 1919, the day of the Baisakhi festival."
+        },
+        {
+          "q": "What was General Dyer's declared objective behind the Jallianwala Bagh firing?",
+          "options": [
+            "To capture local nationalist leaders",
+            "To enforce a new income tax",
+            "To produce a moral effect and create terror",
+            "To protect British civilians from riots"
           ],
           "answer": 2,
-          "explanation": "Electric potential difference between two points is work done per unit charge (V = W/Q)."
+          "explanation": "Dyer stated his object was to 'produce a moral effect' and create a feeling of terror and awe in the minds of satyagrahis."
         },
         {
-          "q": "What is the SI unit of electric potential difference?",
+          "q": "The Khilafat Committee was formed in Bombay in March 1919 under the leadership of which two brothers?",
           "options": [
-            "Joule",
-            "Ohm",
-            "Volt",
-            "Ampere"
-          ],
-          "answer": 2,
-          "explanation": "The SI unit of electric potential difference is volt (V)."
-        },
-        {
-          "q": "A voltmeter is connected across a component in:",
-          "options": [
-            "Series",
-            "Parallel",
-            "Any orientation",
-            "Opposite to the cell"
-          ],
-          "answer": 1,
-          "explanation": "A voltmeter has high resistance and is always connected in parallel across the points to be measured."
-        },
-        {
-          "q": "According to Ohm's law, at constant temperature, the current is:",
-          "options": [
-            "Inversely proportional to voltage",
-            "Directly proportional to potential difference",
-            "Independent of resistance",
-            "Directly proportional to charge"
-          ],
-          "answer": 1,
-          "explanation": "Ohm's law states that current (I) is directly proportional to potential difference (V) at constant temperature."
-        },
-        {
-          "q": "The SI unit of electrical resistance is:",
-          "options": [
-            "Ohm",
-            "Volt",
-            "Siemens",
-            "Ohm-meter"
+            "Muhammad Ali and Shaukat Ali",
+            "Khan Abdul Ghaffar Khan and brother",
+            "Syed Ahmad Khan and brother",
+            "Liaquat Ali and brother"
           ],
           "answer": 0,
-          "explanation": "The SI unit of resistance is ohm, represented by the Greek letter omega (Ω)."
+          "explanation": "A young generation of Muslim leaders like Muhammad Ali and Shaukat Ali formed the Khilafat Committee."
         },
         {
-          "q": "A component used in a circuit to regulate current without changing the voltage source is a:",
+          "q": "At which Congress session in December 1920 was the Non-Cooperation programme finally adopted?",
           "options": [
-            "Fuse",
-            "Voltmeter",
-            "Rheostat",
-            "Galvanometer"
+            "Calcutta session",
+            "Nagpur session",
+            "Madras session",
+            "Lahore session"
+          ],
+          "answer": 1,
+          "explanation": "At the Congress session at Nagpur in December 1920, a compromise was worked out and the Non-Cooperation programme was adopted."
+        },
+        {
+          "q": "During the Non-Cooperation Movement, which political party in Madras did NOT boycott council elections?",
+          "options": [
+            "Congress Party",
+            "Justice Party",
+            "Muslim League",
+            "Swaraj Party"
+          ],
+          "answer": 1,
+          "explanation": "The Justice Party of non-Brahmans in Madras felt that entering councils was one way of gaining power."
+        },
+        {
+          "q": "Who led the peasant movement in Awadh during the Non-Cooperation Movement?",
+          "options": [
+            "Baba Ramchandra",
+            "Alluri Sitaram Raju",
+            "Birsa Munda",
+            "Mahatma Gandhi"
+          ],
+          "answer": 0,
+          "explanation": "In Awadh, peasants were led by Baba Ramchandra, a sanyasi who had earlier been an indentured labourer in Fiji."
+        },
+        {
+          "q": "The Oudh Kisan Sabha set up in October 1920 was headed by Baba Ramchandra and:",
+          "options": [
+            "Jawaharlal Nehru",
+            "Subhas Chandra Bose",
+            "Sardar Patel",
+            "Motilal Nehru"
+          ],
+          "answer": 0,
+          "explanation": "The Oudh (Awadh) Kisan Sabha was set up by Jawaharlal Nehru, Baba Ramchandra, and a few others."
+        },
+        {
+          "q": "A militant guerrilla movement spread in the Gudem Hills of Andhra Pradesh under the leadership of:",
+          "options": [
+            "Alluri Sitaram Raju",
+            "Birsa Munda",
+            "Titu Mir",
+            "Kanhu Murmu"
+          ],
+          "answer": 0,
+          "explanation": "Alluri Sitaram Raju claimed special powers and led the tribal guerrilla resistance in the Gudem Hills."
+        },
+        {
+          "q": "Under which colonial legislation were plantation workers in Assam prevented from leaving tea gardens without permission?",
+          "options": [
+            "Rowlatt Act of 1919",
+            "Inland Emigration Act of 1859",
+            "Arms Act of 1878",
+            "Vernacular Press Act of 1878"
+          ],
+          "answer": 1,
+          "explanation": "The Inland Emigration Act of 1859 prohibited tea plantation workers from leaving gardens without prior permission."
+        },
+        {
+          "q": "Why did Mahatma Gandhi abruptly halt the Non-Cooperation Movement in February 1922?",
+          "options": [
+            "Failure of talks with the Viceroy",
+            "Outbreak of violence at Chauri Chaura",
+            "Arrest of Jawaharlal Nehru",
+            "Achievement of Purna Swaraj"
+          ],
+          "answer": 1,
+          "explanation": "Gandhiji withdrew the movement after a violent clash between police and peasants at Chauri Chaura in Gorakhpur."
+        },
+        {
+          "q": "Who among the following founded the Swaraj Party within the Congress to argue for entering council politics?",
+          "options": [
+            "C.R. Das and Motilal Nehru",
+            "Jawaharlal Nehru and Subhas Chandra Bose",
+            "Gandhiji and Sardar Patel",
+            "B.R. Ambedkar and M.A. Jinnah"
+          ],
+          "answer": 0,
+          "explanation": "C.R. Das and Motilal Nehru formed the Swaraj Party within the Congress to advocate return to council politics."
+        },
+        {
+          "q": "Why was the Statutory Commission headed by Sir John Simon opposed by all Indian parties?",
+          "options": [
+            "It proposed high taxes on agriculture",
+            "It did not have a single Indian member",
+            "It recommended the partition of Bengal",
+            "It abolished provincial councils"
+          ],
+          "answer": 1,
+          "explanation": "The Simon Commission was boycotted because all its seven members were British, without a single Indian member."
+        },
+        {
+          "q": "Under whose presidency did the Lahore Congress formalise the demand for 'Purna Swaraj' in December 1929?",
+          "options": [
+            "Mahatma Gandhi",
+            "Jawaharlal Nehru",
+            "Vallabhbhai Patel",
+            "Subhas Chandra Bose"
+          ],
+          "answer": 1,
+          "explanation": "In December 1929, under the presidency of Jawaharlal Nehru, the Lahore Congress formalised the demand for 'Purna Swaraj'."
+        },
+        {
+          "q": "How many trusted volunteers accompanied Mahatma Gandhi when he began the historic Salt March from Sabarmati Ashram?",
+          "options": [
+            "50",
+            "72",
+            "78",
+            "100"
           ],
           "answer": 2,
-          "explanation": "A variable resistor or rheostat is used to regulate current by varying resistance."
+          "explanation": "Mahatma Gandhi started his famous Salt March accompanied by 78 of his trusted volunteers."
         },
         {
-          "q": "If the length of a conductor is doubled, keeping its cross-sectional area constant, its resistance:",
+          "q": "On which day did Mahatma Gandhi reach Dandi and ceremonially violate the salt law?",
           "options": [
-            "Remains unchanged",
-            "Halves",
-            "Doubles",
-            "Quadruples"
-          ],
-          "answer": 2,
-          "explanation": "Resistance is directly proportional to the length of the conductor (R ∝ l)."
-        },
-        {
-          "q": "What happens to the resistance of a wire when its cross-sectional area is doubled?",
-          "options": [
-            "It is doubled",
-            "It is halved",
-            "It becomes four times",
-            "It remains the same"
+            "12 March 1930",
+            "6 April 1930",
+            "26 January 1930",
+            "5 March 1931"
           ],
           "answer": 1,
-          "explanation": "Resistance is inversely proportional to the cross-sectional area of a conductor (R ∝ 1/A)."
+          "explanation": "Gandhiji reached Dandi on 6 April 1930 and manufactured salt by boiling sea water, breaking the salt monopoly."
         },
         {
-          "q": "What is the SI unit of electrical resistivity?",
+          "q": "The Federation of Indian Chambers of Commerce and Industry (FICCI) was established in which year?",
           "options": [
-            "Ω",
-            "Ω / m",
-            "Ω·m",
-            "Ω·m²"
-          ],
-          "answer": 2,
-          "explanation": "The SI unit of electrical resistivity (ρ) is ohm-meter (Ω·m)."
-        },
-        {
-          "q": "Why are alloys like nichrome preferred in heating devices over pure metals?",
-          "options": [
-            "They have low melting points",
-            "They have higher resistivity and do not oxidize easily",
-            "They conduct electricity faster",
-            "They have zero resistance"
+            "1920",
+            "1927",
+            "1930",
+            "1932"
           ],
           "answer": 1,
-          "explanation": "Alloys have high resistivity and do not oxidize (burn) readily at high temperatures."
+          "explanation": "Indian merchants and industrialists formed FICCI in 1927 to organise their business interests."
         },
         {
-          "q": "In a series combination of resistors, which quantity remains constant across all resistors?",
+          "q": "Who organized the Dalits into the 'Depressed Classes Association' in 1930?",
           "options": [
-            "Potential difference",
-            "Electric current",
-            "Electrical power",
-            "Total resistance"
+            "Dr. B.R. Ambedkar",
+            "Jyotirao Phule",
+            "Mahatma Gandhi",
+            "Periyar E.V. Ramasamy"
+          ],
+          "answer": 0,
+          "explanation": "Dr. B.R. Ambedkar organized the Dalits into the Depressed Classes Association in 1930."
+        },
+        {
+          "q": "The Poona Pact of September 1932 was signed between Mahatma Gandhi and which leader?",
+          "options": [
+            "Muhammad Ali Jinnah",
+            "Dr. B.R. Ambedkar",
+            "Lord Irwin",
+            "Jawaharlal Nehru"
           ],
           "answer": 1,
-          "explanation": "In a series circuit, the same current flows through every component."
+          "explanation": "The Poona Pact resulted from negotiations between Mahatma Gandhi and Dr. B.R. Ambedkar regarding electoral representation."
         },
         {
-          "q": "In a parallel combination of resistors, which quantity remains the same across each resistor?",
+          "q": "Who painted the famous image of Bharat Mata portraying her as an ascetic, calm, and spiritual figure in 1905?",
           "options": [
-            "Current",
-            "Potential difference",
-            "Resistivity",
-            "Power dissipated"
+            "Raja Ravi Varma",
+            "Abanindranath Tagore",
+            "Rabindranath Tagore",
+            "Nandalal Bose"
           ],
           "answer": 1,
-          "explanation": "The potential difference across every resistor connected in parallel is identical."
+          "explanation": "Abanindranath Tagore painted the iconic image of Bharat Mata, depicting her as an ascetic and divine figure."
         },
         {
-          "q": "The total resistance of two identical resistors of resistance R connected in parallel is:",
+          "q": "Who composed the national hymn 'Vande Mataram' in the 1870s?",
           "options": [
-            "2R",
-            "R",
-            "R/2",
-            "R/4"
+            "Bankim Chandra Chattopadhyay",
+            "Rabindranath Tagore",
+            "Abanindranath Tagore",
+            "Sarojini Naidu"
           ],
-          "answer": 2,
-          "explanation": "For parallel combination, 1/Rp = 1/R + 1/R = 2/R, which gives Rp = R/2."
-        },
-        {
-          "q": "Which formula represents Joule's law of heating?",
-          "options": [
-            "H = V / I",
-            "H = I²Rt",
-            "H = IRt",
-            "H = I R / t"
-          ],
-          "answer": 1,
-          "explanation": "Joule's law states that heat produced is given by H = I²Rt."
-        },
-        {
-          "q": "Which metal is almost exclusively used for the filament of electric lamps?",
-          "options": [
-            "Copper",
-            "Aluminium",
-            "Tungsten",
-            "Nichrome"
-          ],
-          "answer": 2,
-          "explanation": "Tungsten has a very high melting point (3380 °C), making it ideal for lamp filaments."
-        },
-        {
-          "q": "Which gases are chemically inactive and commonly filled inside electric bulbs?",
-          "options": [
-            "Hydrogen and Oxygen",
-            "Nitrogen and Argon",
-            "Carbon dioxide and Methane",
-            "Helium and Chlorine"
-          ],
-          "answer": 1,
-          "explanation": "Bulbs are usually filled with inactive nitrogen and argon gases to prolong filament life."
-        },
-        {
-          "q": "An electric fuse is a safety device based on the:",
-          "options": [
-            "Magnetic effect of current",
-            "Chemical effect of current",
-            "Heating effect of current",
-            "Optical effect of current"
-          ],
-          "answer": 2,
-          "explanation": "A fuse works on the heating effect of current and melts when excessive current flows."
-        },
-        {
-          "q": "In a household circuit, an electric fuse is always connected in:",
-          "options": [
-            "Parallel with the live wire",
-            "Series with the live wire",
-            "Series with the neutral wire",
-            "Parallel with the earth wire"
-          ],
-          "answer": 1,
-          "explanation": "The fuse is connected in series with the live wire to break the circuit upon overloading."
-        },
-        {
-          "q": "What is the SI unit of electric power?",
-          "options": [
-            "Joule",
-            "Watt",
-            "Kilowatt-hour",
-            "Volt-ampere-hour"
-          ],
-          "answer": 1,
-          "explanation": "The SI unit of electric power is the watt (W)."
-        },
-        {
-          "q": "One commercial unit of electrical energy (1 kWh) is equal to:",
-          "options": [
-            "3.6 × 10⁵ J",
-            "3.6 × 10⁶ J",
-            "1000 J",
-            "3.6 × 10³ J"
-          ],
-          "answer": 1,
-          "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J."
+          "answer": 0,
+          "explanation": "Bankim Chandra Chattopadhyay wrote 'Vande Mataram' in the 1870s as a hymn to the motherland."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 11: Electricity — Board Level",
+      "topic": "Ch 2: Nationalism in India — Board Level",
       "questions": [
         {
-          "q": "A cylindrical conductor of length 'l' and uniform area of cross-section 'A' has resistance 'R'. Another conductor of length 2.5l and resistance 0.5R of the same material has an area of cross-section:",
+          "q": "According to the Census of 1921, how many people perished across India as a result of famines and the influenza epidemic?",
           "options": [
-            "5 A",
-            "2.5 A",
-            "0.5 A",
-            "1.25 A"
-          ],
-          "answer": 0,
-          "explanation": "Since R = ρl/A, we have A' = ρl'/R' = ρ(2.5l)/(0.5R) = 5(ρl/R) = 5A."
-        },
-        {
-          "q": "A wire of resistance R is cut into 5 equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the ratio R/R' is:",
-          "options": [
-            "1/25",
-            "1/5",
-            "5",
-            "25"
-          ],
-          "answer": 3,
-          "explanation": "Each part has resistance R/5; connecting 5 such parts in parallel gives R' = (R/5)/5 = R/25, so R/R' = 25."
-        },
-        {
-          "q": "A uniform wire of resistance R is stretched such that its length is doubled. What is the new resistance of the wire?",
-          "options": [
-            "2 R",
-            "4 R",
-            "R/2",
-            "R/4"
-          ],
-          "answer": 1,
-          "explanation": "When stretched to double its length, area of cross-section halves to conserve volume, resulting in a 4-fold increase in resistance."
-        },
-        {
-          "q": "The V-I graph for a metallic wire at two different temperatures T1 and T2 is plotted with V on the y-axis and I on the x-axis. The slope of the line for T1 is steeper than that for T2. Which of the following is correct?",
-          "options": [
-            "T1 > T2",
-            "T1 < T2",
-            "T1 = T2",
-            "No relation between T and slope"
-          ],
-          "answer": 0,
-          "explanation": "The slope of a V-I graph gives resistance, and since resistance of metals increases with temperature, T1 > T2."
-        },
-        {
-          "q": "If 10^20 electrons pass through a given cross-section of a conductor in 16 seconds, the magnitude of electric current is:",
-          "options": [
-            "0.1 A",
-            "1 A",
-            "1.6 A",
-            "10 A"
-          ],
-          "answer": 1,
-          "explanation": "Total charge Q = n × e = 10^20 × 1.6 × 10^-19 C = 16 C, so current I = Q/t = 16/16 = 1 A."
-        },
-        {
-          "q": "Two electric bulbs rated 40 W, 220 V and 60 W, 220 V are connected in series across a 220 V supply. Which bulb will glow brighter?",
-          "options": [
-            "40 W bulb",
-            "60 W bulb",
-            "Both glow equally bright",
-            "Neither bulb will glow"
-          ],
-          "answer": 0,
-          "explanation": "In series, current is constant and P = I^2R; since the 40 W bulb has higher resistance (R = V^2/P), it dissipates more power and glows brighter."
-        },
-        {
-          "q": "If two electric bulbs rated 40 W, 220 V and 60 W, 220 V are connected in parallel across a 220 V supply, which bulb glows brighter?",
-          "options": [
-            "40 W bulb",
-            "60 W bulb",
-            "Both glow equally bright",
-            "Cannot be determined"
-          ],
-          "answer": 1,
-          "explanation": "In parallel, voltage is identical across both bulbs, so the bulb with the higher power rating (60 W) consumes more power and glows brighter."
-        },
-        {
-          "q": "A uniform wire of resistance 20 Ω is bent into the form of a complete circle. The effective resistance between two diametrically opposite points is:",
-          "options": [
-            "20 Ω",
-            "10 Ω",
-            "5 Ω",
-            "2.5 Ω"
+            "5 to 6 million",
+            "8 to 10 million",
+            "12 to 13 million",
+            "15 to 18 million"
           ],
           "answer": 2,
-          "explanation": "The circle splits into two semicircular halves of 10 Ω each connected in parallel, giving an equivalent resistance of 5 Ω."
+          "explanation": "NCERT states that according to the 1921 census, 12 to 13 million people died due to famines and epidemics."
         },
         {
-          "q": "An electric heater rated 1 kW operates for 2 hours daily in the month of April. What is the total cost of electricity at ₹5 per unit (kWh)?",
+          "q": "As a result of the boycott movement during Non-Cooperation, the value of foreign cloth imports dropped between 1921 and 1922 from Rs 102 crore to:",
           "options": [
-            "₹150",
-            "₹300",
-            "₹310",
-            "₹600"
+            "Rs 75 crore",
+            "Rs 57 crore",
+            "Rs 42 crore",
+            "Rs 30 crore"
           ],
           "answer": 1,
-          "explanation": "Energy consumed = 1 kW × 2 h/day × 30 days = 60 kWh; total cost = 60 × 5 = ₹300."
+          "explanation": "The import of foreign cloth halved between 1921 and 1922, plummeting from Rs 102 crore to Rs 57 crore."
         },
         {
-          "q": "How must three resistors of 6 Ω each be connected to obtain an effective resistance of 9 Ω?",
+          "q": "During the historic Salt March, Mahatma Gandhi walked 240 miles in 24 days. What was the average distance covered per day?",
           "options": [
-            "All three in series",
-            "All three in parallel",
-            "Two in parallel, connected in series with the third",
-            "Two in series, connected in parallel with the third"
+            "8 miles",
+            "10 miles",
+            "12 miles",
+            "15 miles"
+          ],
+          "answer": 1,
+          "explanation": "Gandhiji walked 240 miles over 24 days, which averages to 10 miles each day."
+        },
+        {
+          "q": "In which province was the council election NOT boycotted by local political leaders during the Non-Cooperation Movement?",
+          "options": [
+            "Bengal",
+            "Madras",
+            "Bombay",
+            "United Provinces"
+          ],
+          "answer": 1,
+          "explanation": "In Madras, the Justice Party, representing non-Brahmans, contested elections to gain power usually reserved for Brahmans."
+        },
+        {
+          "q": "By October 1920, the Oudh Kisan Sabha was set up headed by Jawaharlal Nehru, Baba Ramchandra, and a few others. Within a month, how many branches were formed across the region?",
+          "options": [
+            "Over 100",
+            "Over 200",
+            "Over 300",
+            "Over 500"
           ],
           "answer": 2,
-          "explanation": "Two 6 Ω resistors in parallel yield 3 Ω, which in series with the third 6 Ω resistor gives 3 + 6 = 9 Ω."
+          "explanation": "Within a month of its formation, over 300 branches of the Oudh Kisan Sabha were established in villages across Awadh."
         },
         {
-          "q": "How much work is done in moving a charge of 4 C across two points having a potential difference of 12 V?",
+          "q": "Under which colonial legislation were tea plantation workers in Assam prohibited from leaving the tea gardens without official permission?",
           "options": [
-            "3 J",
-            "16 J",
-            "48 J",
-            "0.33 J"
-          ],
-          "answer": 2,
-          "explanation": "Work done is given by W = V × Q = 12 V × 4 C = 48 J."
-        },
-        {
-          "q": "An ammeter has a range of 0 to 2 A with 40 divisions between the 0 and 2 A marks. What is the least count of this ammeter?",
-          "options": [
-            "0.05 A",
-            "0.02 A",
-            "0.5 A",
-            "0.1 A"
+            "Inland Emigration Act of 1859",
+            "Rowlatt Act of 1919",
+            "Vernacular Press Act of 1878",
+            "Indian Forest Act of 1865"
           ],
           "answer": 0,
-          "explanation": "Least count = (Total range) / (Total divisions) = 2 A / 40 = 0.05 A."
+          "explanation": "Under the Inland Emigration Act of 1859, plantation workers were rarely permitted to leave the tea estates without permission."
         },
         {
-          "q": "A cylindrical copper wire is drawn such that its length increases by 100%. The electrical resistivity of the wire will:",
+          "q": "Identify the correct chronological sequence of Mahatma Gandhi's early Satyagraha movements in India:",
           "options": [
-            "Double",
-            "Quadruple",
-            "Be halved",
-            "Remain unchanged"
+            "Kheda -> Champaran -> Ahmedabad Mill Strike",
+            "Champaran -> Kheda -> Ahmedabad Mill Strike",
+            "Champaran -> Ahmedabad Mill Strike -> Kheda",
+            "Ahmedabad Mill Strike -> Champaran -> Kheda"
           ],
-          "answer": 3,
-          "explanation": "Resistivity is an intrinsic property of the material and does not depend on the dimensions of the conductor."
+          "answer": 1,
+          "explanation": "Champaran was launched in 1917, followed by Kheda in 1917, and the Ahmedabad cotton mill strike in 1918."
         },
         {
-          "q": "An electric iron draws a current of 4.54 A when connected to a 220 V mains. Which of the following standard fuse ratings should be used for safety?",
+          "q": "At which Congress session was the proposal for the Non-Cooperation programme finally ratified and adopted after months of internal debate?",
           "options": [
-            "2 A",
-            "4 A",
-            "5 A",
-            "10 A"
+            "Calcutta (September 1920)",
+            "Nagpur (December 1920)",
+            "Lahore (December 1929)",
+            "Madras (December 1927)"
+          ],
+          "answer": 1,
+          "explanation": "A compromise was worked out and the Non-Cooperation programme was formally adopted at the Nagpur session in December 1920."
+        },
+        {
+          "q": "Which leader claimed that he had special healing powers, could make astrological predictions, and could survive even bullet shots during the tribal rebellion in Andhra Pradesh?",
+          "options": [
+            "Baba Ramchandra",
+            "Birsa Munda",
+            "Alluri Sitaram Raju",
+            "Titu Mir"
           ],
           "answer": 2,
-          "explanation": "The fuse rating must be slightly greater than the maximum working current, making 5 A the appropriate standard fuse."
+          "explanation": "Alluri Sitaram Raju led the Gudem Hills guerrilla movement and claimed divine healing and bullet-proof powers."
         },
         {
-          "q": "If the current flowing through a fixed ohmic resistor is reduced to half its initial value, the heat produced per second will become:",
+          "q": "To organize business interests against colonial trade policies, Indian merchants established the Indian Industrial and Commercial Congress and FICCI in which respective years?",
           "options": [
-            "One-half",
-            "One-fourth",
-            "Double",
-            "Four times"
+            "1915 and 1920",
+            "1920 and 1927",
+            "1927 and 1930",
+            "1919 and 1928"
           ],
           "answer": 1,
-          "explanation": "According to Joule's law, heat generated per second is proportional to I^2; halving current reduces heat dissipation by a factor of 4."
+          "explanation": "The Indian Industrial and Commercial Congress was formed in 1920, and the Federation of Indian Chambers of Commerce and Industries (FICCI) was formed in 1927."
         },
         {
-          "q": "A wire of resistance R is melted and recast into a wire of half its original length. The new resistance of the wire will be:",
+          "q": "Who among the following vehemently wrecked all hope of compromise over minority seat reservation at the All Parties Conference in 1928?",
           "options": [
-            "R/4",
-            "R/2",
-            "2 R",
-            "4 R"
+            "M.R. Jayakar",
+            "Muhammad Ali Jinnah",
+            "B.R. Ambedkar",
+            "Purshottamdas Thakurdas"
           ],
           "answer": 0,
-          "explanation": "Halving the length doubles the cross-sectional area to keep volume constant, resulting in R' = R/4."
+          "explanation": "M.R. Jayakar of the Hindu Mahasabha strongly opposed efforts at compromise regarding reserved Muslim representation in 1928."
         },
         {
-          "q": "A battery of 6 V is connected in series with resistors of 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω, and 10.6 Ω. How much current flows through the 10.6 Ω resistor?",
+          "q": "The Swaraj flag designed by Mahatma Gandhi in 1921 had which three colors and which central symbol?",
           "options": [
-            "0.5 A",
-            "0.05 A",
-            "6 A",
-            "1.2 A"
+            "Red, Green, Yellow with a lotus",
+            "Red, Green, White with a spinning wheel",
+            "Saffron, White, Green with a charkha",
+            "Red, Yellow, White with a crescent"
+          ],
+          "answer": 1,
+          "explanation": "Gandhiji's 1921 Swaraj tricolour was Red, Green, and White, carrying a spinning wheel (charkha) in the centre."
+        },
+        {
+          "q": "What major outcome was agreed upon between Mahatma Gandhi and Dr. B.R. Ambedkar in the Poona Pact of September 1932?",
+          "options": [
+            "Separate electorates for Depressed Classes in federal assemblies",
+            "Reserved seats in provincial and central councils through general electorate",
+            "Complete abolition of council entry by Dalits",
+            "Appointment of a Dalit representative as Congress President"
+          ],
+          "answer": 1,
+          "explanation": "The Poona Pact replaced separate electorates with reserved seats for Depressed Classes, to be voted on by a general electorate."
+        },
+        {
+          "q": "On what exact date did Mahatma Gandhi inaugurate the Civil Disobedience Movement by breaking the salt law at Dandi?",
+          "options": [
+            "12 March 1930",
+            "6 April 1930",
+            "26 January 1930",
+            "5 May 1930"
+          ],
+          "answer": 1,
+          "explanation": "Gandhiji reached Dandi on 6 April 1930 and ceremonially violated the law by manufacturing salt from boiled sea water."
+        },
+        {
+          "q": "Why did rich peasant communities like the Patidars of Gujarat and Jats of UP refuse to support the Civil Disobedience Movement when it was relaunched in 1932?",
+          "options": [
+            "The British government halved their revenue demands permanently",
+            "The movement was called off in 1931 without revenue rates being revised",
+            "They had joined the Swaraj Party to contest elections",
+            "Gandhiji supported the no-rent campaign of landless tenants"
+          ],
+          "answer": 1,
+          "explanation": "They were deeply disappointed when the movement was called off in 1931 without revenue rates being revised, refusing to join in 1932."
+        },
+        {
+          "q": "How many trusted volunteers accompanied Mahatma Gandhi when he began the Dandi March from Sabarmati Ashram on 12 March 1930?",
+          "options": [
+            "72",
+            "78",
+            "84",
+            "100"
+          ],
+          "answer": 1,
+          "explanation": "Mahatma Gandhi set out on the Salt March accompanied by 78 of his trusted volunteers."
+        },
+        {
+          "q": "Violent clashes broke out in Peshawar in April 1930 with crowds facing armoured cars and police firing following the arrest of which prominent leader?",
+          "options": [
+            "Maulana Abul Kalam Azad",
+            "Abdul Ghaffar Khan",
+            "Subhas Chandra Bose",
+            "Dr. Saifuddin Kitchlew"
+          ],
+          "answer": 1,
+          "explanation": "Angry demonstrations occurred in Peshawar after Abdul Ghaffar Khan, a devout disciple of Gandhiji, was arrested in April 1930."
+        },
+        {
+          "q": "In his celebrated 1905 painting, how did Abanindranath Tagore depict Bharat Mata to evoke nationalist devotion?",
+          "options": [
+            "As a fierce warrior goddess riding a lion",
+            "As an ascetic figure, calm, composed, divine, and spiritual",
+            "As a peasant woman working in agricultural fields",
+            "As a queen sitting on a royal throne holding weapons"
+          ],
+          "answer": 1,
+          "explanation": "Abanindranath Tagore portrayed Bharat Mata as an ascetic figure who was calm, composed, divine, and spiritual."
+        },
+        {
+          "q": "Who published the massive four-volume compilation titled 'The Folklore of Southern India', arguing that folklore was national literature?",
+          "options": [
+            "Rabindranath Tagore",
+            "Natesa Sastri",
+            "Subramania Bharati",
+            "Bankim Chandra Chattopadhyay"
+          ],
+          "answer": 1,
+          "explanation": "In Madras, Natesa Sastri published a massive four-volume collection of Tamil folk tales called 'The Folklore of Southern India'."
+        },
+        {
+          "q": "During the Civil Disobedience Movement, what did the term 'Swaraj' specifically mean to prominent Indian industrialists and merchants?",
+          "options": [
+            "Complete independence with absolute socialism",
+            "A time when colonial trade curbs would no longer exist and enterprise would flourish",
+            "Equal distribution of factory profits among manual laborers",
+            "Establishing total state monopoly over foreign trade"
+          ],
+          "answer": 1,
+          "explanation": "To businessmen, Swaraj meant an end to colonial trade restrictions and the freedom of business and industry without constraints."
+        },
+        {
+          "q": "Why was the Statutory Commission under Sir John Simon opposed unanimously by all Indian political parties upon its arrival in 1928?",
+          "options": [
+            "It suggested partition of Punjab and Bengal",
+            "It did not contain a single Indian member among its seven commissioners",
+            "It advocated the immediate end of the princely states",
+            "It rejected any constitutional reforms for India"
+          ],
+          "answer": 1,
+          "explanation": "The Simon Commission was greeted with 'Go Back Simon' because it was an all-British body with no Indian members."
+        },
+        {
+          "q": "In October 1929, Viceroy Lord Irwin attempted to appease Indian nationalists by announcing a vague offer of:",
+          "options": [
+            "Complete Independence within one year",
+            "'Dominion status' in an unspecified future",
+            "Immediate withdrawal of the British army",
+            "Abolition of the salt tax and revenue duties"
+          ],
+          "answer": 1,
+          "explanation": "Lord Irwin made a vague offer of 'dominion status' for India in an unspecified future and a Round Table Conference."
+        },
+        {
+          "q": "Under the presidency of Jawaharlal Nehru, the December 1929 Lahore Congress resolved that Independence Day would be celebrated nationwide on which upcoming date?",
+          "options": [
+            "15 August 1930",
+            "26 January 1930",
+            "13 April 1930",
+            "2 October 1930"
+          ],
+          "answer": 1,
+          "explanation": "The Lahore Congress declared 26 January 1930 as Independence Day, on which people were to pledge to struggle for Purna Swaraj."
+        },
+        {
+          "q": "Which two leaders formed the Swaraj Party within the Congress in 1923 to argue for a return to council politics?",
+          "options": [
+            "Jawaharlal Nehru and Subhas Chandra Bose",
+            "C.R. Das and Motilal Nehru",
+            "Mahatma Gandhi and Sardar Patel",
+            "Bal Gangadhar Tilak and Bipin Chandra Pal"
+          ],
+          "answer": 1,
+          "explanation": "C.R. Das and Motilal Nehru formed the Swaraj Party within the Congress to advocate entering legislative councils."
+        },
+        {
+          "q": "Under the terms of the Gandhi-Irwin Pact signed on 5 March 1931, Mahatma Gandhi consented to which of the following terms?",
+          "options": [
+            "Attending the Second Round Table Conference in London",
+            "Accepting separate electorates for minority groups",
+            "Permanently terminating the Congress party's political activities",
+            "Boycotting all future constitutional conferences"
           ],
           "answer": 0,
-          "explanation": "Total resistance R_total = 0.2 + 0.3 + 0.4 + 0.5 + 10.6 = 12 Ω; current is the same throughout the series circuit: I = V/R = 6/12 = 0.5 A."
-        },
-        {
-          "q": "Two metallic wires A and B of the same material have lengths in the ratio 1:2 and radii in the ratio 1:2. What is the ratio of their resistances (RA : RB)?",
-          "options": [
-            "1:1",
-            "1:2",
-            "2:1",
-            "4:1"
-          ],
-          "answer": 2,
-          "explanation": "Resistance R ∝ l/r^2; thus RA/RB = (l_A/l_B) × (r_B/r_A)^2 = (1/2) × (2/1)^2 = 2/1."
-        },
-        {
-          "q": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be:",
-          "options": [
-            "100 W",
-            "75 W",
-            "50 W",
-            "25 W"
-          ],
-          "answer": 3,
-          "explanation": "Bulb resistance R = V^2/P = 220^2/100 = 484 Ω; operated at 110 V, power P' = V'^2/R = 110^2/484 = 25 W."
-        },
-        {
-          "q": "A piece of wire of resistance R is cut into 'n' equal parts. These parts are then connected in parallel. If the equivalent resistance of this parallel combination is Rp, then the ratio R/Rp is:",
-          "options": [
-            "1/n^2",
-            "n",
-            "1/n",
-            "n^2"
-          ],
-          "answer": 3,
-          "explanation": "Resistance of each piece is R/n; when 'n' pieces are in parallel, Rp = (R/n)/n = R/n^2, so R/Rp = n^2."
-        },
-        {
-          "q": "Two conductors of the same length and cross-sectional area, one of copper and the other of nichrome, are connected in series to a battery. Which conductor generates more heat?",
-          "options": [
-            "Copper",
-            "Nichrome",
-            "Both generate equal heat",
-            "Depends on applied voltage"
-          ],
-          "answer": 1,
-          "explanation": "In series, current is identical; since nichrome has much higher resistivity and resistance, H = I^2Rt is greater for nichrome."
-        },
-        {
-          "q": "A steady current of 1 mA passes through a conductor. How many electrons pass through any cross-section of the conductor per minute?",
-          "options": [
-            "3.75 × 10^17",
-            "6.25 × 10^18",
-            "3.75 × 10^19",
-            "6.25 × 10^15"
-          ],
-          "answer": 0,
-          "explanation": "Q = I × t = 10^-3 A × 60 s = 0.06 C; number of electrons n = Q/e = 0.06 / (1.6 × 10^-19) = 3.75 × 10^17."
-        },
-        {
-          "q": "In an experiment verifying Ohm's law, a student plots V on the vertical axis and I on the horizontal axis. The graph is a straight line making an angle of 30° with the horizontal axis. The resistance is:",
-          "options": [
-            "√3 Ω",
-            "1/√3 Ω",
-            "3 Ω",
-            "1/3 Ω"
-          ],
-          "answer": 1,
-          "explanation": "The slope of the V-I line equals resistance R = tan(30°) = 1/√3 Ω."
-        },
-        {
-          "q": "Which property of a fuse wire makes it suitable for protecting domestic electrical circuits?",
-          "options": [
-            "High melting point and low resistance",
-            "High melting point and high resistance",
-            "Low melting point and appropriate resistance",
-            "Low melting point and zero resistance"
-          ],
-          "answer": 2,
-          "explanation": "A fuse must melt and break the circuit safely when current exceeds the safe limit, requiring a relatively low melting point."
-        },
-        {
-          "q": "What is the equivalent resistance between two points where three resistors of 2 Ω, 3 Ω, and 6 Ω are connected in parallel?",
-          "options": [
-            "11 Ω",
-            "1 Ω",
-            "0.5 Ω",
-            "1.5 Ω"
-          ],
-          "answer": 1,
-          "explanation": "1/Rp = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 6/6 = 1 Ω^-1, so Rp = 1 Ω."
+          "explanation": "By the Gandhi-Irwin Pact of March 1931, Gandhiji agreed to suspend Civil Disobedience and participate in the Second Round Table Conference."
         }
       ]
     }
