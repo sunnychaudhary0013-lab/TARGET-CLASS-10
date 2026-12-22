@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-21",
-  "display_date": "21 Dec 2026 (Monday)",
-  "subject": "Chemistry",
-  "chapter": "Ch 3: Metals and Non-metals",
+  "date": "2026-12-22",
+  "display_date": "22 Dec 2026 (Tuesday)",
+  "subject": "Biology",
+  "chapter": "Ch 7: How do Organisms Reproduce?",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 3: Metals and Non-metals — Core Concepts",
+      "topic": "Ch 7: How do Organisms Reproduce? — Core Concepts",
       "questions": [
         {
-          "q": "Which of the following non-metals is a liquid at room temperature?",
+          "q": "The fundamental biological process at the cellular level during reproduction is the creation of a:",
           "options": [
-            "Bromine",
-            "Iodine",
-            "Chlorine",
-            "Carbon"
+            "RNA copy",
+            "Protein copy",
+            "DNA copy",
+            "Cell wall copy"
+          ],
+          "answer": 2,
+          "explanation": "DNA copying is the basic event in reproduction, ensuring genetic information passes to the next generation."
+        },
+        {
+          "q": "Binary fission occurring in a definite orientation relative to whip-like structures is observed in:",
+          "options": [
+            "Amoeba",
+            "Leishmania",
+            "Plasmodium",
+            "Paramecium"
+          ],
+          "answer": 1,
+          "explanation": "Leishmania has a whip-like flagellum and divides by binary fission in a definite orientation."
+        },
+        {
+          "q": "Which organism reproduces by multiple fission under unfavorable conditions?",
+          "options": [
+            "Amoeba",
+            "Spirogyra",
+            "Plasmodium",
+            "Planaria"
+          ],
+          "answer": 2,
+          "explanation": "The malarial parasite Plasmodium divides into many daughter cells simultaneously by multiple fission."
+        },
+        {
+          "q": "Spirogyra simply breaks up into smaller pieces upon maturation. This asexual method is known as:",
+          "options": [
+            "Fission",
+            "Fragmentation",
+            "Regeneration",
+            "Budding"
+          ],
+          "answer": 1,
+          "explanation": "In simple multicellular organisms like Spirogyra, breaking into fragments leads to new individuals."
+        },
+        {
+          "q": "The ability of an organism to give rise to a complete individual from its cut body parts is called:",
+          "options": [
+            "Fragmentation",
+            "Regeneration",
+            "Vegetative propagation",
+            "Budding"
+          ],
+          "answer": 1,
+          "explanation": "Regeneration involves specialized cells proliferating to regenerate lost or cut body parts into full organisms."
+        },
+        {
+          "q": "Which organism can reproduce both by budding and regeneration?",
+          "options": [
+            "Amoeba",
+            "Hydra",
+            "Rhizopus",
+            "Spirogyra"
+          ],
+          "answer": 1,
+          "explanation": "Hydra uses regenerative cells for reproduction in the process of budding and can also regenerate fully."
+        },
+        {
+          "q": "In Bryophyllum, vegetative propagation naturally occurs via buds produced in the:",
+          "options": [
+            "Roots",
+            "Stem nodes",
+            "Leaf notches",
+            "Flowers"
+          ],
+          "answer": 2,
+          "explanation": "Bryophyllum develops adventitious buds along the notches of its leaf margins that drop and form new plants."
+        },
+        {
+          "q": "In Rhizopus (bread mould), the swollen structures containing reproductive cells are called:",
+          "options": [
+            "Hyphae",
+            "Sporangia",
+            "Zygotes",
+            "Rhizoids"
+          ],
+          "answer": 1,
+          "explanation": "The bloblike structures involved in reproduction in Rhizopus are sporangia, which contain spores."
+        },
+        {
+          "q": "Which part of a flower constitutes the female reproductive organ?",
+          "options": [
+            "Stamen",
+            "Carpel",
+            "Sepal",
+            "Petal"
+          ],
+          "answer": 1,
+          "explanation": "The carpel (or pistil), present in the center of a flower, is the female reproductive organ."
+        },
+        {
+          "q": "The transfer of pollen grains from the anther to the stigma of the same flower is called:",
+          "options": [
+            "Cross-pollination",
+            "Self-pollination",
+            "Fertilization",
+            "Germination"
+          ],
+          "answer": 1,
+          "explanation": "Self-pollination is the transfer of pollen from the anther to the stigma of the same flower."
+        },
+        {
+          "q": "After fertilization, which part of the flower develops into the seed?",
+          "options": [
+            "Ovary",
+            "Ovule",
+            "Style",
+            "Stigma"
+          ],
+          "answer": 1,
+          "explanation": "After fertilization, the ovule develops a tough coat and gradually turns into a seed."
+        },
+        {
+          "q": "In a germinating seed, the part that develops into the future shoot is the:",
+          "options": [
+            "Radicle",
+            "Plumule",
+            "Cotyledon",
+            "Endosperm"
+          ],
+          "answer": 1,
+          "explanation": "The plumule gives rise to the future shoot, while the radicle develops into the future root."
+        },
+        {
+          "q": "Why are testes located outside the abdominal cavity in the scrotum?",
+          "options": [
+            "Protection from mechanical injury",
+            "To maintain a lower temperature for sperm formation",
+            "To ease sperm discharge",
+            "To maintain higher hormone levels"
+          ],
+          "answer": 1,
+          "explanation": "Sperm formation requires a temperature about 2-3°C lower than normal body temperature."
+        },
+        {
+          "q": "Which hormone regulates the production of sperms and changes during puberty in males?",
+          "options": [
+            "Estrogen",
+            "Testosterone",
+            "Progesterone",
+            "Thyroxin"
+          ],
+          "answer": 1,
+          "explanation": "Testosterone, produced by the testes, controls sperm formation and secondary sexual traits in males."
+        },
+        {
+          "q": "The secretions of the seminal vesicles and prostate gland serve to:",
+          "options": [
+            "Store sperms",
+            "Produce male gametes",
+            "Provide nutrition and fluid transport for sperms",
+            "Stimulate ovulation"
+          ],
+          "answer": 2,
+          "explanation": "These secretions make the sperm fluid medium for easier transport and provide them with nutrients."
+        },
+        {
+          "q": "In the human female reproductive system, fertilization of the ovum typically takes place in the:",
+          "options": [
+            "Ovary",
+            "Uterus",
+            "Fallopian tube",
+            "Cervix"
+          ],
+          "answer": 2,
+          "explanation": "Fertilization occurs when sperm meets the egg in the oviduct or fallopian tube."
+        },
+        {
+          "q": "The disc-like tissue embedded in the uterine wall providing nutrition to the embryo is the:",
+          "options": [
+            "Amnion",
+            "Placenta",
+            "Umbilical cord",
+            "Chorion"
+          ],
+          "answer": 1,
+          "explanation": "The placenta contains villi that allow exchange of glucose, oxygen, and wastes between mother and embryo."
+        },
+        {
+          "q": "If the released ovum is not fertilized, what is the fate of the uterine lining?",
+          "options": [
+            "It hardens into a protective wall",
+            "It sheds along with blood as menstruation",
+            "It is reabsorbed by ovaries",
+            "It remains unchanged till next cycle"
+          ],
+          "answer": 1,
+          "explanation": "Without fertilization, the thickened uterine lining breaks down and passes out as blood and mucus."
+        },
+        {
+          "q": "Which of the following is a sexually transmitted bacterial infection?",
+          "options": [
+            "Syphilis",
+            "Warts",
+            "HIV-AIDS",
+            "Hepatitis B"
           ],
           "answer": 0,
-          "explanation": "Bromine is the only non-metal that exists as a liquid at room temperature."
+          "explanation": "Gonorrhoea and syphilis are bacterial STDs, whereas warts and HIV-AIDS are viral."
         },
         {
-          "q": "The ability of metals to be drawn into thin wires is known as:",
+          "q": "Which contraceptive method prevents the entry of sperm into the female genital tract mechanically?",
           "options": [
-            "Malleability",
-            "Ductility",
-            "Sonority",
-            "Lustre"
+            "Oral pills",
+            "Condoms",
+            "Copper-T",
+            "Tubectomy"
           ],
           "answer": 1,
-          "explanation": "Ductility is the physical property that allows a metal to be drawn into thin wires."
+          "explanation": "Condoms act as a mechanical barrier preventing sperm from reaching the egg."
         },
         {
-          "q": "Which pair of metal oxides is amphoteric in nature?",
+          "q": "The intra-uterine contraceptive device (IUCD) Copper-T prevents pregnancy primarily by:",
           "options": [
-            "Na2O and K2O",
-            "Al2O3 and ZnO",
-            "CO2 and SO2",
-            "CaO and MgO"
-          ],
-          "answer": 1,
-          "explanation": "Aluminium oxide (Al2O3) and zinc oxide (ZnO) react with both acids and bases to produce salt and water."
-        },
-        {
-          "q": "Why are sodium and potassium stored under kerosene oil?",
-          "options": [
-            "To prevent them from melting",
-            "They react vigorously with moisture and oxygen",
-            "To improve their conductivity",
-            "They dissolve in air"
-          ],
-          "answer": 1,
-          "explanation": "Sodium and potassium react violently with moisture and oxygen in the air, catching fire easily."
-        },
-        {
-          "q": "Which metal reacts with cold water slowly and floats due to bubbles of hydrogen gas sticking to its surface?",
-          "options": [
-            "Potassium",
-            "Sodium",
-            "Calcium",
-            "Lead"
+            "Blocking the vas deferens",
+            "Suppressing ovulation completely",
+            "Preventing implantation in the uterus",
+            "Preventing intercourse"
           ],
           "answer": 2,
-          "explanation": "Calcium reacts less violently with water and floats because bubbles of hydrogen gas adhere to its surface."
+          "explanation": "Loop or copper-T is placed inside the uterus to prevent implantation."
         },
         {
-          "q": "Which metal does not react with cold or hot water, but reacts with steam?",
+          "q": "The surgical method of contraception where small portions of vas deferens are blocked is:",
           "options": [
-            "Sodium",
-            "Calcium",
-            "Iron",
-            "Copper"
-          ],
-          "answer": 2,
-          "explanation": "Iron, along with aluminium and zinc, does not react with liquid water but reacts with steam to form metal oxide and hydrogen."
-        },
-        {
-          "q": "Generally, metals react with acids to give hydrogen gas. Which acid usually oxidises hydrogen to water instead of liberating H2?",
-          "options": [
-            "Dilute HCl",
-            "Dilute H2SO4",
-            "Dilute HNO3",
-            "Dilute CH3COOH"
-          ],
-          "answer": 2,
-          "explanation": "Nitric acid (HNO3) is a strong oxidising agent and oxidises H2 produced into water."
-        },
-        {
-          "q": "Which two metals can react with very dilute nitric acid to evolve hydrogen gas?",
-          "options": [
-            "Copper and Zinc",
-            "Magnesium and Manganese",
-            "Iron and Aluminium",
-            "Gold and Silver"
+            "Tubectomy",
+            "Vasectomy",
+            "Oophorectomy",
+            "Hysterectomy"
           ],
           "answer": 1,
-          "explanation": "Magnesium (Mg) and manganese (Mn) react with very dilute HNO3 to evolve H2 gas."
+          "explanation": "In vasectomy, the vas deferens in males is cut and tied to prevent the passage of sperms."
         },
         {
-          "q": "Aqua regia is a freshly prepared mixture of concentrated HCl and concentrated HNO3 in the ratio:",
+          "q": "Tubectomy is a surgical contraceptive technique performed on:",
           "options": [
-            "3:1",
-            "1:3",
-            "2:1",
-            "1:2"
+            "Fallopian tubes in females",
+            "Vas deferens in males",
+            "Urethra in males",
+            "Cervix in females"
           ],
           "answer": 0,
-          "explanation": "Aqua regia consists of 3 parts concentrated hydrochloric acid and 1 part concentrated nitric acid by volume."
+          "explanation": "In tubectomy, the fallopian tubes of the female are blocked to prevent the egg from reaching the uterus."
         },
         {
-          "q": "Which non-metal is lustrous in appearance despite being a non-metal?",
+          "q": "The motile germ-cell in sexually reproducing organisms is universally termed the:",
           "options": [
-            "Sulphur",
-            "Phosphorus",
-            "Iodine",
-            "Carbon"
+            "Female gamete",
+            "Male gamete",
+            "Zygote",
+            "Spore"
+          ],
+          "answer": 1,
+          "explanation": "The male gamete is small and motile, whereas the female gamete is larger and stores food."
+        },
+        {
+          "q": "Which technique produces new plants from isolated cells grown in an artificial nutrient medium?",
+          "options": [
+            "Layering",
+            "Grafting",
+            "Tissue culture",
+            "Spore formation"
           ],
           "answer": 2,
-          "explanation": "Iodine is a non-metal that possesses a distinct metallic lustre."
-        },
-        {
-          "q": "Which allotrope of carbon is a good conductor of electricity?",
-          "options": [
-            "Diamond",
-            "Graphite",
-            "Fullerene",
-            "Coal"
-          ],
-          "answer": 1,
-          "explanation": "Graphite has free delocalised electrons in its layered structure, making it a good conductor of electricity."
-        },
-        {
-          "q": "Ionic compounds have high melting and boiling points because of:",
-          "options": [
-            "Weak covalent bonds",
-            "Strong electrostatic forces between ions",
-            "Presence of free electrons",
-            "Low molecular mass"
-          ],
-          "answer": 1,
-          "explanation": "A large amount of energy is required to overcome the strong electrostatic attraction between oppositely charged ions."
-        },
-        {
-          "q": "In which of the following states do ionic compounds conduct electricity?",
-          "options": [
-            "Solid state only",
-            "Molten state and aqueous solution",
-            "Solid and gaseous state",
-            "Solid state and aqueous solution"
-          ],
-          "answer": 1,
-          "explanation": "Ionic compounds conduct electricity when molten or dissolved in water because ions are free to move."
-        },
-        {
-          "q": "The earthy impurities like sand and soil present in mined ores are called:",
-          "options": [
-            "Slag",
-            "Gangue",
-            "Flux",
-            "Mineral"
-          ],
-          "answer": 1,
-          "explanation": "Gangue refers to the commercially unwanted rocky or earthy impurities present in an ore."
-        },
-        {
-          "q": "The process of heating sulphide ores strongly in the presence of excess air is known as:",
-          "options": [
-            "Calcination",
-            "Roasting",
-            "Smelting",
-            "Refining"
-          ],
-          "answer": 1,
-          "explanation": "Roasting is the conversion of sulphide ores into metal oxides by heating in the presence of excess air."
-        },
-        {
-          "q": "The process of heating carbonate ores strongly in limited air to convert them into oxides is:",
-          "options": [
-            "Roasting",
-            "Calcination",
-            "Electrolysis",
-            "Galvanisation"
-          ],
-          "answer": 1,
-          "explanation": "Calcination is the thermal decomposition of carbonate ores in a limited supply of air."
-        },
-        {
-          "q": "The reaction of iron(III) oxide with aluminium powder to join railway tracks is known as:",
-          "options": [
-            "Chlor-alkali process",
-            "Thermite reaction",
-            "Bessemer process",
-            "Haber process"
-          ],
-          "answer": 1,
-          "explanation": "The thermite reaction is a highly exothermic displacement reaction that yields molten iron used to join cracked tracks."
-        },
-        {
-          "q": "During the electrolytic refining of copper, the cathode is made of:",
-          "options": [
-            "Impure copper",
-            "A thin strip of pure copper",
-            "Graphite rod",
-            "Platinum strip"
-          ],
-          "answer": 1,
-          "explanation": "In electrolytic refining, the impure metal forms the anode while a thin sheet of pure metal acts as the cathode."
-        },
-        {
-          "q": "The process of forming a thick protective oxide layer of aluminium using electrolysis is:",
-          "options": [
-            "Galvanisation",
-            "Anodising",
-            "Electroplating",
-            "Alloying"
-          ],
-          "answer": 1,
-          "explanation": "Anodising is an electrochemical process that thickens aluminium's natural oxide layer, improving corrosion resistance."
-        },
-        {
-          "q": "Which metal does not corrode easily and does not react with oxygen even at high temperatures?",
-          "options": [
-            "Copper",
-            "Aluminium",
-            "Silver",
-            "Zinc"
-          ],
-          "answer": 2,
-          "explanation": "Noble metals such as silver and gold do not react with oxygen even at very high temperatures."
-        },
-        {
-          "q": "Galvanisation is a method of protecting steel and iron from rusting by coating them with a thin layer of:",
-          "options": [
-            "Tin",
-            "Zinc",
-            "Chromium",
-            "Nickel"
-          ],
-          "answer": 1,
-          "explanation": "Galvanisation uses a sacrificial coating of zinc to protect iron and steel from corrosion."
-        },
-        {
-          "q": "If one of the metals in an alloy is mercury, the alloy is known as an:",
-          "options": [
-            "Amalgam",
-            "Solder",
-            "Brass",
-            "Bronze"
-          ],
-          "answer": 0,
-          "explanation": "Any alloy containing mercury as one of its constituent metals is termed an amalgam."
-        },
-        {
-          "q": "Brass is an alloy consisting of which two metals?",
-          "options": [
-            "Copper and Zinc",
-            "Copper and Tin",
-            "Lead and Tin",
-            "Iron and Carbon"
-          ],
-          "answer": 0,
-          "explanation": "Brass is a homogeneous mixture of copper and zinc."
-        },
-        {
-          "q": "Solder, an alloy used for welding electrical wires, is composed of:",
-          "options": [
-            "Copper and Zinc",
-            "Lead and Tin",
-            "Copper and Tin",
-            "Iron and Nickel"
-          ],
-          "answer": 1,
-          "explanation": "Solder is an alloy of lead and tin and has a low melting point suitable for electrical joints."
-        },
-        {
-          "q": "Food cans are coated with tin rather than zinc because:",
-          "options": [
-            "Zinc is costlier than tin",
-            "Zinc has a higher melting point",
-            "Zinc is more reactive than tin",
-            "Zinc is less reactive than tin"
-          ],
-          "answer": 2,
-          "explanation": "Zinc is more reactive than tin and could react with food acids, causing food toxicity."
+          "explanation": "In tissue culture (micropropagation), cells are removed from a growing tip and cultured in a medium to grow plantlets."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 3: Metals and Non-metals — Board Level",
+      "topic": "Ch 7: How do Organisms Reproduce? — Board Level",
       "questions": [
         {
-          "q": "An element reacts with oxygen to give a compound with a high melting point that is also soluble in water. The element is likely to be:",
+          "q": "If a plant's leaf cells contain 24 chromosomes, how many chromosomes will be present in its female gamete and zygote, respectively?",
           "options": [
-            "Calcium",
-            "Carbon",
-            "Silicon",
-            "Iron"
+            "12 and 24",
+            "24 and 12",
+            "12 and 12",
+            "24 and 48"
           ],
           "answer": 0,
-          "explanation": "Calcium forms calcium oxide (CaO), which has an ionic lattice with a high melting point and dissolves in water to form Ca(OH)2."
+          "explanation": "Gametes have half the chromosome number (haploid, 12) while zygotes restore the full diploid number (24)."
         },
         {
-          "q": "What is the precise volumetric ratio of concentrated hydrochloric acid to concentrated nitric acid in aqua regia?",
+          "q": "Binary fission in Leishmania occurs in a definite orientation because of the presence of:",
           "options": [
-            "1 : 3",
-            "3 : 1",
-            "2 : 3",
-            "3 : 2"
+            "Multiple nuclei",
+            "A whip-like flagellum at one end",
+            "A thick cyst wall",
+            "Cilia covering its entire surface"
           ],
           "answer": 1,
-          "explanation": "Aqua regia is a freshly prepared mixture of concentrated HCl and concentrated HNO3 in a 3:1 ratio by volume."
+          "explanation": "Leishmania has a whip-like structure at one end, causing binary fission to occur longitudinally in relation to it."
         },
         {
-          "q": "Hydrogen gas is generally not evolved when metals react with dilute nitric acid. However, which pair of metals reacts with very dilute HNO3 to evolve H2?",
+          "q": "A gardener wants to produce 80 viable seeds of a flowering plant. What is the minimum number of pollen grains and ovules required?",
           "options": [
-            "Cu and Ag",
-            "Fe and Zn",
-            "Mg and Mn",
-            "Al and Na"
-          ],
-          "answer": 2,
-          "explanation": "Very dilute HNO3 reacts with magnesium (Mg) and manganese (Mn) to evolve hydrogen gas because it acts as a very weak oxidising agent at extreme dilutions."
-        },
-        {
-          "q": "In the balanced thermite reaction Fe2O3 + xAl -> yFe + zAl2O3, what are the stoichiometric coefficients x, y, and z?",
-          "options": [
-            "x=1, y=2, z=1",
-            "x=2, y=2, z=1",
-            "x=2, y=1, z=2",
-            "x=3, y=2, z=1"
+            "40 pollen grains and 40 ovules",
+            "80 pollen grains and 80 ovules",
+            "160 pollen grains and 80 ovules",
+            "80 pollen grains and 40 ovules"
           ],
           "answer": 1,
-          "explanation": "The balanced equation is Fe2O3 + 2Al -> 2Fe + Al2O3, giving x=2, y=2, and z=1."
+          "explanation": "Each seed is formed by the fertilization of one ovule by the male gamete from one pollen grain."
         },
         {
-          "q": "What is the percentage purity of pure gold present in a 22-carat gold ornament?",
+          "q": "Why is regeneration not considered an equivalent mode of reproduction for complex multicellular organisms?",
           "options": [
-            "95.5%",
-            "91.6%",
-            "88.2%",
-            "75.0%"
+            "It produces non-viable clones",
+            "Organisms do not normally depend on being cut into pieces to reproduce",
+            "Regeneration does not involve cell division",
+            "It only occurs in unicellular organisms"
           ],
           "answer": 1,
-          "explanation": "Pure gold is 24 carat; hence, 22-carat gold contains (22 / 24) * 100 ≈ 91.6% pure gold."
+          "explanation": "Most multicellular organisms cannot simply rely on accidental fragmentation to multiply because they possess complex organ systems."
         },
         {
-          "q": "A piece of calcium metal dropped into water sinks initially but starts floating after some time because:",
+          "q": "A papaya tree in a garden produces abundant flowers every season but never bears fruit. What is the most plausible explanation?",
           "options": [
-            "It reacts to form lighter calcium oxide",
-            "It becomes buoyant due to high heat of reaction",
-            "Bubbles of hydrogen gas stick to its surface",
-            "Water becomes dense with Ca(OH)2"
-          ],
-          "answer": 2,
-          "explanation": "Calcium reacts less violently with water and the bubbles of evolved H2 gas adhere to its surface, causing it to float."
-        },
-        {
-          "q": "Which group of metals does not react with either cold or hot water, but reacts exclusively with steam?",
-          "options": [
-            "Na, K, Ca",
-            "Mg, Ca, Ba",
-            "Al, Fe, Zn",
-            "Cu, Ag, Au"
-          ],
-          "answer": 2,
-          "explanation": "Aluminium, iron, and zinc do not react with cold or hot water, but react with steam to form metal oxides and hydrogen."
-        },
-        {
-          "q": "During electrolytic refining of impure copper, which of the following processes occurs at the anode?",
-          "options": [
-            "Cu2+ + 2e- -> Cu",
-            "Cu -> Cu2+ + 2e-",
-            "2Cl- -> Cl2 + 2e-",
-            "4OH- -> 2H2O + O2 + 4e-"
-          ],
-          "answer": 1,
-          "explanation": "At the impure copper anode, oxidation takes place where neutral copper atoms lose two electrons to become Cu2+ ions."
-        },
-        {
-          "q": "An ore on treatment with dilute hydrochloric acid gives off a gas that turns lime water milky without any foul smell. The ore is most likely a:",
-          "options": [
-            "Sulphide ore",
-            "Carbonate ore",
-            "Chloride ore",
-            "Nitrate ore"
-          ],
-          "answer": 1,
-          "explanation": "Carbonate ores react with dilute HCl to produce carbon dioxide (CO2), which turns lime water milky."
-        },
-        {
-          "q": "Which pair of non-metals exists as a liquid and a lustrous solid, respectively, at room temperature?",
-          "options": [
-            "Bromine and Iodine",
-            "Mercury and Carbon",
-            "Chlorine and Sulphur",
-            "Bromine and Phosphorus"
+            "The plant has only staminate (male) flowers",
+            "The plant has only pistillate (female) flowers and lacks a pollinator",
+            "Papaya reproduces strictly via vegetative propagation",
+            "Cross-pollination failed due to self-incompatibility"
           ],
           "answer": 0,
-          "explanation": "Bromine is the only non-metal that is liquid at room temperature, and iodine is a non-metal with a characteristic metallic lustre."
+          "explanation": "Papaya is unisexual, and male (staminate) plants produce flowers with stamens only, which never bear fruits."
         },
         {
-          "q": "Why is sodium metal extracted by the electrolysis of molten NaCl rather than an aqueous NaCl solution?",
+          "q": "In human males, the testes lie outside the abdominal cavity in the scrotum to:",
           "options": [
-            "Aqueous NaCl is an insulator",
-            "Molten NaCl requires less energy",
-            "Na is more reactive and H2 gas would be liberated instead of Na at cathode",
-            "Na dissolves immediately in aqueous solution"
-          ],
-          "answer": 2,
-          "explanation": "In aqueous electrolysis, H+ ions have a higher reduction potential than Na+ ions, so hydrogen gas is reduced and discharged at the cathode instead of sodium."
-        },
-        {
-          "q": "Which of the following oxides shows amphoteric behaviour?",
-          "options": [
-            "Na2O",
-            "K2O",
-            "Al2O3",
-            "MgO"
-          ],
-          "answer": 2,
-          "explanation": "Al2O3 reacts with both acids and bases to produce salt and water, classifying it as an amphoteric oxide."
-        },
-        {
-          "q": "When zinc granules are heated strongly in the absence of air, ZnCO3 converts to ZnO and CO2. This metallurgical step is termed:",
-          "options": [
-            "Roasting",
-            "Calcination",
-            "Smelting",
-            "Refining"
+            "Facilitate hormone synthesis",
+            "Maintain a temperature 2–2.5°C lower than internal body temperature",
+            "Prevent urinary tract infections",
+            "Allow direct entry of sperm into the urethra"
           ],
           "answer": 1,
-          "explanation": "Calcination is the thermal treatment of carbonate ores in limited or no air to convert them into oxides."
+          "explanation": "Sperm formation requires a lower temperature than normal core body temperature."
         },
         {
-          "q": "How many total electrons are completely transferred during the formation of one formula unit of magnesium oxide (MgO)?",
+          "q": "Which of the following is true regarding semen after a successful vasectomy in a human male?",
           "options": [
-            "1",
-            "2",
-            "3",
-            "4"
+            "No fluid is ejaculated",
+            "Fluid contains dead sperms",
+            "Fluid contains secretions of accessory glands but no sperms",
+            "Fluid contains immature spermatids"
+          ],
+          "answer": 2,
+          "explanation": "Cutting the vas deferens blocks sperm transport, but seminal vesicle and prostate secretions still form the ejaculate."
+        },
+        {
+          "q": "Identify the pair of sexually transmitted diseases caused exclusively by viral pathogens:",
+          "options": [
+            "Syphilis and Gonorrhoea",
+            "Warts and HIV-AIDS",
+            "Gonorrhoea and Warts",
+            "Syphilis and HIV-AIDS"
           ],
           "answer": 1,
-          "explanation": "A magnesium atom loses 2 electrons to an oxygen atom to achieve stable octets, transferring exactly 2 electrons."
+          "explanation": "Warts (HPV) and HIV-AIDS are viral STDs, whereas syphilis and gonorrhoea are caused by bacteria."
         },
         {
-          "q": "Metal X displaces metal Y from its salt solution, but fails to displace metal Z. Metal Y displaces metal W. What is the correct decreasing order of reactivity?",
+          "q": "What is the primary mode of action of oral contraceptive pills in human females?",
           "options": [
-            "Z > X > Y > W",
-            "W > Y > X > Z",
-            "X > Z > Y > W",
-            "Z > W > X > Y"
+            "Blocking the entry of sperm mechanically",
+            "Preventing implantation by irritating the uterine lining",
+            "Suppressing ovulation by altering hormonal levels",
+            "Killing the sperms chemically in the vagina"
+          ],
+          "answer": 2,
+          "explanation": "Oral pills contain hormones that inhibit ovulation so that no egg is released."
+        },
+        {
+          "q": "During seed germination, which part gives rise to the future shoot and which acts as the food reserve?",
+          "options": [
+            "Radicle and Plumule",
+            "Plumule and Cotyledon",
+            "Cotyledon and Radicle",
+            "Plumule and Radicle"
+          ],
+          "answer": 1,
+          "explanation": "The plumule develops into the shoot system, while cotyledons store nutrients for the growing seedling."
+        },
+        {
+          "q": "Which of the following parts of Rhizopus fungus are non-reproductive and reproductive, respectively?",
+          "options": [
+            "Hyphae and Sporangia",
+            "Sporangiophores and Hyphae",
+            "Spores and Sporangia",
+            "Sporangia and Spores"
           ],
           "answer": 0,
-          "explanation": "Since Z displaces X, X displaces Y, and Y displaces W, the reactivity sequence from highest to lowest is Z > X > Y > W."
+          "explanation": "The thread-like hyphae are vegetative (non-reproductive), whereas the bulb-like sporangia contain reproductive spores."
         },
         {
-          "q": "In the extraction of mercury from cinnabar (HgS), what is the first chemical transformation that occurs upon heating in air?",
+          "q": "Which physiological change occurs in the uterus immediately if the released ovum is not fertilized?",
           "options": [
-            "HgS directly sublimes to pure Hg",
-            "2HgS + 3O2 -> 2HgO + 2SO2",
-            "HgS + C -> Hg + CS2",
-            "HgS + O2 -> Hg + SO2"
-          ],
-          "answer": 1,
-          "explanation": "Cinnabar (HgS) is first roasted in air to convert it into mercuric oxide (HgO), which on further heating reduces to metallic mercury."
-        },
-        {
-          "q": "Which valuable elements are commonly recovered from the 'anode mud' during the electrolytic refining of copper?",
-          "options": [
-            "Al and Mg",
-            "Fe and Zn",
-            "Au and Ag",
-            "Na and K"
+            "Rapid synthesis of progesterone",
+            "Thickening of the endometrium",
+            "Breakdown of the lining leading to menstruation",
+            "Immediate formation of a new ovarian follicle"
           ],
           "answer": 2,
-          "explanation": "Noble and less reactive metals like gold (Au), silver (Ag), and platinum settle down as insoluble anode mud."
+          "explanation": "Absence of fertilization leads to degradation of the uterine lining, shed as blood and mucous during menstruation."
         },
         {
-          "q": "Galvanised iron articles resist rusting even after the protective zinc surface is scratched because:",
+          "q": "A copper-T placed in the uterus prevents pregnancy primarily by:",
           "options": [
-            "Zinc forms a tough covalent bond with iron",
-            "Zinc is more electropositive than iron and corrodes preferentially",
-            "Iron becomes completely non-reactive",
-            "Zinc forms an impermeable alloy on the scratch"
+            "Inhibiting ovulation",
+            "Preventing implantation of the fertilized egg",
+            "Acting as a physical barrier to the oviduct",
+            "Stopping gamete formation in ovaries"
           ],
           "answer": 1,
-          "explanation": "Zinc has a higher oxidation tendency than iron; hence it acts as a sacrificial anode and oxidises preferentially."
+          "explanation": "Intrauterine devices like the copper-T primarily prevent implantation in the uterus."
         },
         {
-          "q": "Why does solder, an alloy of lead and tin, find extensive application in joining electrical components?",
+          "q": "Tissue culture involves placing plant explants in an artificial medium to produce an undifferentiated mass of cells known as:",
           "options": [
-            "Extremely high electrical resistance",
-            "Exceptionally low melting point",
-            "High tensile strength",
-            "Resistance to acidic flux"
+            "Embryoid",
+            "Callus",
+            "Zygote",
+            "Graft"
           ],
           "answer": 1,
-          "explanation": "Solder (Pb-Sn alloy) has a characteristically low melting point, making it suitable for melting easily to weld electrical wires."
+          "explanation": "In micropropagation, cells divide rapidly to form an unorganized mass called a callus."
         },
         {
-          "q": "Aluminium metal does not react easily with concentrated nitric acid because:",
+          "q": "What is the correct sequence of organs encountered by a sperm cell during fertilization in a human female?",
           "options": [
-            "It forms a passive protective layer of aluminium oxide",
-            "Aluminium is lower than hydrogen in the reactivity series",
-            "Nitric acid reduces aluminium to aluminium hydride",
-            "Nitric acid acts as a reducing agent"
+            "Vagina → Fallopian Tube → Uterus → Cervix",
+            "Vagina → Cervix → Uterus → Fallopian Tube",
+            "Cervix → Vagina → Fallopian Tube → Uterus",
+            "Uterus → Cervix → Vagina → Fallopian Tube"
+          ],
+          "answer": 1,
+          "explanation": "Sperms travel from the vagina through the cervix into the uterus, then reach the fallopian tube for fertilization."
+        },
+        {
+          "q": "Why can Spirogyra easily reproduce by fragmentation while Planaria relies on specialized regenerative cells?",
+          "options": [
+            "Spirogyra has a simple multicellular body organization",
+            "Planaria is a unicellular organism",
+            "Spirogyra possesses vascular bundles",
+            "Planaria cannot undergo mitosis"
           ],
           "answer": 0,
-          "explanation": "Concentrated HNO3 is a strong oxidising agent that forms an unreactive, protective oxide film of Al2O3 on aluminium, rendering it passive."
+          "explanation": "Spirogyra has simple body design with repeating identical cells, allowing simple breaking into fragments to suffice."
         },
         {
-          "q": "In a laboratory experiment verifying rust conditions, anhydrous calcium chloride is added to one of the test tubes to:",
+          "q": "Which structural feature of the human placenta provides a large surface area for nutrient and gas exchange?",
           "options": [
-            "Absorb carbon dioxide",
-            "Absorb atmospheric moisture",
-            "Catalyse the oxidation reaction",
-            "Prevent air from entering"
-          ],
-          "answer": 1,
-          "explanation": "Anhydrous CaCl2 is a desiccant used to remove all moisture from the air inside the closed tube."
-        },
-        {
-          "q": "Which constituent metals make up the alloy known as bronze?",
-          "options": [
-            "Copper and Zinc",
-            "Copper and Tin",
-            "Lead and Tin",
-            "Copper, Nickel, and Zinc"
-          ],
-          "answer": 1,
-          "explanation": "Bronze is an alloy composed primarily of copper and tin (Cu + Sn), whereas brass is copper and zinc."
-        },
-        {
-          "q": "Which property explains why solid sodium chloride does not conduct electricity, while molten sodium chloride does?",
-          "options": [
-            "Covalent bonding in the solid state",
-            "Absence of mobile ions in the rigid solid crystal lattice",
-            "Complete absence of charged species in solid state",
-            "High thermal conductivity in the liquid state"
-          ],
-          "answer": 1,
-          "explanation": "In the solid state, electrostatic forces lock ions in fixed positions, while in molten form, the ions are free to move and conduct current."
-        },
-        {
-          "q": "A strip of copper is placed in an aqueous solution of silver nitrate. Which observation is correct?",
-          "options": [
-            "No reaction takes place",
-            "The solution remains colourless and copper dissolves",
-            "The solution turns blue and a shiny silver coating forms",
-            "A brown precipitate of silver oxide appears"
+            "Umbilical vein",
+            "Uterine muscular layer",
+            "Chorionic villi on the embryo's side",
+            "Fallopian fimbriae"
           ],
           "answer": 2,
-          "explanation": "Copper is more reactive than silver; it displaces Ag+ forming Cu2+ ions (turning solution blue) and deposits metallic silver."
+          "explanation": "The placenta contains villi on the foetal side that dip into maternal blood spaces, drastically increasing exchange surface area."
         },
         {
-          "q": "What happens when iron is mixed with small amounts of carbon (about 0.05%)?",
+          "q": "In Bryophyllum, vegetative propagation naturally occurs through adventitious buds developed on the:",
           "options": [
-            "It becomes soft and malleable",
-            "It becomes hard and strong",
-            "It becomes brittle and rusts instantly",
-            "It converts into stainless steel"
+            "Stem nodes",
+            "Root tubers",
+            "Notches along the leaf margin",
+            "Floral bracts"
+          ],
+          "answer": 2,
+          "explanation": "Bryophyllum develops buds along leaf margins that drop off and sprout into new plants."
+        },
+        {
+          "q": "What occurs to the ovary and ovule of a bisexual flower following successful double fertilization?",
+          "options": [
+            "Ovary becomes seed; ovule becomes fruit",
+            "Ovary degrades; ovule becomes embryo",
+            "Ovary becomes fruit; ovule becomes seed",
+            "Ovary becomes cotyledon; ovule becomes endosperm"
+          ],
+          "answer": 2,
+          "explanation": "Post-fertilization, the ovary ripens into a fruit and the ovules develop into tough-coated seeds."
+        },
+        {
+          "q": "Both Hydra and yeast reproduce by budding. How do they fundamentally differ in this process?",
+          "options": [
+            "Hydra's bud develops due to single-cell division; yeast undergoes meiosis",
+            "Hydra uses specialized multicellular tissues; yeast is a unicellular organism",
+            "Yeast forms buds sexually; Hydra forms them asexually",
+            "Hydra buds never detach from the parent"
           ],
           "answer": 1,
-          "explanation": "Pure iron is very soft and stretches easily; adding about 0.05% carbon makes it hard and structurally strong."
+          "explanation": "Hydra is a multicellular animal using regenerative cells, whereas yeast is a single-celled fungus undergoing asymmetric division."
+        },
+        {
+          "q": "Which of the following secretions provide nutrition to sperms and facilitate their transport in the male tract?",
+          "options": [
+            "Testosterone and mucus",
+            "Secretions of prostate gland and seminal vesicles",
+            "Gastric and scrotal fluid",
+            "Urinary bladder secretions"
+          ],
+          "answer": 1,
+          "explanation": "The prostate and seminal vesicles add alkaline fluids containing nutrients that aid sperm motility."
+        },
+        {
+          "q": "Why is sexual reproduction evolutionary advantageous over asexual reproduction in fluctuating environments?",
+          "options": [
+            "It requires less cellular energy",
+            "It produces completely identical progeny",
+            "It generates variations that may promote species survival",
+            "It doubles the chromosome count in every generation"
+          ],
+          "answer": 2,
+          "explanation": "Genetic variations generated during sexual reproduction allow some individuals to survive environmental changes."
+        },
+        {
+          "q": "What happens if the fallopian tubes of a female are surgically blocked (tubectomy)?",
+          "options": [
+            "Ovulation stops immediately",
+            "Menstruation ceases entirely",
+            "Fertilization cannot occur as gametes cannot meet",
+            "Estrogen production falls to zero"
+          ],
+          "answer": 2,
+          "explanation": "The egg is still released by the ovary, but blockage prevents sperm from reaching it for fertilization."
+        },
+        {
+          "q": "During pollination, the pollen tube delivers male germ cells to the ovule by growing through which female floral parts in order?",
+          "options": [
+            "Ovary → Style → Stigma",
+            "Stigma → Style → Ovary",
+            "Style → Stigma → Ovule",
+            "Stigma → Ovary → Style"
+          ],
+          "answer": 1,
+          "explanation": "The pollen tube germinates on the stigma, elongates through the style, and enters the ovary containing ovules."
+        },
+        {
+          "q": "How does the chromosome number remain constant across generations in sexually reproducing species?",
+          "options": [
+            "DNA replication duplicates chromosomes before every cycle",
+            "Gamete-producing cells undergo reduction division (meiosis)",
+            "Zygotes discard excess chromosomes before dividing",
+            "Female gametes do not contribute any chromosomes"
+          ],
+          "answer": 1,
+          "explanation": "Meiosis halves chromosome numbers in gametes, which restores the normal number upon fertilization."
         }
       ]
     }
