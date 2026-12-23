@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-22",
-  "display_date": "22 Dec 2026 (Tuesday)",
-  "subject": "Biology",
-  "chapter": "Ch 7: How do Organisms Reproduce?",
+  "date": "2026-12-23",
+  "display_date": "23 Dec 2026 (Wednesday)",
+  "subject": "SST (Civics)",
+  "chapter": "Ch 2: Federalism",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 7: How do Organisms Reproduce? — Core Concepts",
+      "topic": "Ch 2: Federalism — Core Concepts",
       "questions": [
         {
-          "q": "The fundamental biological process at the cellular level during reproduction is the creation of a:",
+          "q": "What is federalism?",
           "options": [
-            "RNA copy",
-            "Protein copy",
-            "DNA copy",
-            "Cell wall copy"
+            "A system where all power is concentrated in one central authority",
+            "A system of government in which power is divided between a central authority and various constituent units",
+            "A system where military rules the country",
+            "A monarchical form of governance with regional governors"
+          ],
+          "answer": 1,
+          "explanation": "Federalism is a system of government in which power is divided between a central authority and constituent units."
+        },
+        {
+          "q": "Under a unitary system of government, which of the following is true?",
+          "options": [
+            "Sub-units are completely autonomous",
+            "There is only one level of government or the sub-units are subordinate to the central government",
+            "State governments are not answerable to the central government",
+            "Powers are constitutionally divided between tiers"
+          ],
+          "answer": 1,
+          "explanation": "Under the unitary system, either there is only one level of government or sub-units are subordinate to the Centre."
+        },
+        {
+          "q": "Which of the following are the dual objectives of a federal system?",
+          "options": [
+            "To promote central control and abolish local customs",
+            "To safeguard and promote unity while accommodating regional diversity",
+            "To establish military dominance and expand boundaries",
+            "To limit judiciary powers and strengthen executive rule"
+          ],
+          "answer": 1,
+          "explanation": "A federal system aims to safeguard and promote national unity while accommodating regional diversity."
+        },
+        {
+          "q": "Which of the following is an example of a 'Coming Together' federation?",
+          "options": [
+            "India",
+            "Spain",
+            "United States of America",
+            "Belgium"
           ],
           "answer": 2,
-          "explanation": "DNA copying is the basic event in reproduction, ensuring genetic information passes to the next generation."
+          "explanation": "The USA, Switzerland, and Australia are examples of 'Coming Together' federations."
         },
         {
-          "q": "Binary fission occurring in a definite orientation relative to whip-like structures is observed in:",
+          "q": "Which of the following countries is an example of a 'Holding Together' federation?",
           "options": [
-            "Amoeba",
-            "Leishmania",
-            "Plasmodium",
-            "Paramecium"
+            "Australia",
+            "India",
+            "USA",
+            "Switzerland"
           ],
           "answer": 1,
-          "explanation": "Leishmania has a whip-like flagellum and divides by binary fission in a definite orientation."
+          "explanation": "India, Spain, and Belgium are examples of 'Holding Together' federations."
         },
         {
-          "q": "Which organism reproduces by multiple fission under unfavorable conditions?",
+          "q": "How many tiers of government were originally provided by the Indian Constitution?",
           "options": [
-            "Amoeba",
-            "Spirogyra",
-            "Plasmodium",
-            "Planaria"
-          ],
-          "answer": 2,
-          "explanation": "The malarial parasite Plasmodium divides into many daughter cells simultaneously by multiple fission."
-        },
-        {
-          "q": "Spirogyra simply breaks up into smaller pieces upon maturation. This asexual method is known as:",
-          "options": [
-            "Fission",
-            "Fragmentation",
-            "Regeneration",
-            "Budding"
-          ],
-          "answer": 1,
-          "explanation": "In simple multicellular organisms like Spirogyra, breaking into fragments leads to new individuals."
-        },
-        {
-          "q": "The ability of an organism to give rise to a complete individual from its cut body parts is called:",
-          "options": [
-            "Fragmentation",
-            "Regeneration",
-            "Vegetative propagation",
-            "Budding"
-          ],
-          "answer": 1,
-          "explanation": "Regeneration involves specialized cells proliferating to regenerate lost or cut body parts into full organisms."
-        },
-        {
-          "q": "Which organism can reproduce both by budding and regeneration?",
-          "options": [
-            "Amoeba",
-            "Hydra",
-            "Rhizopus",
-            "Spirogyra"
-          ],
-          "answer": 1,
-          "explanation": "Hydra uses regenerative cells for reproduction in the process of budding and can also regenerate fully."
-        },
-        {
-          "q": "In Bryophyllum, vegetative propagation naturally occurs via buds produced in the:",
-          "options": [
-            "Roots",
-            "Stem nodes",
-            "Leaf notches",
-            "Flowers"
-          ],
-          "answer": 2,
-          "explanation": "Bryophyllum develops adventitious buds along the notches of its leaf margins that drop and form new plants."
-        },
-        {
-          "q": "In Rhizopus (bread mould), the swollen structures containing reproductive cells are called:",
-          "options": [
-            "Hyphae",
-            "Sporangia",
-            "Zygotes",
-            "Rhizoids"
-          ],
-          "answer": 1,
-          "explanation": "The bloblike structures involved in reproduction in Rhizopus are sporangia, which contain spores."
-        },
-        {
-          "q": "Which part of a flower constitutes the female reproductive organ?",
-          "options": [
-            "Stamen",
-            "Carpel",
-            "Sepal",
-            "Petal"
-          ],
-          "answer": 1,
-          "explanation": "The carpel (or pistil), present in the center of a flower, is the female reproductive organ."
-        },
-        {
-          "q": "The transfer of pollen grains from the anther to the stigma of the same flower is called:",
-          "options": [
-            "Cross-pollination",
-            "Self-pollination",
-            "Fertilization",
-            "Germination"
-          ],
-          "answer": 1,
-          "explanation": "Self-pollination is the transfer of pollen from the anther to the stigma of the same flower."
-        },
-        {
-          "q": "After fertilization, which part of the flower develops into the seed?",
-          "options": [
-            "Ovary",
-            "Ovule",
-            "Style",
-            "Stigma"
-          ],
-          "answer": 1,
-          "explanation": "After fertilization, the ovule develops a tough coat and gradually turns into a seed."
-        },
-        {
-          "q": "In a germinating seed, the part that develops into the future shoot is the:",
-          "options": [
-            "Radicle",
-            "Plumule",
-            "Cotyledon",
-            "Endosperm"
-          ],
-          "answer": 1,
-          "explanation": "The plumule gives rise to the future shoot, while the radicle develops into the future root."
-        },
-        {
-          "q": "Why are testes located outside the abdominal cavity in the scrotum?",
-          "options": [
-            "Protection from mechanical injury",
-            "To maintain a lower temperature for sperm formation",
-            "To ease sperm discharge",
-            "To maintain higher hormone levels"
-          ],
-          "answer": 1,
-          "explanation": "Sperm formation requires a temperature about 2-3°C lower than normal body temperature."
-        },
-        {
-          "q": "Which hormone regulates the production of sperms and changes during puberty in males?",
-          "options": [
-            "Estrogen",
-            "Testosterone",
-            "Progesterone",
-            "Thyroxin"
-          ],
-          "answer": 1,
-          "explanation": "Testosterone, produced by the testes, controls sperm formation and secondary sexual traits in males."
-        },
-        {
-          "q": "The secretions of the seminal vesicles and prostate gland serve to:",
-          "options": [
-            "Store sperms",
-            "Produce male gametes",
-            "Provide nutrition and fluid transport for sperms",
-            "Stimulate ovulation"
-          ],
-          "answer": 2,
-          "explanation": "These secretions make the sperm fluid medium for easier transport and provide them with nutrients."
-        },
-        {
-          "q": "In the human female reproductive system, fertilization of the ovum typically takes place in the:",
-          "options": [
-            "Ovary",
-            "Uterus",
-            "Fallopian tube",
-            "Cervix"
-          ],
-          "answer": 2,
-          "explanation": "Fertilization occurs when sperm meets the egg in the oviduct or fallopian tube."
-        },
-        {
-          "q": "The disc-like tissue embedded in the uterine wall providing nutrition to the embryo is the:",
-          "options": [
-            "Amnion",
-            "Placenta",
-            "Umbilical cord",
-            "Chorion"
-          ],
-          "answer": 1,
-          "explanation": "The placenta contains villi that allow exchange of glucose, oxygen, and wastes between mother and embryo."
-        },
-        {
-          "q": "If the released ovum is not fertilized, what is the fate of the uterine lining?",
-          "options": [
-            "It hardens into a protective wall",
-            "It sheds along with blood as menstruation",
-            "It is reabsorbed by ovaries",
-            "It remains unchanged till next cycle"
-          ],
-          "answer": 1,
-          "explanation": "Without fertilization, the thickened uterine lining breaks down and passes out as blood and mucus."
-        },
-        {
-          "q": "Which of the following is a sexually transmitted bacterial infection?",
-          "options": [
-            "Syphilis",
-            "Warts",
-            "HIV-AIDS",
-            "Hepatitis B"
+            "Two-tier system",
+            "Three-tier system",
+            "Single-tier system",
+            "Four-tier system"
           ],
           "answer": 0,
-          "explanation": "Gonorrhoea and syphilis are bacterial STDs, whereas warts and HIV-AIDS are viral."
+          "explanation": "The Constitution originally provided for a two-tier system: the Union Government and State Governments."
         },
         {
-          "q": "Which contraceptive method prevents the entry of sperm into the female genital tract mechanically?",
+          "q": "Which tier of government was later added to the Indian federal structure?",
           "options": [
-            "Oral pills",
-            "Condoms",
-            "Copper-T",
-            "Tubectomy"
+            "Military Administration",
+            "Panchayats and Municipalities",
+            "Zonal Councils",
+            "Governor's Council"
           ],
           "answer": 1,
-          "explanation": "Condoms act as a mechanical barrier preventing sperm from reaching the egg."
+          "explanation": "A third tier of federalism was added in the form of Panchayats and Municipalities."
         },
         {
-          "q": "The intra-uterine contraceptive device (IUCD) Copper-T prevents pregnancy primarily by:",
+          "q": "Which level of government has the exclusive power to make laws on subjects in the Union List?",
           "options": [
-            "Blocking the vas deferens",
-            "Suppressing ovulation completely",
-            "Preventing implantation in the uterus",
-            "Preventing intercourse"
+            "State Governments",
+            "Union Government",
+            "Local Governments",
+            "Supreme Court"
+          ],
+          "answer": 1,
+          "explanation": "The Union Government alone can make laws relating to subjects mentioned in the Union List."
+        },
+        {
+          "q": "Which of the following subjects is included in the Union List?",
+          "options": [
+            "Police",
+            "Agriculture",
+            "Defence",
+            "Trade"
           ],
           "answer": 2,
-          "explanation": "Loop or copper-T is placed inside the uterus to prevent implantation."
+          "explanation": "Defence of the country, foreign affairs, banking, communications, and currency are in the Union List."
         },
         {
-          "q": "The surgical method of contraception where small portions of vas deferens are blocked is:",
+          "q": "Which of the following subjects is included in the State List?",
           "options": [
-            "Tubectomy",
-            "Vasectomy",
-            "Oophorectomy",
-            "Hysterectomy"
+            "Foreign Affairs",
+            "Police",
+            "Banking",
+            "Currency"
           ],
           "answer": 1,
-          "explanation": "In vasectomy, the vas deferens in males is cut and tied to prevent the passage of sperms."
+          "explanation": "The State List contains subjects like police, trade, commerce, agriculture, and irrigation."
         },
         {
-          "q": "Tubectomy is a surgical contraceptive technique performed on:",
+          "q": "Education, forests, trade unions, marriage, and adoption fall under which list?",
           "options": [
-            "Fallopian tubes in females",
-            "Vas deferens in males",
-            "Urethra in males",
-            "Cervix in females"
+            "Union List",
+            "State List",
+            "Concurrent List",
+            "Residuary List"
+          ],
+          "answer": 2,
+          "explanation": "The Concurrent List includes subjects of common interest to both the Union and the States, such as education and forests."
+        },
+        {
+          "q": "In case of a conflict between the Union and a State regarding a law in the Concurrent List, which law prevails?",
+          "options": [
+            "The State law",
+            "The Union law",
+            "Both laws are annulled",
+            "The Supreme Court drafts a new law"
+          ],
+          "answer": 1,
+          "explanation": "If there is a conflict in the Concurrent List, the law made by the Union Government prevails."
+        },
+        {
+          "q": "Who has the legislative power to make laws on 'Residuary' subjects like Computer Software?",
+          "options": [
+            "State Governments",
+            "Union Government",
+            "Local Bodies",
+            "High Courts"
+          ],
+          "answer": 1,
+          "explanation": "According to the Indian Constitution, the Union Government has the power to legislate on residuary subjects."
+        },
+        {
+          "q": "What is the requirement to change the basic power-sharing arrangement between the Centre and States?",
+          "options": [
+            "Simple majority of the Lok Sabha alone",
+            "A decree issued by the President",
+            "Two-thirds majority in both Houses of Parliament and ratification by at least half of the State legislatures",
+            "Approval of the Supreme Court Chief Justice"
+          ],
+          "answer": 2,
+          "explanation": "Any change to the basic structure requires a two-thirds majority in Parliament and ratification by half of the states."
+        },
+        {
+          "q": "What role does the judiciary play in Indian federalism?",
+          "options": [
+            "It oversees implementation and resolves disputes between tiers of government",
+            "It creates laws regarding state boundaries",
+            "It collects revenues for the central government",
+            "It chooses representatives for Panchayats"
           ],
           "answer": 0,
-          "explanation": "In tubectomy, the fallopian tubes of the female are blocked to prevent the egg from reaching the uterus."
+          "explanation": "The judiciary acts as an umpire and resolves disputes regarding the division of powers between tiers of government."
         },
         {
-          "q": "The motile germ-cell in sexually reproducing organisms is universally termed the:",
+          "q": "Which was the first and major test for democratic politics in independent India regarding federalism?",
           "options": [
-            "Female gamete",
-            "Male gamete",
-            "Zygote",
-            "Spore"
+            "Abolition of Privy Purses",
+            "Creation of linguistic States",
+            "Nationalisation of banks",
+            "Introduction of GST"
           ],
           "answer": 1,
-          "explanation": "The male gamete is small and motile, whereas the female gamete is larger and stores food."
+          "explanation": "The creation of linguistic States was the first and a major test for democratic politics in our country."
         },
         {
-          "q": "Which technique produces new plants from isolated cells grown in an artificial nutrient medium?",
+          "q": "According to the Constitution of India, which language is designated as the national language?",
           "options": [
-            "Layering",
-            "Grafting",
-            "Tissue culture",
-            "Spore formation"
+            "Hindi",
+            "English",
+            "Sanskrit",
+            "No language has the status of national language"
+          ],
+          "answer": 3,
+          "explanation": "The Constitution did not give the status of national language to any one language; Hindi was identified as an official language."
+        },
+        {
+          "q": "How many languages are recognized as Scheduled Languages by the Indian Constitution in the Eighth Schedule?",
+          "options": [
+            "14",
+            "18",
+            "22",
+            "25"
           ],
           "answer": 2,
-          "explanation": "In tissue culture (micropropagation), cells are removed from a growing tip and cultured in a medium to grow plantlets."
+          "explanation": "Besides Hindi, there are 21 other languages recognized as Scheduled Languages, making a total of 22."
+        },
+        {
+          "q": "What major political shift occurred in India after 1990 regarding Centre-State relations?",
+          "options": [
+            "Single-party rule became permanent",
+            "The rise of regional parties led to the era of Coalition Governments at the Centre",
+            "State governments were abolished",
+            "Judiciary lost its independent powers"
+          ],
+          "answer": 1,
+          "explanation": "The period after 1990 saw the rise of regional political parties and the beginning of the era of coalition governments."
+        },
+        {
+          "q": "What is meant by 'decentralisation' of power?",
+          "options": [
+            "Taking power away from local bodies and giving it to the Centre",
+            "Taking power away from Central and State governments and giving it to local government",
+            "Dissolving regional legislatures entirely",
+            "Concentrating executive powers in the President"
+          ],
+          "answer": 1,
+          "explanation": "When power is taken away from Central and State governments and given to local government, it is called decentralisation."
+        },
+        {
+          "q": "In which year was the Constitution amended to make the third tier of democracy more powerful and effective?",
+          "options": [
+            "1976",
+            "1985",
+            "1992",
+            "2001"
+          ],
+          "answer": 2,
+          "explanation": "A major step towards decentralisation was taken in 1992 through the 73rd and 74th Constitutional Amendments."
+        },
+        {
+          "q": "Which independent institution was created in each State to conduct panchayat and municipal elections?",
+          "options": [
+            "Election Commission of India",
+            "State Election Commission",
+            "Union Public Service Commission",
+            "Central Vigilance Commission"
+          ],
+          "answer": 1,
+          "explanation": "An independent institution called the State Election Commission was created in each state to conduct local body elections."
+        },
+        {
+          "q": "What proportion of positions in local government bodies is reserved for women?",
+          "options": [
+            "At least one-tenth",
+            "At least one-half",
+            "At least one-third",
+            "At least one-fourth"
+          ],
+          "answer": 2,
+          "explanation": "At least one-third of all positions in local government bodies are reserved for women."
+        },
+        {
+          "q": "What is the political head of a Municipal Corporation called?",
+          "options": [
+            "Sarpanch",
+            "Mayor",
+            "Governor",
+            "Block Development Officer"
+          ],
+          "answer": 1,
+          "explanation": "A Mayor is the political head of an urban local body known as a Municipal Corporation."
+        },
+        {
+          "q": "Who constitutes the voters of a Gram Panchayat?",
+          "options": [
+            "All the elected members of the State Assembly",
+            "Only the village elders above 60 years",
+            "All adult members of the village who are voters of the Gram Sabha",
+            "Government employees stationed in the village"
+          ],
+          "answer": 2,
+          "explanation": "A Gram Panchayat is elected directly by all adult population living in that ward or village, called the Gram Sabha."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 7: How do Organisms Reproduce? — Board Level",
+      "topic": "Ch 2: Federalism — Board Level",
       "questions": [
         {
-          "q": "If a plant's leaf cells contain 24 chromosomes, how many chromosomes will be present in its female gamete and zygote, respectively?",
+          "q": "Though only 25 of the world's 193 countries have federal political systems, what percentage of the world's population do they encompass?",
           "options": [
-            "12 and 24",
-            "24 and 12",
-            "12 and 12",
-            "24 and 48"
+            "20 percent",
+            "30 percent",
+            "40 percent",
+            "50 percent"
+          ],
+          "answer": 2,
+          "explanation": "According to the NCERT textbook, federal systems encompass only 25 countries but make up 40 percent of the world's population."
+        },
+        {
+          "q": "Which of the following is a key characteristic that distinguishes a 'Holding Together' federation from a 'Coming Together' federation?",
+          "options": [
+            "Constituent units usually have equal power",
+            "Constituent units often have unequal powers",
+            "States pool sovereignty while keeping identity",
+            "Central government is always weaker than the states"
+          ],
+          "answer": 1,
+          "explanation": "In 'holding together' federations, central power often grants unequal powers to constituent units, with some units having special status."
+        },
+        {
+          "q": "Any change to the basic sharing of power between the Union and State governments must be ratified by the legislatures of at least:",
+          "options": [
+            "One-third of the total States",
+            "Half of the total States",
+            "Two-thirds of the total States",
+            "All the States"
+          ],
+          "answer": 1,
+          "explanation": "Amendments altering power-sharing require a two-thirds majority in Parliament plus ratification by legislatures of at least half the total states."
+        },
+        {
+          "q": "Under the Indian Constitution, cyber laws and computer software fall under which category of subjects?",
+          "options": [
+            "Union List",
+            "Concurrent List",
+            "Residuary Subjects",
+            "State List"
+          ],
+          "answer": 2,
+          "explanation": "Subjects that came up after the Constitution was made, like computer software, fall under Residuary Subjects legislated by the Union."
+        },
+        {
+          "q": "If a conflict arises between a central law and a state law regarding a subject in the Concurrent List, which law prevails?",
+          "options": [
+            "The State law prevails",
+            "The Union law prevails",
+            "Both laws are struck down",
+            "The Supreme Court drafts a compromise law"
+          ],
+          "answer": 1,
+          "explanation": "The Constitution specifies that in case of conflict on a Concurrent List subject, the law made by the Union Government prevails."
+        },
+        {
+          "q": "A dispute over river water sharing arises between the governments of two neighboring states. Who has the authority to resolve this dispute?",
+          "options": [
+            "President of India",
+            "Governor of the larger state",
+            "Supreme Court of India",
+            "Inter-State Council only"
+          ],
+          "answer": 2,
+          "explanation": "The judiciary, particularly the Supreme Court, acts as an umpire in disputes arising between different tiers of government."
+        },
+        {
+          "q": "According to the 2011 Census cited in the NCERT textbook, what percentage of the Indian population recorded Hindi as their mother tongue?",
+          "options": [
+            "About 30.5%",
+            "About 43.6%",
+            "About 52.8%",
+            "About 65.2%"
+          ],
+          "answer": 1,
+          "explanation": "Hindi is the mother tongue of only about 43.6 percent of Indians according to the 2011 Census."
+        },
+        {
+          "q": "Besides Hindi, how many other languages are recognized as Scheduled Languages by the Eighth Schedule of the Indian Constitution?",
+          "options": [
+            "20 languages",
+            "21 languages",
+            "22 languages",
+            "23 languages"
+          ],
+          "answer": 1,
+          "explanation": "There are 22 Scheduled Languages in total, meaning there are 21 languages recognized besides Hindi."
+        },
+        {
+          "q": "According to the Constitution, the use of English for official purposes was originally slated to stop in which year?",
+          "options": [
+            "1950",
+            "1960",
+            "1965",
+            "1971"
+          ],
+          "answer": 2,
+          "explanation": "According to the Constitution, the official use of English was intended to cease in 1965, but it was continued due to non-Hindi state protests."
+        },
+        {
+          "q": "What proportion of seats are constitutionally reserved for women in local self-government bodies?",
+          "options": [
+            "One-fourth of all seats",
+            "At least one-third of all seats",
+            "Exactly half of all seats",
+            "Proportional to local female literacy"
+          ],
+          "answer": 1,
+          "explanation": "The 1992 constitutional amendment mandates that at least one-third of all positions are reserved for women in local bodies."
+        },
+        {
+          "q": "Roughly how many elected representatives are there in the panchayats and municipalities across India?",
+          "options": [
+            "Over 10 lakh",
+            "Over 20 lakh",
+            "Over 36 lakh",
+            "Over 50 lakh"
+          ],
+          "answer": 2,
+          "explanation": "There are over 36 lakh elected representatives in rural and urban local bodies across the country."
+        },
+        {
+          "q": "Who among the following are permanent members of the Gram Sabha?",
+          "options": [
+            "All family heads residing in the village",
+            "All adults who are registered voters in the panchayat area",
+            "Elected Ward Members and the Sarpanch only",
+            "All resident landowners in the village"
+          ],
+          "answer": 1,
+          "explanation": "The Gram Sabha consists of all adult citizens who have the right to vote in the area of a Gram Panchayat."
+        },
+        {
+          "q": "Who is the political and executive head of a Municipal Corporation?",
+          "options": [
+            "Municipal Commissioner",
+            "District Magistrate",
+            "Mayor",
+            "Chief Minister"
+          ],
+          "answer": 2,
+          "explanation": "The Mayor is the political elected head of a Municipal Corporation, whereas the Municipal Commissioner is the administrative head."
+        },
+        {
+          "q": "Which of the following countries is an example of a 'Coming Together' federation?",
+          "options": [
+            "Spain",
+            "India",
+            "Australia",
+            "Belgium"
+          ],
+          "answer": 2,
+          "explanation": "Australia, USA, and Switzerland are classic examples of 'Coming Together' federations."
+        },
+        {
+          "q": "What major political shift occurred in India after 1990 that significantly strengthened federal power sharing?",
+          "options": [
+            "Rise of a single dominant national party",
+            "Beginning of the era of regional-coalition governments at the Centre",
+            "Abolition of the Concurrent List by constitutional amendment",
+            "Discontinuation of Governor appointments in states"
+          ],
+          "answer": 1,
+          "explanation": "After 1990, coalition governments at the Centre led to a new culture of power-sharing and greater respect for state autonomy."
+        },
+        {
+          "q": "Under which constitutional provision do several North-Eastern states like Nagaland and Mizoram enjoy special powers to protect indigenous rights?",
+          "options": [
+            "Article 356",
+            "Article 370",
+            "Article 371",
+            "Article 243"
+          ],
+          "answer": 2,
+          "explanation": "Article 371 provides special provisions to several states, including North-Eastern states, protecting land and customary laws."
+        },
+        {
+          "q": "Why are areas like Chandigarh and Lakshadweep governed directly as Union Territories rather than full States?",
+          "options": [
+            "They have disputed international boundaries",
+            "They are too small to become independent states and could not merge with neighboring states",
+            "Their residents opted out of Indian citizenship",
+            "They generate the highest tax revenue for the Centre"
+          ],
+          "answer": 1,
+          "explanation": "Union Territories are areas too small to become independent states and could not be merged with any existing state."
+        },
+        {
+          "q": "Which set of subjects are correctly placed in the Concurrent List?",
+          "options": [
+            "Foreign Affairs, Banking, Defence",
+            "Police, Trade, Agriculture",
+            "Education, Forests, Trade Unions",
+            "Communications, Currency, Irrigation"
+          ],
+          "answer": 2,
+          "explanation": "Education, forests, trade unions, marriage, adoption, and succession fall under the Concurrent List."
+        },
+        {
+          "q": "Which constitutional body was created in each state by the 1992 constitutional amendment to conduct local body elections?",
+          "options": [
+            "Election Commission of India",
+            "State Election Commission",
+            "Finance Commission of India",
+            "District Planning Committee"
+          ],
+          "answer": 1,
+          "explanation": "An independent institution called the State Election Commission was created in each state to conduct panchayat and municipal elections."
+        },
+        {
+          "q": "Who acts as the political leader and head of the Zilla Parishad?",
+          "options": [
+            "District Collector",
+            "Zilla Parishad Chairperson",
+            "Local Member of Parliament (MP)",
+            "State Home Minister"
+          ],
+          "answer": 1,
+          "explanation": "The Zilla Parishad Chairperson is the political head of the Zilla Parishad."
+        },
+        {
+          "q": "Which was the first and major test for democratic politics in independent India regarding federalism?",
+          "options": [
+            "Introduction of Panchayati Raj in 1992",
+            "Creation of Linguistic States",
+            "Abolition of the Planning Commission",
+            "Formation of coalition governments"
+          ],
+          "answer": 1,
+          "explanation": "The creation of linguistic states was the first and a major test for democratic and federal politics in India."
+        },
+        {
+          "q": "Which of the following is NOT an inherent feature of federalism according to the Constitution of India?",
+          "options": [
+            "Sources of revenue for each level are clearly specified",
+            "The fundamental provisions of the Constitution can be unilaterally changed by one level",
+            "Courts have the power to interpret the Constitution",
+            "Different tiers of government govern the same citizens"
+          ],
+          "answer": 1,
+          "explanation": "In a federal system, fundamental constitutional provisions cannot be unilaterally altered by only one level of government."
+        },
+        {
+          "q": "A state legislature passes a law regulating agricultural land tenancy. Why is this state law completely valid?",
+          "options": [
+            "Agriculture is in the Union List",
+            "Agriculture and land fall under the State List",
+            "Tenancy falls under Residuary powers",
+            "Panchayats permitted the state legislature to act"
+          ],
+          "answer": 1,
+          "explanation": "Agriculture, police, trade, commerce, and irrigation are subjects included in the State List."
+        },
+        {
+          "q": "Before 1992, local governments in India were largely ineffective primarily because:",
+          "options": [
+            "They had no constitutional recognition and lacked regular elections and own resources",
+            "No Indian state had established village panchayats",
+            "The Supreme Court had declared local bodies unconstitutional",
+            "The Constitution prohibited power sharing with local bodies"
           ],
           "answer": 0,
-          "explanation": "Gametes have half the chromosome number (haploid, 12) while zygotes restore the full diploid number (24)."
+          "explanation": "Prior to 1992, local bodies lacked regular elections, were directly controlled by states, and lacked their own resources and powers."
         },
         {
-          "q": "Binary fission in Leishmania occurs in a definite orientation because of the presence of:",
+          "q": "State governments in India are constitutionally required to share some powers and revenue with local bodies through the recommendation of:",
           "options": [
-            "Multiple nuclei",
-            "A whip-like flagellum at one end",
-            "A thick cyst wall",
-            "Cilia covering its entire surface"
+            "NITI Aayog",
+            "State Finance Commission",
+            "Comptroller and Auditor General",
+            "Central Planning Board"
           ],
           "answer": 1,
-          "explanation": "Leishmania has a whip-like structure at one end, causing binary fission to occur longitudinally in relation to it."
-        },
-        {
-          "q": "A gardener wants to produce 80 viable seeds of a flowering plant. What is the minimum number of pollen grains and ovules required?",
-          "options": [
-            "40 pollen grains and 40 ovules",
-            "80 pollen grains and 80 ovules",
-            "160 pollen grains and 80 ovules",
-            "80 pollen grains and 40 ovules"
-          ],
-          "answer": 1,
-          "explanation": "Each seed is formed by the fertilization of one ovule by the male gamete from one pollen grain."
-        },
-        {
-          "q": "Why is regeneration not considered an equivalent mode of reproduction for complex multicellular organisms?",
-          "options": [
-            "It produces non-viable clones",
-            "Organisms do not normally depend on being cut into pieces to reproduce",
-            "Regeneration does not involve cell division",
-            "It only occurs in unicellular organisms"
-          ],
-          "answer": 1,
-          "explanation": "Most multicellular organisms cannot simply rely on accidental fragmentation to multiply because they possess complex organ systems."
-        },
-        {
-          "q": "A papaya tree in a garden produces abundant flowers every season but never bears fruit. What is the most plausible explanation?",
-          "options": [
-            "The plant has only staminate (male) flowers",
-            "The plant has only pistillate (female) flowers and lacks a pollinator",
-            "Papaya reproduces strictly via vegetative propagation",
-            "Cross-pollination failed due to self-incompatibility"
-          ],
-          "answer": 0,
-          "explanation": "Papaya is unisexual, and male (staminate) plants produce flowers with stamens only, which never bear fruits."
-        },
-        {
-          "q": "In human males, the testes lie outside the abdominal cavity in the scrotum to:",
-          "options": [
-            "Facilitate hormone synthesis",
-            "Maintain a temperature 2–2.5°C lower than internal body temperature",
-            "Prevent urinary tract infections",
-            "Allow direct entry of sperm into the urethra"
-          ],
-          "answer": 1,
-          "explanation": "Sperm formation requires a lower temperature than normal core body temperature."
-        },
-        {
-          "q": "Which of the following is true regarding semen after a successful vasectomy in a human male?",
-          "options": [
-            "No fluid is ejaculated",
-            "Fluid contains dead sperms",
-            "Fluid contains secretions of accessory glands but no sperms",
-            "Fluid contains immature spermatids"
-          ],
-          "answer": 2,
-          "explanation": "Cutting the vas deferens blocks sperm transport, but seminal vesicle and prostate secretions still form the ejaculate."
-        },
-        {
-          "q": "Identify the pair of sexually transmitted diseases caused exclusively by viral pathogens:",
-          "options": [
-            "Syphilis and Gonorrhoea",
-            "Warts and HIV-AIDS",
-            "Gonorrhoea and Warts",
-            "Syphilis and HIV-AIDS"
-          ],
-          "answer": 1,
-          "explanation": "Warts (HPV) and HIV-AIDS are viral STDs, whereas syphilis and gonorrhoea are caused by bacteria."
-        },
-        {
-          "q": "What is the primary mode of action of oral contraceptive pills in human females?",
-          "options": [
-            "Blocking the entry of sperm mechanically",
-            "Preventing implantation by irritating the uterine lining",
-            "Suppressing ovulation by altering hormonal levels",
-            "Killing the sperms chemically in the vagina"
-          ],
-          "answer": 2,
-          "explanation": "Oral pills contain hormones that inhibit ovulation so that no egg is released."
-        },
-        {
-          "q": "During seed germination, which part gives rise to the future shoot and which acts as the food reserve?",
-          "options": [
-            "Radicle and Plumule",
-            "Plumule and Cotyledon",
-            "Cotyledon and Radicle",
-            "Plumule and Radicle"
-          ],
-          "answer": 1,
-          "explanation": "The plumule develops into the shoot system, while cotyledons store nutrients for the growing seedling."
-        },
-        {
-          "q": "Which of the following parts of Rhizopus fungus are non-reproductive and reproductive, respectively?",
-          "options": [
-            "Hyphae and Sporangia",
-            "Sporangiophores and Hyphae",
-            "Spores and Sporangia",
-            "Sporangia and Spores"
-          ],
-          "answer": 0,
-          "explanation": "The thread-like hyphae are vegetative (non-reproductive), whereas the bulb-like sporangia contain reproductive spores."
-        },
-        {
-          "q": "Which physiological change occurs in the uterus immediately if the released ovum is not fertilized?",
-          "options": [
-            "Rapid synthesis of progesterone",
-            "Thickening of the endometrium",
-            "Breakdown of the lining leading to menstruation",
-            "Immediate formation of a new ovarian follicle"
-          ],
-          "answer": 2,
-          "explanation": "Absence of fertilization leads to degradation of the uterine lining, shed as blood and mucous during menstruation."
-        },
-        {
-          "q": "A copper-T placed in the uterus prevents pregnancy primarily by:",
-          "options": [
-            "Inhibiting ovulation",
-            "Preventing implantation of the fertilized egg",
-            "Acting as a physical barrier to the oviduct",
-            "Stopping gamete formation in ovaries"
-          ],
-          "answer": 1,
-          "explanation": "Intrauterine devices like the copper-T primarily prevent implantation in the uterus."
-        },
-        {
-          "q": "Tissue culture involves placing plant explants in an artificial medium to produce an undifferentiated mass of cells known as:",
-          "options": [
-            "Embryoid",
-            "Callus",
-            "Zygote",
-            "Graft"
-          ],
-          "answer": 1,
-          "explanation": "In micropropagation, cells divide rapidly to form an unorganized mass called a callus."
-        },
-        {
-          "q": "What is the correct sequence of organs encountered by a sperm cell during fertilization in a human female?",
-          "options": [
-            "Vagina → Fallopian Tube → Uterus → Cervix",
-            "Vagina → Cervix → Uterus → Fallopian Tube",
-            "Cervix → Vagina → Fallopian Tube → Uterus",
-            "Uterus → Cervix → Vagina → Fallopian Tube"
-          ],
-          "answer": 1,
-          "explanation": "Sperms travel from the vagina through the cervix into the uterus, then reach the fallopian tube for fertilization."
-        },
-        {
-          "q": "Why can Spirogyra easily reproduce by fragmentation while Planaria relies on specialized regenerative cells?",
-          "options": [
-            "Spirogyra has a simple multicellular body organization",
-            "Planaria is a unicellular organism",
-            "Spirogyra possesses vascular bundles",
-            "Planaria cannot undergo mitosis"
-          ],
-          "answer": 0,
-          "explanation": "Spirogyra has simple body design with repeating identical cells, allowing simple breaking into fragments to suffice."
-        },
-        {
-          "q": "Which structural feature of the human placenta provides a large surface area for nutrient and gas exchange?",
-          "options": [
-            "Umbilical vein",
-            "Uterine muscular layer",
-            "Chorionic villi on the embryo's side",
-            "Fallopian fimbriae"
-          ],
-          "answer": 2,
-          "explanation": "The placenta contains villi on the foetal side that dip into maternal blood spaces, drastically increasing exchange surface area."
-        },
-        {
-          "q": "In Bryophyllum, vegetative propagation naturally occurs through adventitious buds developed on the:",
-          "options": [
-            "Stem nodes",
-            "Root tubers",
-            "Notches along the leaf margin",
-            "Floral bracts"
-          ],
-          "answer": 2,
-          "explanation": "Bryophyllum develops buds along leaf margins that drop off and sprout into new plants."
-        },
-        {
-          "q": "What occurs to the ovary and ovule of a bisexual flower following successful double fertilization?",
-          "options": [
-            "Ovary becomes seed; ovule becomes fruit",
-            "Ovary degrades; ovule becomes embryo",
-            "Ovary becomes fruit; ovule becomes seed",
-            "Ovary becomes cotyledon; ovule becomes endosperm"
-          ],
-          "answer": 2,
-          "explanation": "Post-fertilization, the ovary ripens into a fruit and the ovules develop into tough-coated seeds."
-        },
-        {
-          "q": "Both Hydra and yeast reproduce by budding. How do they fundamentally differ in this process?",
-          "options": [
-            "Hydra's bud develops due to single-cell division; yeast undergoes meiosis",
-            "Hydra uses specialized multicellular tissues; yeast is a unicellular organism",
-            "Yeast forms buds sexually; Hydra forms them asexually",
-            "Hydra buds never detach from the parent"
-          ],
-          "answer": 1,
-          "explanation": "Hydra is a multicellular animal using regenerative cells, whereas yeast is a single-celled fungus undergoing asymmetric division."
-        },
-        {
-          "q": "Which of the following secretions provide nutrition to sperms and facilitate their transport in the male tract?",
-          "options": [
-            "Testosterone and mucus",
-            "Secretions of prostate gland and seminal vesicles",
-            "Gastric and scrotal fluid",
-            "Urinary bladder secretions"
-          ],
-          "answer": 1,
-          "explanation": "The prostate and seminal vesicles add alkaline fluids containing nutrients that aid sperm motility."
-        },
-        {
-          "q": "Why is sexual reproduction evolutionary advantageous over asexual reproduction in fluctuating environments?",
-          "options": [
-            "It requires less cellular energy",
-            "It produces completely identical progeny",
-            "It generates variations that may promote species survival",
-            "It doubles the chromosome count in every generation"
-          ],
-          "answer": 2,
-          "explanation": "Genetic variations generated during sexual reproduction allow some individuals to survive environmental changes."
-        },
-        {
-          "q": "What happens if the fallopian tubes of a female are surgically blocked (tubectomy)?",
-          "options": [
-            "Ovulation stops immediately",
-            "Menstruation ceases entirely",
-            "Fertilization cannot occur as gametes cannot meet",
-            "Estrogen production falls to zero"
-          ],
-          "answer": 2,
-          "explanation": "The egg is still released by the ovary, but blockage prevents sperm from reaching it for fertilization."
-        },
-        {
-          "q": "During pollination, the pollen tube delivers male germ cells to the ovule by growing through which female floral parts in order?",
-          "options": [
-            "Ovary → Style → Stigma",
-            "Stigma → Style → Ovary",
-            "Style → Stigma → Ovule",
-            "Stigma → Ovary → Style"
-          ],
-          "answer": 1,
-          "explanation": "The pollen tube germinates on the stigma, elongates through the style, and enters the ovary containing ovules."
-        },
-        {
-          "q": "How does the chromosome number remain constant across generations in sexually reproducing species?",
-          "options": [
-            "DNA replication duplicates chromosomes before every cycle",
-            "Gamete-producing cells undergo reduction division (meiosis)",
-            "Zygotes discard excess chromosomes before dividing",
-            "Female gametes do not contribute any chromosomes"
-          ],
-          "answer": 1,
-          "explanation": "Meiosis halves chromosome numbers in gametes, which restores the normal number upon fertilization."
+          "explanation": "Every state sets up a State Finance Commission to examine and recommend the sharing of revenue with local self-governments."
         }
       ]
     }
