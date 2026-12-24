@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-23",
-  "display_date": "23 Dec 2026 (Wednesday)",
-  "subject": "SST (Civics)",
-  "chapter": "Ch 2: Federalism",
+  "date": "2026-12-24",
+  "display_date": "24 Dec 2026 (Thursday)",
+  "subject": "English",
+  "chapter": "First Flight: A Letter to God & Nelson Mandela",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 2: Federalism — Core Concepts",
+      "topic": "First Flight: A Letter to God & Nelson Mandela — Core Concepts",
       "questions": [
         {
-          "q": "What is federalism?",
+          "q": "Where was Lencho's house situated?",
           "options": [
-            "A system where all power is concentrated in one central authority",
-            "A system of government in which power is divided between a central authority and various constituent units",
-            "A system where military rules the country",
-            "A monarchical form of governance with regional governors"
+            "Bottom of a valley",
+            "Crest of a low hill",
+            "Near a seashore",
+            "Inside a dense forest"
           ],
           "answer": 1,
-          "explanation": "Federalism is a system of government in which power is divided between a central authority and constituent units."
+          "explanation": "Lencho's house was the only one in the valley and sat on the crest of a low hill."
         },
         {
-          "q": "Under a unitary system of government, which of the following is true?",
+          "q": "What did Lencho's ripe cornfield need before the harvest?",
           "options": [
-            "Sub-units are completely autonomous",
-            "There is only one level of government or the sub-units are subordinate to the central government",
-            "State governments are not answerable to the central government",
-            "Powers are constitutionally divided between tiers"
+            "A strong wind",
+            "A downpour or shower",
+            "Chemical fertilizers",
+            "Direct sunlight"
           ],
           "answer": 1,
-          "explanation": "Under the unitary system, either there is only one level of government or sub-units are subordinate to the Centre."
+          "explanation": "The earth needed a downpour or at least a shower to ensure a good harvest."
         },
         {
-          "q": "Which of the following are the dual objectives of a federal system?",
+          "q": "What did Lencho compare the large falling raindrops to?",
           "options": [
-            "To promote central control and abolish local customs",
-            "To safeguard and promote unity while accommodating regional diversity",
-            "To establish military dominance and expand boundaries",
-            "To limit judiciary powers and strengthen executive rule"
-          ],
-          "answer": 1,
-          "explanation": "A federal system aims to safeguard and promote national unity while accommodating regional diversity."
-        },
-        {
-          "q": "Which of the following is an example of a 'Coming Together' federation?",
-          "options": [
-            "India",
-            "Spain",
-            "United States of America",
-            "Belgium"
+            "Silver coins",
+            "Pearls",
+            "Ten-cent pieces",
+            "Hailstones"
           ],
           "answer": 2,
-          "explanation": "The USA, Switzerland, and Australia are examples of 'Coming Together' federations."
+          "explanation": "Lencho stated that the big drops were ten-cent pieces and the little ones were fives."
         },
         {
-          "q": "Which of the following countries is an example of a 'Holding Together' federation?",
+          "q": "What calamity completely ruined Lencho's crops?",
           "options": [
-            "Australia",
-            "India",
-            "USA",
-            "Switzerland"
+            "Locust attack",
+            "Severe drought",
+            "A violent hailstorm",
+            "A river flood"
+          ],
+          "answer": 2,
+          "explanation": "A violent hailstorm rained down for an hour, destroying all the crops."
+        },
+        {
+          "q": "How much money did Lencho request from God in his letter?",
+          "options": [
+            "50 pesos",
+            "70 pesos",
+            "100 pesos",
+            "500 pesos"
+          ],
+          "answer": 2,
+          "explanation": "Lencho wrote that he needed 100 pesos to sow his field again and survive until the next harvest."
+        },
+        {
+          "q": "What was the postmaster's reaction upon seeing Lencho's letter?",
+          "options": [
+            "Anger and irritation",
+            "Broke out laughing, then turned serious",
+            "Indifference and threw it away",
+            "Shock and called the police"
           ],
           "answer": 1,
-          "explanation": "India, Spain, and Belgium are examples of 'Holding Together' federations."
+          "explanation": "The postmaster initially laughed heartily, but soon became serious, admiring the writer's deep faith."
         },
         {
-          "q": "How many tiers of government were originally provided by the Indian Constitution?",
+          "q": "Why did the postmaster decide to reply to Lencho's letter?",
           "options": [
-            "Two-tier system",
-            "Three-tier system",
-            "Single-tier system",
-            "Four-tier system"
+            "To collect a reward",
+            "To mock Lencho",
+            "To not shake Lencho's faith in God",
+            "To find out where he lived"
+          ],
+          "answer": 2,
+          "explanation": "The postmaster wanted to preserve and protect the writer's extraordinary faith in God."
+        },
+        {
+          "q": "How much money was the postmaster able to send to Lencho?",
+          "options": [
+            "30 pesos",
+            "70 pesos",
+            "100 pesos",
+            "75 pesos"
+          ],
+          "answer": 1,
+          "explanation": "The postmaster could only collect a little more than half, amounting to 70 pesos."
+        },
+        {
+          "q": "How did Lencho react when he counted the money inside the envelope?",
+          "options": [
+            "Grateful and overjoyed",
+            "Surprised and relieved",
+            "Angry and frustrated",
+            "Confused and tearful"
+          ],
+          "answer": 2,
+          "explanation": "Lencho became angry because God could not have made a mistake nor denied him what he requested."
+        },
+        {
+          "q": "What phrase did Lencho use to describe the post office employees?",
+          "options": [
+            "Helpers of God",
+            "A bunch of crooks",
+            "Generous gentlemen",
+            "Selfish officers"
+          ],
+          "answer": 1,
+          "explanation": "Lencho believed the post office employees had stolen the rest of the money, calling them a bunch of crooks."
+        },
+        {
+          "q": "On which historic day was the democratic inauguration ceremony held in South Africa?",
+          "options": [
+            "10th May",
+            "15th August",
+            "26th January",
+            "10th December"
           ],
           "answer": 0,
-          "explanation": "The Constitution originally provided for a two-tier system: the Union Government and State Governments."
+          "explanation": "The swearing-in ceremony took place on 10th May in the Union Buildings amphitheatre."
         },
         {
-          "q": "Which tier of government was later added to the Indian federal structure?",
+          "q": "Where did the inauguration ceremony take place?",
           "options": [
-            "Military Administration",
-            "Panchayats and Municipalities",
-            "Zonal Councils",
-            "Governor's Council"
+            "Parliament House in Cape Town",
+            "Union Buildings amphitheatre in Pretoria",
+            "Soccer City Stadium in Johannesburg",
+            "Durban City Hall"
           ],
           "answer": 1,
-          "explanation": "A third tier of federalism was added in the form of Panchayats and Municipalities."
+          "explanation": "The ceremony took place in the lovely sandstone amphitheatre formed by the Union Buildings in Pretoria."
         },
         {
-          "q": "Which level of government has the exclusive power to make laws on subjects in the Union List?",
+          "q": "Who was sworn in as the first deputy president of South Africa?",
           "options": [
-            "State Governments",
-            "Union Government",
-            "Local Governments",
-            "Supreme Court"
+            "Mr. de Klerk",
+            "Thabo Mbeki",
+            "Nelson Mandela",
+            "Oliver Tambo"
           ],
           "answer": 1,
-          "explanation": "The Union Government alone can make laws relating to subjects mentioned in the Union List."
+          "explanation": "Thabo Mbeki was sworn in as first deputy president, while Mr. de Klerk was sworn in as second deputy president."
         },
         {
-          "q": "Which of the following subjects is included in the Union List?",
+          "q": "How many national anthems were sung on the day of the inauguration?",
           "options": [
-            "Police",
-            "Agriculture",
-            "Defence",
-            "Trade"
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 1,
+          "explanation": "Two national anthems were sung: 'Nkosi Sikelel' iAfrika' by the whites and 'Die Stem' by the blacks."
+        },
+        {
+          "q": "According to Nelson Mandela, what is a nation's greatest and truest wealth?",
+          "options": [
+            "Its rich minerals and gems",
+            "Its agricultural output",
+            "Its people",
+            "Its military strength"
           ],
           "answer": 2,
-          "explanation": "Defence of the country, foreign affairs, banking, communications, and currency are in the Union List."
+          "explanation": "Mandela states that a country's greatest wealth is its people, finer and truer than the purest diamonds."
         },
         {
-          "q": "Which of the following subjects is included in the State List?",
+          "q": "How does Nelson Mandela define 'courage'?",
           "options": [
-            "Foreign Affairs",
-            "Police",
-            "Banking",
-            "Currency"
+            "The absence of fear",
+            "The triumph over fear",
+            "Physical toughness",
+            "Aggression toward enemies"
           ],
           "answer": 1,
-          "explanation": "The State List contains subjects like police, trade, commerce, agriculture, and irrigation."
+          "explanation": "Mandela learned that courage was not the absence of fear, but the triumph over it."
         },
         {
-          "q": "Education, forests, trade unions, marriage, and adoption fall under which list?",
+          "q": "What are the 'twin obligations' every man possesses according to Mandela?",
           "options": [
-            "Union List",
-            "State List",
-            "Concurrent List",
-            "Residuary List"
-          ],
-          "answer": 2,
-          "explanation": "The Concurrent List includes subjects of common interest to both the Union and the States, such as education and forests."
-        },
-        {
-          "q": "In case of a conflict between the Union and a State regarding a law in the Concurrent List, which law prevails?",
-          "options": [
-            "The State law",
-            "The Union law",
-            "Both laws are annulled",
-            "The Supreme Court drafts a new law"
+            "To God and to government",
+            "To family and to his country/people",
+            "To himself and to his employer",
+            "To past traditions and future wealth"
           ],
           "answer": 1,
-          "explanation": "If there is a conflict in the Concurrent List, the law made by the Union Government prevails."
+          "explanation": "Mandela explains that every man has obligations to his family and obligations to his people and community."
         },
         {
-          "q": "Who has the legislative power to make laws on 'Residuary' subjects like Computer Software?",
+          "q": "What unexpected outcome did decades of brutality and oppression produce in South Africa?",
           "options": [
-            "State Governments",
-            "Union Government",
-            "Local Bodies",
-            "High Courts"
+            "Complete submission of citizens",
+            "Men of extraordinary courage and wisdom",
+            "Economic prosperity",
+            "End of political awareness"
           ],
           "answer": 1,
-          "explanation": "According to the Indian Constitution, the Union Government has the power to legislate on residuary subjects."
+          "explanation": "The oppression produced great leaders of extraordinary courage, wisdom, and generosity like Tambo and Sisulu."
         },
         {
-          "q": "What is the requirement to change the basic power-sharing arrangement between the Centre and States?",
+          "q": "In his boyhood, how did Nelson Mandela perceive freedom?",
           "options": [
-            "Simple majority of the Lok Sabha alone",
-            "A decree issued by the President",
-            "Two-thirds majority in both Houses of Parliament and ratification by at least half of the State legislatures",
-            "Approval of the Supreme Court Chief Justice"
-          ],
-          "answer": 2,
-          "explanation": "Any change to the basic structure requires a two-thirds majority in Parliament and ratification by half of the states."
-        },
-        {
-          "q": "What role does the judiciary play in Indian federalism?",
-          "options": [
-            "It oversees implementation and resolves disputes between tiers of government",
-            "It creates laws regarding state boundaries",
-            "It collects revenues for the central government",
-            "It chooses representatives for Panchayats"
+            "As long as he obeyed his father and customs, he was free",
+            "As the right to vote in elections",
+            "As liberating his country from colonialism",
+            "As becoming the nation's president"
           ],
           "answer": 0,
-          "explanation": "The judiciary acts as an umpire and resolves disputes regarding the division of powers between tiers of government."
+          "explanation": "As a boy, Mandela believed he was born free in every way he knew, as long as he obeyed his father and tribe's customs."
         },
         {
-          "q": "Which was the first and major test for democratic politics in independent India regarding federalism?",
+          "q": "When did Mandela realize that his boyhood freedom was merely an illusion?",
           "options": [
-            "Abolition of Privy Purses",
-            "Creation of linguistic States",
-            "Nationalisation of banks",
-            "Introduction of GST"
+            "During primary school",
+            "As a young man in Johannesburg",
+            "After getting married",
+            "When he won the Nobel Peace Prize"
           ],
           "answer": 1,
-          "explanation": "The creation of linguistic States was the first and a major test for democratic politics in our country."
+          "explanation": "As a young man, he discovered that his boyhood freedom had already been taken from him."
         },
         {
-          "q": "According to the Constitution of India, which language is designated as the national language?",
+          "q": "What transformed a frightened young lawyer into a bold rebel?",
           "options": [
-            "Hindi",
-            "English",
-            "Sanskrit",
-            "No language has the status of national language"
-          ],
-          "answer": 3,
-          "explanation": "The Constitution did not give the status of national language to any one language; Hindi was identified as an official language."
-        },
-        {
-          "q": "How many languages are recognized as Scheduled Languages by the Indian Constitution in the Eighth Schedule?",
-          "options": [
-            "14",
-            "18",
-            "22",
-            "25"
-          ],
-          "answer": 2,
-          "explanation": "Besides Hindi, there are 21 other languages recognized as Scheduled Languages, making a total of 22."
-        },
-        {
-          "q": "What major political shift occurred in India after 1990 regarding Centre-State relations?",
-          "options": [
-            "Single-party rule became permanent",
-            "The rise of regional parties led to the era of Coalition Governments at the Centre",
-            "State governments were abolished",
-            "Judiciary lost its independent powers"
+            "The desire for personal fame",
+            "The desire for the freedom of his people",
+            "Financial hardship",
+            "Encouragement from foreign leaders"
           ],
           "answer": 1,
-          "explanation": "The period after 1990 saw the rise of regional political parties and the beginning of the era of coalition governments."
+          "explanation": "The desire for the freedom of his people to live with dignity transformed Mandela into a bold rebel."
         },
         {
-          "q": "What is meant by 'decentralisation' of power?",
+          "q": "According to Mandela, what is true about the oppressor?",
           "options": [
-            "Taking power away from local bodies and giving it to the Centre",
-            "Taking power away from Central and State governments and giving it to local government",
-            "Dissolving regional legislatures entirely",
-            "Concentrating executive powers in the President"
+            "The oppressor is completely free",
+            "The oppressor is a prisoner of hatred",
+            "The oppressor deserves forgiveness without change",
+            "The oppressor cannot be reformed"
           ],
           "answer": 1,
-          "explanation": "When power is taken away from Central and State governments and given to local government, it is called decentralisation."
+          "explanation": "Mandela states that a man who takes away another man's freedom is a prisoner of hatred and prejudice."
         },
         {
-          "q": "In which year was the Constitution amended to make the third tier of democracy more powerful and effective?",
+          "q": "What pattern was left in the sky by the Impala jets over Pretoria?",
           "options": [
-            "1976",
-            "1985",
-            "1992",
-            "2001"
-          ],
-          "answer": 2,
-          "explanation": "A major step towards decentralisation was taken in 1992 through the 73rd and 74th Constitutional Amendments."
-        },
-        {
-          "q": "Which independent institution was created in each State to conduct panchayat and municipal elections?",
-          "options": [
-            "Election Commission of India",
-            "State Election Commission",
-            "Union Public Service Commission",
-            "Central Vigilance Commission"
+            "A circle of white smoke",
+            "A chevron of colors of the new South African flag",
+            "A straight red arrow",
+            "A golden cross"
           ],
           "answer": 1,
-          "explanation": "An independent institution called the State Election Commission was created in each state to conduct local body elections."
+          "explanation": "A chevron of smoke left a trail of black, red, green, blue, and gold—the colors of the new South African flag."
         },
         {
-          "q": "What proportion of positions in local government bodies is reserved for women?",
+          "q": "What political system institutionalized racial discrimination against blacks in South Africa?",
           "options": [
-            "At least one-tenth",
-            "At least one-half",
-            "At least one-third",
-            "At least one-fourth"
-          ],
-          "answer": 2,
-          "explanation": "At least one-third of all positions in local government bodies are reserved for women."
-        },
-        {
-          "q": "What is the political head of a Municipal Corporation called?",
-          "options": [
-            "Sarpanch",
-            "Mayor",
-            "Governor",
-            "Block Development Officer"
+            "Monarchy",
+            "Apartheid",
+            "Feudalism",
+            "Anarchism"
           ],
           "answer": 1,
-          "explanation": "A Mayor is the political head of an urban local body known as a Municipal Corporation."
+          "explanation": "Apartheid was the political system that separated people according to their race."
         },
         {
-          "q": "Who constitutes the voters of a Gram Panchayat?",
+          "q": "According to Mandela, what must happen to both the oppressed and the oppressor?",
           "options": [
-            "All the elected members of the State Assembly",
-            "Only the village elders above 60 years",
-            "All adult members of the village who are voters of the Gram Sabha",
-            "Government employees stationed in the village"
+            "Both must be punished equally",
+            "Both must be liberated",
+            "Both must leave the country",
+            "Both must forget the past"
           ],
-          "answer": 2,
-          "explanation": "A Gram Panchayat is elected directly by all adult population living in that ward or village, called the Gram Sabha."
+          "answer": 1,
+          "explanation": "Mandela emphasizes that the oppressed and the oppressor alike are robbed of their humanity and must be liberated."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 2: Federalism — Board Level",
+      "topic": "First Flight: A Letter to God & Nelson Mandela — Board Level",
       "questions": [
         {
-          "q": "Though only 25 of the world's 193 countries have federal political systems, what percentage of the world's population do they encompass?",
+          "q": "Lencho likened the large raindrops falling from the sky to:",
           "options": [
-            "20 percent",
-            "30 percent",
-            "40 percent",
-            "50 percent"
-          ],
-          "answer": 2,
-          "explanation": "According to the NCERT textbook, federal systems encompass only 25 countries but make up 40 percent of the world's population."
-        },
-        {
-          "q": "Which of the following is a key characteristic that distinguishes a 'Holding Together' federation from a 'Coming Together' federation?",
-          "options": [
-            "Constituent units usually have equal power",
-            "Constituent units often have unequal powers",
-            "States pool sovereignty while keeping identity",
-            "Central government is always weaker than the states"
+            "five cent coins",
+            "ten cent coins",
+            "silver coins",
+            "gold coins"
           ],
           "answer": 1,
-          "explanation": "In 'holding together' federations, central power often grants unequal powers to constituent units, with some units having special status."
+          "explanation": "Lencho specifically noted that the big drops were ten cent pieces and the little ones were fives."
         },
         {
-          "q": "Any change to the basic sharing of power between the Union and State governments must be ratified by the legislatures of at least:",
+          "q": "Where was Lencho's house uniquely situated?",
           "options": [
-            "One-third of the total States",
-            "Half of the total States",
-            "Two-thirds of the total States",
-            "All the States"
-          ],
-          "answer": 1,
-          "explanation": "Amendments altering power-sharing require a two-thirds majority in Parliament plus ratification by legislatures of at least half the total states."
-        },
-        {
-          "q": "Under the Indian Constitution, cyber laws and computer software fall under which category of subjects?",
-          "options": [
-            "Union List",
-            "Concurrent List",
-            "Residuary Subjects",
-            "State List"
-          ],
-          "answer": 2,
-          "explanation": "Subjects that came up after the Constitution was made, like computer software, fall under Residuary Subjects legislated by the Union."
-        },
-        {
-          "q": "If a conflict arises between a central law and a state law regarding a subject in the Concurrent List, which law prevails?",
-          "options": [
-            "The State law prevails",
-            "The Union law prevails",
-            "Both laws are struck down",
-            "The Supreme Court drafts a compromise law"
-          ],
-          "answer": 1,
-          "explanation": "The Constitution specifies that in case of conflict on a Concurrent List subject, the law made by the Union Government prevails."
-        },
-        {
-          "q": "A dispute over river water sharing arises between the governments of two neighboring states. Who has the authority to resolve this dispute?",
-          "options": [
-            "President of India",
-            "Governor of the larger state",
-            "Supreme Court of India",
-            "Inter-State Council only"
-          ],
-          "answer": 2,
-          "explanation": "The judiciary, particularly the Supreme Court, acts as an umpire in disputes arising between different tiers of government."
-        },
-        {
-          "q": "According to the 2011 Census cited in the NCERT textbook, what percentage of the Indian population recorded Hindi as their mother tongue?",
-          "options": [
-            "About 30.5%",
-            "About 43.6%",
-            "About 52.8%",
-            "About 65.2%"
-          ],
-          "answer": 1,
-          "explanation": "Hindi is the mother tongue of only about 43.6 percent of Indians according to the 2011 Census."
-        },
-        {
-          "q": "Besides Hindi, how many other languages are recognized as Scheduled Languages by the Eighth Schedule of the Indian Constitution?",
-          "options": [
-            "20 languages",
-            "21 languages",
-            "22 languages",
-            "23 languages"
-          ],
-          "answer": 1,
-          "explanation": "There are 22 Scheduled Languages in total, meaning there are 21 languages recognized besides Hindi."
-        },
-        {
-          "q": "According to the Constitution, the use of English for official purposes was originally slated to stop in which year?",
-          "options": [
-            "1950",
-            "1960",
-            "1965",
-            "1971"
-          ],
-          "answer": 2,
-          "explanation": "According to the Constitution, the official use of English was intended to cease in 1965, but it was continued due to non-Hindi state protests."
-        },
-        {
-          "q": "What proportion of seats are constitutionally reserved for women in local self-government bodies?",
-          "options": [
-            "One-fourth of all seats",
-            "At least one-third of all seats",
-            "Exactly half of all seats",
-            "Proportional to local female literacy"
-          ],
-          "answer": 1,
-          "explanation": "The 1992 constitutional amendment mandates that at least one-third of all positions are reserved for women in local bodies."
-        },
-        {
-          "q": "Roughly how many elected representatives are there in the panchayats and municipalities across India?",
-          "options": [
-            "Over 10 lakh",
-            "Over 20 lakh",
-            "Over 36 lakh",
-            "Over 50 lakh"
-          ],
-          "answer": 2,
-          "explanation": "There are over 36 lakh elected representatives in rural and urban local bodies across the country."
-        },
-        {
-          "q": "Who among the following are permanent members of the Gram Sabha?",
-          "options": [
-            "All family heads residing in the village",
-            "All adults who are registered voters in the panchayat area",
-            "Elected Ward Members and the Sarpanch only",
-            "All resident landowners in the village"
-          ],
-          "answer": 1,
-          "explanation": "The Gram Sabha consists of all adult citizens who have the right to vote in the area of a Gram Panchayat."
-        },
-        {
-          "q": "Who is the political and executive head of a Municipal Corporation?",
-          "options": [
-            "Municipal Commissioner",
-            "District Magistrate",
-            "Mayor",
-            "Chief Minister"
-          ],
-          "answer": 2,
-          "explanation": "The Mayor is the political elected head of a Municipal Corporation, whereas the Municipal Commissioner is the administrative head."
-        },
-        {
-          "q": "Which of the following countries is an example of a 'Coming Together' federation?",
-          "options": [
-            "Spain",
-            "India",
-            "Australia",
-            "Belgium"
-          ],
-          "answer": 2,
-          "explanation": "Australia, USA, and Switzerland are classic examples of 'Coming Together' federations."
-        },
-        {
-          "q": "What major political shift occurred in India after 1990 that significantly strengthened federal power sharing?",
-          "options": [
-            "Rise of a single dominant national party",
-            "Beginning of the era of regional-coalition governments at the Centre",
-            "Abolition of the Concurrent List by constitutional amendment",
-            "Discontinuation of Governor appointments in states"
-          ],
-          "answer": 1,
-          "explanation": "After 1990, coalition governments at the Centre led to a new culture of power-sharing and greater respect for state autonomy."
-        },
-        {
-          "q": "Under which constitutional provision do several North-Eastern states like Nagaland and Mizoram enjoy special powers to protect indigenous rights?",
-          "options": [
-            "Article 356",
-            "Article 370",
-            "Article 371",
-            "Article 243"
-          ],
-          "answer": 2,
-          "explanation": "Article 371 provides special provisions to several states, including North-Eastern states, protecting land and customary laws."
-        },
-        {
-          "q": "Why are areas like Chandigarh and Lakshadweep governed directly as Union Territories rather than full States?",
-          "options": [
-            "They have disputed international boundaries",
-            "They are too small to become independent states and could not merge with neighboring states",
-            "Their residents opted out of Indian citizenship",
-            "They generate the highest tax revenue for the Centre"
-          ],
-          "answer": 1,
-          "explanation": "Union Territories are areas too small to become independent states and could not be merged with any existing state."
-        },
-        {
-          "q": "Which set of subjects are correctly placed in the Concurrent List?",
-          "options": [
-            "Foreign Affairs, Banking, Defence",
-            "Police, Trade, Agriculture",
-            "Education, Forests, Trade Unions",
-            "Communications, Currency, Irrigation"
-          ],
-          "answer": 2,
-          "explanation": "Education, forests, trade unions, marriage, adoption, and succession fall under the Concurrent List."
-        },
-        {
-          "q": "Which constitutional body was created in each state by the 1992 constitutional amendment to conduct local body elections?",
-          "options": [
-            "Election Commission of India",
-            "State Election Commission",
-            "Finance Commission of India",
-            "District Planning Committee"
-          ],
-          "answer": 1,
-          "explanation": "An independent institution called the State Election Commission was created in each state to conduct panchayat and municipal elections."
-        },
-        {
-          "q": "Who acts as the political leader and head of the Zilla Parishad?",
-          "options": [
-            "District Collector",
-            "Zilla Parishad Chairperson",
-            "Local Member of Parliament (MP)",
-            "State Home Minister"
-          ],
-          "answer": 1,
-          "explanation": "The Zilla Parishad Chairperson is the political head of the Zilla Parishad."
-        },
-        {
-          "q": "Which was the first and major test for democratic politics in independent India regarding federalism?",
-          "options": [
-            "Introduction of Panchayati Raj in 1992",
-            "Creation of Linguistic States",
-            "Abolition of the Planning Commission",
-            "Formation of coalition governments"
-          ],
-          "answer": 1,
-          "explanation": "The creation of linguistic states was the first and a major test for democratic and federal politics in India."
-        },
-        {
-          "q": "Which of the following is NOT an inherent feature of federalism according to the Constitution of India?",
-          "options": [
-            "Sources of revenue for each level are clearly specified",
-            "The fundamental provisions of the Constitution can be unilaterally changed by one level",
-            "Courts have the power to interpret the Constitution",
-            "Different tiers of government govern the same citizens"
-          ],
-          "answer": 1,
-          "explanation": "In a federal system, fundamental constitutional provisions cannot be unilaterally altered by only one level of government."
-        },
-        {
-          "q": "A state legislature passes a law regulating agricultural land tenancy. Why is this state law completely valid?",
-          "options": [
-            "Agriculture is in the Union List",
-            "Agriculture and land fall under the State List",
-            "Tenancy falls under Residuary powers",
-            "Panchayats permitted the state legislature to act"
-          ],
-          "answer": 1,
-          "explanation": "Agriculture, police, trade, commerce, and irrigation are subjects included in the State List."
-        },
-        {
-          "q": "Before 1992, local governments in India were largely ineffective primarily because:",
-          "options": [
-            "They had no constitutional recognition and lacked regular elections and own resources",
-            "No Indian state had established village panchayats",
-            "The Supreme Court had declared local bodies unconstitutional",
-            "The Constitution prohibited power sharing with local bodies"
+            "On the crest of a low hill",
+            "In the bottom of a dark valley",
+            "On the peak of a high mountain",
+            "Beside a flowing river"
           ],
           "answer": 0,
-          "explanation": "Prior to 1992, local bodies lacked regular elections, were directly controlled by states, and lacked their own resources and powers."
+          "explanation": "The text states the house sat on the crest of a low hill, solitary in the entire valley."
         },
         {
-          "q": "State governments in India are constitutionally required to share some powers and revenue with local bodies through the recommendation of:",
+          "q": "What numerical amount of money was Lencho expecting versus what he actually received?",
           "options": [
-            "NITI Aayog",
-            "State Finance Commission",
-            "Comptroller and Auditor General",
-            "Central Planning Board"
+            "Expected 100 pesos, received 50 pesos",
+            "Expected 70 pesos, received 30 pesos",
+            "Expected 100 pesos, received 70 pesos",
+            "Expected 100 pesos, received 75 pesos"
+          ],
+          "answer": 2,
+          "explanation": "Lencho requested 100 pesos to sow his field again, but the postmaster could only collect and send 70 pesos."
+        },
+        {
+          "q": "The postmaster's decision to answer Lencho's letter primarily demonstrated his desire to:",
+          "options": [
+            "seek public praise",
+            "preserve the writer's deep faith in God",
+            "ridicule the naive farmer",
+            "complete his postal obligations"
           ],
           "answer": 1,
-          "explanation": "Every state sets up a State Finance Commission to examine and recommend the sharing of revenue with local self-governments."
+          "explanation": "The postmaster did not want to shake the writer's extraordinary faith in God."
+        },
+        {
+          "q": "Why did Lencho describe the post office employees as a 'bunch of crooks'?",
+          "options": [
+            "They had stolen items from his parcel",
+            "He believed they stole 30 pesos of the 100 sent by God",
+            "They openly mocked his impoverished condition",
+            "They refused to deliver his second letter"
+          ],
+          "answer": 1,
+          "explanation": "Lencho firmly believed God could not have made a mistake, so the employees must have pocketed the missing 30 pesos."
+        },
+        {
+          "q": "What literary device is present in Lencho's accusation against the post office employees?",
+          "options": [
+            "Dramatic irony",
+            "Situational irony",
+            "Hyperbole",
+            "Oxymoron"
+          ],
+          "answer": 1,
+          "explanation": "It is situational irony because the people who generously helped Lencho were suspected of stealing from him."
+        },
+        {
+          "q": "In 'A Letter to God', the field looked white as if covered with:",
+          "options": [
+            "sugar",
+            "cotton",
+            "snow",
+            "salt"
+          ],
+          "answer": 3,
+          "explanation": "The text states that after the storm, 'the field was white, as if covered with salt.'"
+        },
+        {
+          "q": "What does the metaphor 'an ox of a man' imply about Lencho?",
+          "options": [
+            "He was stubborn and unintelligent",
+            "He was physically robust and worked tirelessly in the fields",
+            "He was clumsy and slow",
+            "He possessed wild and untamable aggression"
+          ],
+          "answer": 1,
+          "explanation": "The phrase means Lencho was a hardworking man who labored like a draft animal in his fields."
+        },
+        {
+          "q": "How did the postmaster manage to collect 70 pesos?",
+          "options": [
+            "By borrowing from the local government bank",
+            "By donating part of his salary and taking contributions from colleagues and friends",
+            "By selling unclaimed postal parcels",
+            "By taking a loan against post office assets"
+          ],
+          "answer": 1,
+          "explanation": "He gave part of his own salary and asked his friends and employees to contribute as an act of charity."
+        },
+        {
+          "q": "On which historic date did the inauguration ceremony of South Africa's first democratic government take place?",
+          "options": [
+            "10th May 1994",
+            "10th May 1990",
+            "27th April 1994",
+            "15th August 1994"
+          ],
+          "answer": 0,
+          "explanation": "Nelson Mandela was sworn in on 10th May 1994 at the Union Buildings in Pretoria."
+        },
+        {
+          "q": "The inauguration ceremony took place in the amphitheatre formed by the Union Buildings in:",
+          "options": [
+            "Johannesburg",
+            "Durban",
+            "Cape Town",
+            "Pretoria"
+          ],
+          "answer": 3,
+          "explanation": "The ceremonies took place in the lovely sandstone amphitheatre of the Union Buildings in Pretoria."
+        },
+        {
+          "q": "Who was sworn in as the first deputy president of South Africa alongside Nelson Mandela?",
+          "options": [
+            "Mr. de Klerk",
+            "Thabo Mbeki",
+            "Oliver Tambo",
+            "Walter Sisulu"
+          ],
+          "answer": 1,
+          "explanation": "Mr. de Klerk was sworn in as second deputy president, and Thabo Mbeki as first deputy president."
+        },
+        {
+          "q": "Who accompanied Nelson Mandela on the podium during his swearing-in ceremony?",
+          "options": [
+            "His wife Winnie",
+            "His daughter Zenani",
+            "Oliver Tambo",
+            "Chief Luthuli"
+          ],
+          "answer": 1,
+          "explanation": "Mandela mentions that on that lovely autumn day, he was accompanied by his daughter Zenani."
+        },
+        {
+          "q": "During the inauguration, how many national anthems were sung by the gathering?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 1,
+          "explanation": "Two anthems were sung: the whites sang 'Nkosi Sikelel’ -iAfrika' and the blacks sang 'Die Stem'."
+        },
+        {
+          "q": "What did the spectacular smoke trail of the Impala jets symbolize during the flypast?",
+          "options": [
+            "Victory over neighboring countries",
+            "The colors of the new South African flag",
+            "The sorrow of the fallen freedom fighters",
+            "The wealth of South African mines"
+          ],
+          "answer": 1,
+          "explanation": "The jets left a smoke trail of the black, red, green, blue, and gold of the new South African flag."
+        },
+        {
+          "q": "According to Nelson Mandela, what is the definition of true courage?",
+          "options": [
+            "The total absence of fear",
+            "The physical endurance against pain",
+            "The triumph over fear",
+            "The refusal to surrender to authority"
+          ],
+          "answer": 2,
+          "explanation": "Mandela learned that courage was not the absence of fear, but the triumph over it."
+        },
+        {
+          "q": "What, according to Mandela, is a nation's greatest wealth?",
+          "options": [
+            "Its gold reserves",
+            "Its diamond and platinum mines",
+            "Its rich agricultural lands",
+            "Its people"
+          ],
+          "answer": 3,
+          "explanation": "Mandela states that South Africa's people are finer and truer than the purest diamonds."
+        },
+        {
+          "q": "What are the 'twin obligations' that Mandela mentions every man has in life?",
+          "options": [
+            "To himself and to his ancestors",
+            "To his family and to his people/country",
+            "To physical health and to spiritual wealth",
+            "To his profession and to the government"
+          ],
+          "answer": 1,
+          "explanation": "Mandela states every man has twin obligations: to his family (parents, wife, children) and to his community and country."
+        },
+        {
+          "q": "According to Mandela, what unintended effect did the decades of brutal oppression produce?",
+          "options": [
+            "A populace devoid of hope and ambition",
+            "Men of extraordinary courage, wisdom, and generosity",
+            "Total economic collapse across South Africa",
+            "Complete submission to racial superiority"
+          ],
+          "answer": 1,
+          "explanation": "The oppression unintentionally produced men like Tambo, Sisulu, and Biko—men of uncommon courage and wisdom."
+        },
+        {
+          "q": "Mandela observes that 'a man who takes away another man's freedom is...':",
+          "options": [
+            "a born leader",
+            "a protector of civilization",
+            "a prisoner of hatred",
+            "a master of society"
+          ],
+          "answer": 2,
+          "explanation": "Mandela explains that the oppressor is locked behind the bars of prejudice and narrow-mindedness, making him a prisoner of hatred."
+        },
+        {
+          "q": "Why was Mandela's childhood freedom considered an 'illusion'?",
+          "options": [
+            "He was physically confined to a farm",
+            "He was legally a slave from childhood",
+            "His fundamental freedoms were already curtailed due to his race",
+            "His parents restricted him from playing freely"
+          ],
+          "answer": 2,
+          "explanation": "As a boy he felt free, but as a young man he discovered that his freedom had already been taken from him."
+        },
+        {
+          "q": "Which transformation was triggered when Mandela developed a hunger for his people's freedom?",
+          "options": [
+            "A bold rebel transformed into a fearful recluse",
+            "A frightened young man transformed into a bold outlaw",
+            "A peaceful advocate turned into an angry warlord",
+            "An ambitious lawyer turned into a wealthy merchant"
+          ],
+          "answer": 1,
+          "explanation": "The hunger for freedom transformed a frightened young man into a bold one and drove a law-abiding attorney to become a criminal/outlaw."
+        },
+        {
+          "q": "What does Mandela say about the nature of love and hatred in the human heart?",
+          "options": [
+            "Hate comes naturally; love must be taught",
+            "Love comes more naturally to the human heart than hate",
+            "Both are equally innate from birth",
+            "Neither can be learned by a human being"
+          ],
+          "answer": 1,
+          "explanation": "Mandela states that love comes more naturally to the human heart than its opposite, hate."
+        },
+        {
+          "q": "In 'A Letter to God', what was the only thing the earth needed according to Lencho before the storm?",
+          "options": [
+            "A heavy snowfall",
+            "A downpour or at least a shower",
+            "A strong northern wind",
+            "Abundant sunlight"
+          ],
+          "answer": 1,
+          "explanation": "The earth needed a downpour or at least a shower to ensure a good harvest."
+        },
+        {
+          "q": "Mandela felt that both the oppressor and the oppressed are alike in that they are both:",
+          "options": [
+            "guilty of committing moral sins",
+            "robbed of their humanity",
+            "deserving of severe punishment",
+            "incapable of governing a country"
+          ],
+          "answer": 1,
+          "explanation": "Mandela concludes that the oppressed and the oppressor alike are robbed of their humanity."
         }
       ]
     }
