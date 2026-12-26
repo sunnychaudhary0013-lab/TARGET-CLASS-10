@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-25",
-  "display_date": "25 Dec 2026 (Friday)",
-  "subject": "Physics",
-  "chapter": "Ch 12: Magnetic Effects of Electric Current",
+  "date": "2026-12-26",
+  "display_date": "26 Dec 2026 (Saturday)",
+  "subject": "SST (Geography)",
+  "chapter": "Ch 4: Agriculture",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 12: Magnetic Effects of Electric Current — Core Concepts",
+      "topic": "Ch 4: Agriculture — Core Concepts",
       "questions": [
         {
-          "q": "Who was the first scientist to discover the magnetic effect of electric current?",
+          "q": "What is the 'slash and burn' agriculture commonly known as in the north-eastern states of India?",
           "options": [
-            "Michael Faraday",
-            "Hans Christian Oersted",
-            "James Clerk Maxwell",
-            "André-Marie Ampère"
+            "Bewar",
+            "Jhumming",
+            "Pamlou",
+            "Dahiya"
           ],
           "answer": 1,
-          "explanation": "Oersted discovered in 1820 that a compass needle deflects when placed near a current-carrying wire."
+          "explanation": "In the north-eastern states like Assam, Meghalaya, and Mizoram, shifting cultivation is known as Jhumming."
         },
         {
-          "q": "What is the direction of magnetic field lines outside a bar magnet?",
+          "q": "Which type of agriculture involves growing a single crop over a large area using capital-intensive inputs?",
           "options": [
-            "South pole to North pole",
-            "North pole to South pole",
-            "East pole to West pole",
-            "Radially outwards in all directions"
-          ],
-          "answer": 1,
-          "explanation": "Outside a magnet, magnetic field lines emerge from the North pole and merge at the South pole."
-        },
-        {
-          "q": "What is the direction of magnetic field lines inside a bar magnet?",
-          "options": [
-            "From North pole to South pole",
-            "From South pole to North pole",
-            "Circular around the center",
-            "No field lines exist inside"
-          ],
-          "answer": 1,
-          "explanation": "Inside the magnet, the field lines are directed from its South pole to its North pole, forming continuous closed loops."
-        },
-        {
-          "q": "Why can two magnetic field lines never intersect each other?",
-          "options": [
-            "They are always parallel",
-            "They repel each other",
-            "A compass cannot point in two directions at one point",
-            "Magnetic field lines are discontinuous"
+            "Primitive subsistence farming",
+            "Intensive subsistence farming",
+            "Plantation farming",
+            "Slash and burn agriculture"
           ],
           "answer": 2,
-          "explanation": "If they intersected, a compass placed at the intersection point would show two directions, which is impossible."
+          "explanation": "Plantation is a type of commercial farming where a single crop is grown on a large tract of land."
         },
         {
-          "q": "What does the relative closeness of magnetic field lines represent?",
+          "q": "In India, during which months are Rabi crops typically sown?",
           "options": [
-            "Direction of the magnetic field",
-            "Degree of strength of the magnetic field",
-            "Speed of magnetic flux",
-            "Nature of the pole"
-          ],
-          "answer": 1,
-          "explanation": "Closer field lines indicate a stronger magnetic field in that region."
-        },
-        {
-          "q": "According to the Right-Hand Thumb Rule, what does the stretched thumb indicate?",
-          "options": [
-            "Direction of magnetic field",
-            "Direction of magnetic force",
-            "Direction of electric current",
-            "Direction of motion"
-          ],
-          "answer": 2,
-          "explanation": "The thumb points in the direction of current, while the curled fingers show the direction of field lines."
-        },
-        {
-          "q": "How does the magnetic field around a straight current-carrying wire vary with distance (r)?",
-          "options": [
-            "Directly proportional to r",
-            "Inversely proportional to r",
-            "Inversely proportional to r squared",
-            "Independent of r"
-          ],
-          "answer": 1,
-          "explanation": "The magnetic field strength decreases inversely with an increase in distance from the conductor."
-        },
-        {
-          "q": "What is the nature of the magnetic field inside a long current-carrying solenoid?",
-          "options": [
-            "Zero at all points",
-            "Uniform at all points",
-            "Decreases towards the ends",
-            "Increases towards the center"
-          ],
-          "answer": 1,
-          "explanation": "The field lines inside a solenoid are parallel straight lines, indicating a uniform magnetic field."
-        },
-        {
-          "q": "Which material is placed inside a solenoid to create a strong electromagnet?",
-          "options": [
-            "Soft iron",
-            "Aluminium",
-            "Copper",
-            "Steel"
+            "October to December",
+            "April to June",
+            "July to September",
+            "January to March"
           ],
           "answer": 0,
-          "explanation": "A core of soft iron becomes magnetized easily and loses magnetism quickly when current is turned off."
+          "explanation": "Rabi crops are sown in winter from October to December and harvested in summer from April to June."
         },
         {
-          "q": "When is the magnetic force on a current-carrying conductor placed in a magnetic field maximum?",
+          "q": "Which of the following is a primary Rabi crop?",
           "options": [
-            "Conductor is parallel to field",
-            "Conductor is perpendicular to field",
-            "Conductor is at 45 degrees to field",
-            "Conductor is antiparallel to field"
-          ],
-          "answer": 1,
-          "explanation": "The magnetic force is maximum when the direction of current is perpendicular (at 90 degrees) to the magnetic field."
-        },
-        {
-          "q": "In Fleming's Left-Hand Rule, which finger represents the direction of the magnetic field?",
-          "options": [
-            "Thumb",
-            "Forefinger",
-            "Middle finger",
-            "Ring finger"
-          ],
-          "answer": 1,
-          "explanation": "The forefinger represents the magnetic field, while the middle finger points to the current."
-        },
-        {
-          "q": "In Fleming's Left-Hand Rule, what does the thumb point towards?",
-          "options": [
-            "Electric current",
-            "Magnetic field",
-            "Direction of motion or force",
-            "Induced voltage"
+            "Paddy",
+            "Cotton",
+            "Wheat",
+            "Jowar"
           ],
           "answer": 2,
-          "explanation": "The thumb indicates the direction of motion or the force acting on the conductor."
+          "explanation": "Wheat, barley, peas, gram, and mustard are important Rabi crops."
         },
         {
-          "q": "What is the core working principle of an electric motor?",
+          "q": "The short cropping season between Rabi and Kharif during summer months is called:",
           "options": [
-            "Heating effect of electric current",
-            "Electromagnetic induction",
-            "Magnetic force on a current-carrying conductor",
-            "Chemical effect of current"
+            "Aus",
+            "Aman",
+            "Zaid",
+            "Boro"
           ],
           "answer": 2,
-          "explanation": "An electric motor works on the principle that a current-carrying coil experiences a torque in a magnetic field."
+          "explanation": "Zaid is a short season between the Rabi and Kharif seasons during the summer months."
         },
         {
-          "q": "What is the role of a split-ring commutator in an electric motor?",
+          "q": "Which crop requires high temperature (above 25°C) and annual rainfall above 100 cm?",
           "options": [
-            "Increases the voltage",
-            "Reverses the direction of current in the coil",
-            "Prevents overheating",
-            "Maintains constant resistance"
+            "Wheat",
+            "Rice",
+            "Bajra",
+            "Barley"
           ],
           "answer": 1,
-          "explanation": "The split ring reverses the direction of current every half rotation, maintaining unidirectional rotation."
+          "explanation": "Rice requires high temperature, high humidity, and annual rainfall above 100 cm."
         },
         {
-          "q": "The phenomenon of electromagnetic induction was discovered by which scientist?",
+          "q": "Which crop is the second most important cereal crop in India and the main food crop in north and north-western regions?",
           "options": [
-            "Michael Faraday",
-            "James Watt",
-            "Thomas Edison",
-            "Heinrich Hertz"
+            "Maize",
+            "Wheat",
+            "Rice",
+            "Millets"
+          ],
+          "answer": 1,
+          "explanation": "Wheat is the second most important cereal crop and the main food crop in north and north-western India."
+        },
+        {
+          "q": "Which grain is the third most important food crop in India with respect to area and production?",
+          "options": [
+            "Jowar",
+            "Bajra",
+            "Ragi",
+            "Maize"
           ],
           "answer": 0,
-          "explanation": "Michael Faraday made the groundbreaking discovery of generating electricity using magnetic fields in 1831."
+          "explanation": "Jowar is the third most important food crop with respect to area and production in India."
         },
         {
-          "q": "Which rule is used to determine the direction of induced current in a conductor?",
+          "q": "Which coarse grain is extremely rich in iron, calcium, other micro-nutrients, and roughage?",
           "options": [
-            "Right-Hand Thumb Rule",
-            "Fleming's Left-Hand Rule",
-            "Fleming's Right-Hand Rule",
-            "Ampère's Swimming Rule"
+            "Maize",
+            "Jowar",
+            "Ragi",
+            "Bajra"
           ],
           "answer": 2,
-          "explanation": "Fleming's Right-Hand Rule determines the direction of induced current in a moving conductor in a magnetic field."
+          "explanation": "Ragi is very rich in iron, calcium, roughage, and other essential micro-nutrients."
         },
         {
-          "q": "What type of electric current reverses its direction periodically with time?",
+          "q": "Maize grows well in which type of soil?",
           "options": [
-            "Direct Current (DC)",
-            "Alternating Current (AC)",
-            "Induced DC",
-            "Transient Current"
+            "Black soil",
+            "Old alluvial soil",
+            "Laterite soil",
+            "Arid soil"
           ],
           "answer": 1,
-          "explanation": "Alternating current (AC) periodically reverses its direction at regular intervals of time."
+          "explanation": "Maize is a Kharif crop that grows particularly well in old alluvial soil."
         },
         {
-          "q": "What is the frequency of AC supply in domestic circuits in India?",
+          "q": "Which of the following pulses does NOT help in restoring soil fertility through nitrogen fixation?",
           "options": [
-            "60 Hz",
-            "50 Hz",
-            "100 Hz",
-            "220 Hz"
-          ],
-          "answer": 1,
-          "explanation": "In India, alternating current alternates direction 100 times per second, which corresponds to 50 Hz."
-        },
-        {
-          "q": "What is the potential difference between the live wire and the neutral wire in Indian households?",
-          "options": [
-            "110 V",
-            "440 V",
-            "220 V",
-            "12 V"
+            "Gram",
+            "Moong",
+            "Arhar (Tur)",
+            "Urad"
           ],
           "answer": 2,
-          "explanation": "Domestic electric power in India is supplied at a potential difference of 220 V between live and neutral wires."
+          "explanation": "Being a leguminous crop, almost all pulses except arhar help restore soil fertility by fixing atmospheric nitrogen."
         },
         {
-          "q": "As per standard convention, what is the color of the insulation covering the live wire?",
+          "q": "Which country is the largest producer as well as consumer of pulses in the world?",
           "options": [
-            "Green",
-            "Black",
-            "Red",
-            "White"
+            "Brazil",
+            "China",
+            "India",
+            "USA"
           ],
           "answer": 2,
-          "explanation": "Live wire traditionally has red (or brown) insulation, neutral has black (or light blue), and earth has green."
+          "explanation": "India is the largest producer as well as the largest consumer of pulses in the world."
         },
         {
-          "q": "What is the color of the insulation on the neutral wire in conventional domestic wiring?",
+          "q": "Sugarcane grows well in a hot and humid climate with a temperature range of:",
           "options": [
-            "Red",
-            "Black",
-            "Green",
-            "Yellow"
+            "10°C to 15°C",
+            "21°C to 27°C",
+            "30°C to 40°C",
+            "15°C to 20°C"
           ],
           "answer": 1,
-          "explanation": "Conventionally, the neutral wire has black insulation in Indian domestic circuits."
+          "explanation": "Sugarcane requires a hot and humid climate with a temperature of 21°C to 27°C and 75–100 cm rainfall."
         },
         {
-          "q": "What is the primary function of the earth wire in domestic appliances?",
+          "q": "Which is the main Kharif oilseed in India, accounting for about half of major oilseed production?",
           "options": [
-            "To provide a return path for current",
-            "To regulate line voltage",
-            "To protect users from electric shock due to leakage",
-            "To reduce power consumption"
+            "Mustard",
+            "Groundnut",
+            "Sesamum",
+            "Soyabean"
+          ],
+          "answer": 1,
+          "explanation": "Groundnut is a Kharif crop and accounts for about half of the major oilseeds produced in India."
+        },
+        {
+          "q": "Which variety of coffee, initially brought from Yemen, is widely produced in India?",
+          "options": [
+            "Robusta",
+            "Arabica",
+            "Liberica",
+            "Excelsa"
+          ],
+          "answer": 1,
+          "explanation": "The Arabica variety initially brought from Yemen was introduced in India and is in great demand globally."
+        },
+        {
+          "q": "Coffee cultivation in India was initially introduced on which hills?",
+          "options": [
+            "Garo Hills",
+            "Baba Budan Hills",
+            "Cardamom Hills",
+            "Rajmahal Hills"
+          ],
+          "answer": 1,
+          "explanation": "Coffee cultivation was initially introduced on the Baba Budan Hills in Karnataka."
+        },
+        {
+          "q": "Horticulture refers to the cultivation of:",
+          "options": [
+            "Food grains only",
+            "Fruits and vegetables",
+            "Fibre crops only",
+            "Oilseeds only"
+          ],
+          "answer": 1,
+          "explanation": "Horticulture is the science and art of cultivating fruits, vegetables, and ornamental plants."
+        },
+        {
+          "q": "Rubber is primarily an equatorial crop that requires a moist and humid climate with rainfall over:",
+          "options": [
+            "50 cm",
+            "100 cm",
+            "150 cm",
+            "200 cm"
+          ],
+          "answer": 3,
+          "explanation": "Rubber requires a moist and humid climate with annual rainfall of more than 200 cm."
+        },
+        {
+          "q": "How many frost-free days are required for the ideal growth of cotton?",
+          "options": [
+            "100 days",
+            "150 days",
+            "210 days",
+            "300 days"
           ],
           "answer": 2,
-          "explanation": "The earth wire safely diverts any leakage current from metallic bodies into the ground, preventing electric shock."
+          "explanation": "Cotton requires high temperature, light rainfall, 210 frost-free days, and bright sunshine."
         },
         {
-          "q": "What happens in a domestic circuit during a short circuit?",
+          "q": "Which fibre crop is known as the 'golden fibre' of India?",
           "options": [
-            "Current decreases to zero",
-            "Current increases abruptly",
-            "Potential difference becomes infinite",
-            "Resistance increases significantly"
-          ],
-          "answer": 1,
-          "explanation": "When live and neutral wires come in direct contact, circuit resistance drops near zero and current surges abruptly."
-        },
-        {
-          "q": "An electric fuse is a safety device based on which scientific principle?",
-          "options": [
-            "Chemical effect of current",
-            "Heating effect of electric current",
-            "Magnetic induction",
-            "Electrostatic attraction"
-          ],
-          "answer": 1,
-          "explanation": "A fuse wire heats up and melts due to Joule heating when current exceeds a safe value, breaking the circuit."
-        },
-        {
-          "q": "What is the SI unit of magnetic field strength?",
-          "options": [
-            "Weber",
-            "Henry",
-            "Tesla",
-            "Oersted"
+            "Cotton",
+            "Silk",
+            "Jute",
+            "Hemp"
           ],
           "answer": 2,
-          "explanation": "The SI unit of magnetic field strength is the tesla (T), named after Nikola Tesla."
+          "explanation": "Jute is known as the golden fibre because of its yellowish-brown shiny color and high commercial value."
+        },
+        {
+          "q": "The rearing of silkworms for the production of silk fibre is known as:",
+          "options": [
+            "Pisciculture",
+            "Sericulture",
+            "Apiculture",
+            "Floriculture"
+          ],
+          "answer": 1,
+          "explanation": "Rearing of silkworms for obtaining commercial silk fibre is termed sericulture."
+        },
+        {
+          "q": "Who initiated the Bhoodan-Gramdan movement in India?",
+          "options": [
+            "Mahatma Gandhi",
+            "Vinoba Bhave",
+            "Jawaharlal Nehru",
+            "Sardar Patel"
+          ],
+          "answer": 1,
+          "explanation": "Vinoba Bhave initiated the Bhoodan-Gramdan movement, which started at Pochampalli in Andhra Pradesh."
+        },
+        {
+          "q": "The Bhoodan-Gramdan movement initiated by Vinoba Bhave is also known as:",
+          "options": [
+            "Green Revolution",
+            "White Revolution",
+            "Blood-less Revolution",
+            "Operation Flood"
+          ],
+          "answer": 2,
+          "explanation": "The Bhoodan-Gramdan movement is famously known as the 'Blood-less Revolution'."
+        },
+        {
+          "q": "What does KCC stand for in the context of institutional credit reforms for farmers?",
+          "options": [
+            "Krishi Call Centre",
+            "Kisan Credit Card",
+            "Kisan Cooperative Council",
+            "Krishi Credit Committee"
+          ],
+          "answer": 1,
+          "explanation": "KCC stands for Kisan Credit Card, introduced by the Government of India for the benefit of farmers."
+        },
+        {
+          "q": "The announcement of MSP by the government aims to protect farmers from exploitation. What does MSP stand for?",
+          "options": [
+            "Maximum Support Price",
+            "Minimum Support Price",
+            "Market Standard Price",
+            "Mean Sale Price"
+          ],
+          "answer": 1,
+          "explanation": "MSP stands for Minimum Support Price, announced by the government to safeguard farmers against exploitation by middlemen."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 12: Magnetic Effects of Electric Current — Board Level",
+      "topic": "Ch 4: Agriculture — Board Level",
       "questions": [
         {
-          "q": "An electric oven rated 2 kW is operated in a domestic circuit (220 V) with a current rating of 5 A. What will happen?",
+          "q": "In which of the following states is rice cultivated as a commercial crop, while in Odisha it is primarily a subsistence crop?",
           "options": [
-            "It operates normally without any issue",
-            "The fuse will melt and break the circuit",
-            "The oven produces half of its rated heat",
-            "The neutral wire melts due to overvoltage"
+            "Bihar and West Bengal",
+            "Punjab and Haryana",
+            "Assam and Kerala",
+            "Tamil Nadu and Andhra Pradesh"
           ],
           "answer": 1,
-          "explanation": "Current drawn is I = P/V = 2000 W / 220 V ≈ 9.09 A, which exceeds the 5 A fuse rating, causing it to blow."
+          "explanation": "According to the NCERT textbook, rice is a commercial crop in Haryana and Punjab, but in Odisha, it is a subsistence crop."
         },
         {
-          "q": "A positively charged alpha particle projected towards the west is deflected towards the north by a magnetic field. The direction of the magnetic field is:",
+          "q": "In Assam, West Bengal, and Odisha, three crops of paddy are grown in a year. What are these three crops called?",
           "options": [
-            "Towards south",
-            "Towards east",
-            "Downward",
-            "Upward"
-          ],
-          "answer": 3,
-          "explanation": "Using Fleming's left-hand rule: current is towards west, force is towards north, so the field points vertically upward."
-        },
-        {
-          "q": "Why can two magnetic field lines never intersect each other?",
-          "options": [
-            "Magnetic fields are always circular in nature",
-            "At the intersection point, a compass needle would point in two different directions",
-            "Field lines are electrostatic potentials",
-            "The net magnetic field at any point is always zero"
-          ],
-          "answer": 1,
-          "explanation": "If they intersected, it would mean two different directions of the magnetic field at one point, which is impossible."
-        },
-        {
-          "q": "The magnetic field inside a long straight solenoid carrying an electric current:",
-          "options": [
-            "Is zero at the center",
-            "Decreases as we move towards its ends",
-            "Increases as we move towards its ends",
-            "Is the same at all points"
-          ],
-          "answer": 3,
-          "explanation": "The magnetic field lines inside a solenoid are parallel and equally spaced, indicating a uniform field."
-        },
-        {
-          "q": "A horizontal power line carries a current from east to west. What is the direction of the magnetic field at a point directly below it?",
-          "options": [
-            "North to South",
-            "South to North",
-            "East to West",
-            "West to East"
+            "Aus, Aman, and Boro",
+            "Rabi, Kharif, and Zaid",
+            "Kuruwa, Valre, and Dahiya",
+            "Jowar, Bajra, and Ragi"
           ],
           "answer": 0,
-          "explanation": "Applying the Right-Hand Thumb Rule with thumb pointing west, the fingers curl towards the south below the wire."
+          "explanation": "In states like Assam, West Bengal, and Odisha, three crops of paddy grown in an agricultural year are known as Aus, Aman, and Boro."
         },
         {
-          "q": "A straight wire carries current along the direction of a uniform magnetic field. The magnetic force acting on the wire is:",
+          "q": "Identify the crop that requires a cool growing season, bright sunshine at the time of ripening, and 50 to 75 cm of annual rainfall evenly distributed over the growing season.",
           "options": [
-            "Maximum",
-            "Zero",
-            "Perpendicular to the current",
-            "Opposite to the field"
+            "Rice",
+            "Wheat",
+            "Maize",
+            "Jute"
           ],
           "answer": 1,
-          "explanation": "The magnetic force on a current-carrying conductor is zero when it lies parallel (angle 0°) to the magnetic field."
+          "explanation": "Wheat requires a cool growing season, bright sunshine during ripening, and 50 to 75 cm of annual rainfall."
         },
         {
-          "q": "A neutron enters perpendicularly into a uniform magnetic field pointing into the page. The path of the neutron will be:",
+          "q": "Which of the following pulses does NOT help in restoring soil fertility by fixing atmospheric nitrogen?",
           "options": [
-            "Deflected upwards",
-            "Deflected downwards",
-            "An undeflected straight line",
-            "A circular loop"
+            "Gram",
+            "Moong",
+            "Arhar (Tur)",
+            "Urad"
           ],
           "answer": 2,
-          "explanation": "Neutrons are electrically neutral, so they experience zero magnetic force (F = qvB = 0) and continue undeflected."
+          "explanation": "Being leguminous, almost all pulses except arhar help in restoring soil fertility by fixing nitrogen from the air."
         },
         {
-          "q": "At the time of a short circuit, the electric current in the circuit:",
+          "q": "A farmer wants to cultivate an oilseed crop that can be grown as a Kharif crop in North India but as a Rabi crop in South India. Which crop should he choose?",
           "options": [
-            "Reduces substantially",
-            "Does not change",
-            "Increases heavily",
-            "Varies continuously"
+            "Castor seed",
+            "Sesamum",
+            "Groundnut",
+            "Mustard"
+          ],
+          "answer": 1,
+          "explanation": "Sesamum is grown as a Kharif crop in North India and as a Rabi crop in South India."
+        },
+        {
+          "q": "Which oilseed crop is unique because it is cultivated as BOTH a Rabi and a Kharif crop in India?",
+          "options": [
+            "Linseed",
+            "Groundnut",
+            "Castor seed",
+            "Mustard"
           ],
           "answer": 2,
-          "explanation": "When live and neutral wires touch directly, the resistance drops nearly to zero, causing the current to increase sharply."
+          "explanation": "According to NCERT, castor seed is grown both as a rabi and a kharif crop."
         },
         {
-          "q": "If the current flowing through a fixed circular wire loop is reversed, the magnetic field at its center will:",
+          "q": "Maize is primarily a Kharif crop, but in which of the following Indian states is it grown during the Rabi season as well?",
           "options": [
-            "Remain unchanged",
-            "Become zero",
-            "Double in magnitude",
-            "Reverse its direction"
+            "Bihar",
+            "Rajasthan",
+            "Punjab",
+            "Gujarat"
+          ],
+          "answer": 0,
+          "explanation": "In some states like Bihar, maize is grown in the rabi season as well."
+        },
+        {
+          "q": "Ragi is very rich in which of the following essential nutrients?",
+          "options": [
+            "Vitamin C and Iodine",
+            "Iron, Calcium, and Roughage",
+            "Fats and Carbohydrates",
+            "Proteins and Sodium"
+          ],
+          "answer": 1,
+          "explanation": "Ragi is very rich in iron, calcium, other micro-nutrients, and roughage."
+        },
+        {
+          "q": "The 'Arabica' variety of coffee initially brought to India was sourced from which country?",
+          "options": [
+            "Brazil",
+            "Ethiopia",
+            "Yemen",
+            "Colombia"
+          ],
+          "answer": 2,
+          "explanation": "The Arabica variety of coffee initially brought from Yemen is produced in India."
+        },
+        {
+          "q": "In which hill range of India was coffee cultivation initially introduced?",
+          "options": [
+            "Garo Hills",
+            "Baba Budan Hills",
+            "Cardamom Hills",
+            "Rajmahal Hills"
+          ],
+          "answer": 1,
+          "explanation": "Coffee cultivation was initially introduced on the Baba Budan Hills in Karnataka."
+        },
+        {
+          "q": "A crop requires high temperature, light rainfall or irrigation, 210 frost-free days, and bright sunshine for its growth. Identify the crop.",
+          "options": [
+            "Cotton",
+            "Jute",
+            "Tea",
+            "Sugarcane"
+          ],
+          "answer": 0,
+          "explanation": "Cotton requires high temperature, light rainfall, 210 frost-free days, and bright sunshine, taking 6 to 8 months to mature."
+        },
+        {
+          "q": "Why is tea processed within the tea garden itself?",
+          "options": [
+            "To avoid high transportation taxes",
+            "To restore its freshness",
+            "To prevent leaves from catching pests",
+            "To dry leaves under natural sunlight"
+          ],
+          "answer": 1,
+          "explanation": "Tea is processed within the tea garden to restore its freshness."
+        },
+        {
+          "q": "Rubber is an equatorial crop, but under special conditions, it is also grown in tropical and sub-tropical areas. What is its minimum rainfall requirement?",
+          "options": [
+            "50 cm",
+            "75 cm",
+            "100 cm",
+            "More than 200 cm"
           ],
           "answer": 3,
-          "explanation": "Reversing the direction of current reverses the magnetic polarity and field direction according to the Right-Hand Thumb Rule."
+          "explanation": "Rubber requires a moist and humid climate with rainfall of more than 200 cm and temperature above 25°C."
         },
         {
-          "q": "The purpose of connecting the metallic body of an electric appliance to the earth wire is to:",
+          "q": "Match the primitive subsistence farming name 'Kumari' with its correct corresponding region in India:",
           "options": [
-            "Reduce the consumption of electricity",
-            "Provide a low-resistance path for leakage current to prevent electric shocks",
-            "Prevent voltage fluctuations in the house",
-            "Increase the operational speed of the appliance"
+            "Himalayan belt",
+            "Western Ghats",
+            "Jharkhand",
+            "Bastar district of Chhattisgarh"
           ],
           "answer": 1,
-          "explanation": "Earthing ensures any leakage current directly passes safely into the earth, preventing severe electric shocks."
+          "explanation": "In the Western Ghats, 'slash and burn' agriculture is locally known as 'Kumari'."
         },
         {
-          "q": "In a domestic AC supply with a frequency of 50 Hz, how often does the current change its direction?",
+          "q": "What is the local name of 'slash and burn' agriculture in the state of Jharkhand?",
           "options": [
-            "Every 1/50 s",
-            "Every 1/100 s",
-            "Every 1/200 s",
-            "Every 2 s"
+            "Dahiya",
+            "Kuruwa",
+            "Valre",
+            "Penda"
           ],
           "answer": 1,
-          "explanation": "For 50 Hz AC, one full cycle takes 1/50 s, meaning the current reverses direction twice per cycle, or every 1/100 s."
+          "explanation": "In Jharkhand, slash and burn agriculture is called 'Kuruwa'."
         },
         {
-          "q": "A circular loop of radius R carries a current I producing a field B at its center. If the wire is recoiled into 2 turns of radius R/2 with the same current, the new field at the center is:",
+          "q": "In Mexico and Central America, 'slash and burn' agriculture is known as:",
           "options": [
-            "B",
-            "2B",
-            "4B",
-            "8B"
+            "Milpa",
+            "Roca",
+            "Ladang",
+            "Ray"
+          ],
+          "answer": 0,
+          "explanation": "'Slash and burn' agriculture is known as 'Milpa' in Mexico and Central America."
+        },
+        {
+          "q": "Which of the following describes the 'Bhoodan-Gramdan' movement initiated by Vinoba Bhave?",
+          "options": [
+            "Green Revolution",
+            "Operation Flood",
+            "Blood-less Revolution",
+            "White Revolution"
           ],
           "answer": 2,
-          "explanation": "Magnetic field B is proportional to N/R; doubling the turns (2N) and halving the radius (R/2) increases the field by a factor of 4."
+          "explanation": "The Bhoodan-Gramdan movement initiated by Vinoba Bhave is also known as the Blood-less Revolution."
         },
         {
-          "q": "An electron enters a magnetic field directed perpendicular to its velocity from right to left. The direction of electric current associated with the electron is:",
+          "q": "At which place did Vinoba Bhave deliver the lecture where Shri Ram Chandra Reddy offered 80 acres of land to landless villagers?",
           "options": [
-            "In the direction of motion of the electron",
-            "Opposite to the direction of motion of the electron",
-            "Along the magnetic field",
-            "Opposite to the magnetic field"
+            "Wardha",
+            "Pochampalli",
+            "Champaran",
+            "Sabarmati"
           ],
           "answer": 1,
-          "explanation": "By convention, electric current is in the direction opposite to the motion of negatively charged electrons."
+          "explanation": "Vinoba Bhave was delivering a lecture at Pochampalli in Andhra Pradesh (now Telangana) when Shri Ram Chandra Reddy offered 80 acres of land."
         },
         {
-          "q": "What happens to the deflection of a compass needle placed near a straight conductor if the compass is moved away from the wire?",
+          "q": "Which major fibre crop is losing its market demand to synthetic fibres and packing materials like nylon because of its high production cost?",
           "options": [
-            "Deflection increases",
-            "Deflection decreases",
-            "Deflection remains unchanged",
-            "Deflection reverses direction"
+            "Cotton",
+            "Hemp",
+            "Silk",
+            "Jute"
+          ],
+          "answer": 3,
+          "explanation": "Jute is losing its market to synthetic fibres and packing materials, particularly nylon, due to its high cost."
+        },
+        {
+          "q": "Sugarcane grows well in a hot and humid climate with a temperature range of:",
+          "options": [
+            "15°C to 20°C",
+            "21°C to 27°C",
+            "30°C to 35°C",
+            "10°C to 15°C"
           ],
           "answer": 1,
-          "explanation": "Magnetic field strength is inversely proportional to the distance from the straight current-carrying wire."
+          "explanation": "Sugarcane is a tropical as well as subtropical crop that grows well in temperatures between 21°C and 27°C."
         },
         {
-          "q": "Which of the following factors does NOT affect the magnitude of induced current in a coil moving near a magnet?",
+          "q": "Which Indian state was the largest producer of groundnut in 2019–20 according to the textbook?",
           "options": [
-            "Speed of motion of the magnet",
-            "Number of turns in the coil",
-            "Color of the insulation on the coil wire",
-            "Strength of the magnet"
+            "Gujarat",
+            "Rajasthan",
+            "Tamil Nadu",
+            "Maharashtra"
+          ],
+          "answer": 0,
+          "explanation": "Gujarat was the largest producer of groundnut, followed by Rajasthan and Tamil Nadu in 2019–20."
+        },
+        {
+          "q": "Identify the institutional reform introduced by the Government of India for the benefit of farmers:",
+          "options": [
+            "HYV seeds supply",
+            "Kisan Credit Card (KCC)",
+            "Drip irrigation subsidy",
+            "Tubewell installation schemes"
+          ],
+          "answer": 1,
+          "explanation": "Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS) are institutional schemes introduced by the Government of India."
+        },
+        {
+          "q": "A short cropping season during the summer months between the Rabi and Kharif seasons is known as:",
+          "options": [
+            "Aus",
+            "Aman",
+            "Zaid",
+            "Boro"
           ],
           "answer": 2,
-          "explanation": "Insulation color is purely passive and has no physical influence on electromagnetic induction."
+          "explanation": "In between the rabi and the kharif seasons, there is a short season during the summer months known as the Zaid season."
         },
         {
-          "q": "A commercial electric motor uses an electromagnet instead of a permanent magnet primarily to:",
+          "q": "Which pair of fruits is correctly matched with the Indian states where they are primarily produced in large quantities?",
           "options": [
-            "Make the motor cheaper",
-            "Produce a much stronger magnetic field",
-            "Prevent AC current from reversing",
-            "Avoid the use of carbon brushes"
+            "Oranges – Nagpur and Cherrapunjee",
+            "Pineapples – Jammu & Kashmir and Himachal Pradesh",
+            "Apples – Kerala and Mizoram",
+            "Bananas – Meghalaya and Punjab"
+          ],
+          "answer": 0,
+          "explanation": "Oranges are famous from Nagpur and Cherrapunjee (Meghalaya)."
+        },
+        {
+          "q": "India is believed to be the original home of which of the following fibre crops?",
+          "options": [
+            "Jute",
+            "Cotton",
+            "Hemp",
+            "Flax"
           ],
           "answer": 1,
-          "explanation": "Electromagnets provide much stronger and adjustable magnetic fields compared to permanent magnets."
-        },
-        {
-          "q": "If the number of turns in a solenoid is doubled while the current is halved, the magnetic field inside the solenoid will:",
-          "options": [
-            "Double",
-            "Halve",
-            "Remain unchanged",
-            "Become four times greater"
-          ],
-          "answer": 2,
-          "explanation": "The magnetic field is directly proportional to both the number of turns and the current (B ∝ N × I); (2) × (1/2) = 1."
-        },
-        {
-          "q": "According to the Right-Hand Thumb Rule, if the thumb points in the direction of current, the curled fingers represent the:",
-          "options": [
-            "Direction of electric field lines",
-            "Direction of magnetic field lines",
-            "Direction of force on the conductor",
-            "Direction of induced current"
-          ],
-          "answer": 1,
-          "explanation": "The curled fingers indicate the direction of concentric magnetic field lines encircling the conductor."
-        },
-        {
-          "q": "A copper ring is held horizontally and a bar magnet is dropped through the ring with its North pole facing downwards. The induced polarity on the upper face of the ring as the magnet approaches is:",
-          "options": [
-            "South pole",
-            "North pole",
-            "No polarity is induced",
-            "Alternates between North and South"
-          ],
-          "answer": 1,
-          "explanation": "By Lenz's law, the induced current opposes the approach of the North pole by forming a North pole on the upper face."
-        },
-        {
-          "q": "An appliance draws a current of 15 A from a 220 V line. Which fuse rating is most appropriate for its safety circuit?",
-          "options": [
-            "10 A",
-            "15 A",
-            "16 A",
-            "30 A"
-          ],
-          "answer": 2,
-          "explanation": "A fuse rating should be slightly higher than the operating current; a 16 A fuse allows 15 A to pass while protecting against overcurrent."
-        },
-        {
-          "q": "Inside a bar magnet, the magnetic field lines travel from:",
-          "options": [
-            "North pole to South pole",
-            "South pole to North pole",
-            "Center to both poles equally",
-            "Poles to the center"
-          ],
-          "answer": 1,
-          "explanation": "Magnetic field lines form continuous closed loops, pointing from South to North inside the magnet."
-        },
-        {
-          "q": "In Fleming's Left-Hand Rule, the forefinger, center finger, and thumb represent respectively:",
-          "options": [
-            "Force, Magnetic Field, Current",
-            "Magnetic Field, Current, Motion/Force",
-            "Current, Magnetic Field, Motion/Force",
-            "Magnetic Field, Motion/Force, Current"
-          ],
-          "answer": 1,
-          "explanation": "Forefinger represents Magnetic Field, Middle finger represents Current, and Thumb represents Direction of Force/Motion."
-        },
-        {
-          "q": "Which material is best suited for making the core of a strong temporary electromagnet?",
-          "options": [
-            "Alnico",
-            "Soft iron",
-            "Steel",
-            "Copper"
-          ],
-          "answer": 1,
-          "explanation": "Soft iron is easily magnetized and demagnetizes quickly when current is switched off."
-        },
-        {
-          "q": "Two parallel conductors carrying current in the same direction will:",
-          "options": [
-            "Repel each other",
-            "Attract each other",
-            "Rotate clockwise",
-            "Exert zero force on each other"
-          ],
-          "answer": 1,
-          "explanation": "Parallel currents in the same direction produce magnetic fields that result in an attractive force between the wires."
-        },
-        {
-          "q": "The magnitude of the magnetic force experienced by a current-carrying conductor in an external magnetic field is maximum when the angle between conductor and field is:",
-          "options": [
-            "0°",
-            "45°",
-            "90°",
-            "180°"
-          ],
-          "answer": 2,
-          "explanation": "The force is given by F = I L B sin(θ), which attains its maximum value when sin(θ) = 1, i.e., at θ = 90°."
+          "explanation": "India is believed to be the original home of the cotton plant."
         }
       ]
     }
