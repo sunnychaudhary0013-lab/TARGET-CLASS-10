@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-26",
-  "display_date": "26 Dec 2026 (Saturday)",
-  "subject": "SST (Geography)",
-  "chapter": "Ch 4: Agriculture",
+  "date": "2026-12-27",
+  "display_date": "27 Dec 2026 (Sunday)",
+  "subject": "Chemistry",
+  "chapter": "Ch 4: Carbon and its Compounds",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 4: Agriculture — Core Concepts",
+      "topic": "Ch 4: Carbon and its Compounds — Core Concepts",
       "questions": [
         {
-          "q": "What is the 'slash and burn' agriculture commonly known as in the north-eastern states of India?",
+          "q": "What is the atomic number and number of valence electrons of carbon?",
           "options": [
-            "Bewar",
-            "Jhumming",
-            "Pamlou",
-            "Dahiya"
-          ],
-          "answer": 1,
-          "explanation": "In the north-eastern states like Assam, Meghalaya, and Mizoram, shifting cultivation is known as Jhumming."
-        },
-        {
-          "q": "Which type of agriculture involves growing a single crop over a large area using capital-intensive inputs?",
-          "options": [
-            "Primitive subsistence farming",
-            "Intensive subsistence farming",
-            "Plantation farming",
-            "Slash and burn agriculture"
-          ],
-          "answer": 2,
-          "explanation": "Plantation is a type of commercial farming where a single crop is grown on a large tract of land."
-        },
-        {
-          "q": "In India, during which months are Rabi crops typically sown?",
-          "options": [
-            "October to December",
-            "April to June",
-            "July to September",
-            "January to March"
+            "6 and 4",
+            "4 and 6",
+            "12 and 4",
+            "6 and 2"
           ],
           "answer": 0,
-          "explanation": "Rabi crops are sown in winter from October to December and harvested in summer from April to June."
+          "explanation": "Carbon has an atomic number of 6 with an electronic configuration of 2, 4, giving it 4 valence electrons."
         },
         {
-          "q": "Which of the following is a primary Rabi crop?",
+          "q": "Carbon forms covalent bonds by sharing electrons because forming a C4+ cation is difficult due to:",
           "options": [
-            "Paddy",
-            "Cotton",
-            "Wheat",
-            "Jowar"
+            "Excess nuclear repulsion",
+            "Requirement of a very large amount of energy",
+            "Small atomic size releasing high energy",
+            "Inability to hold 10 electrons"
+          ],
+          "answer": 1,
+          "explanation": "Removing four electrons to form a C4+ cation requires a huge amount of energy which is not energetically favorable."
+        },
+        {
+          "q": "The unique property of carbon to form bonds with other atoms of carbon giving rise to large molecules is called:",
+          "options": [
+            "Allotropy",
+            "Isomerism",
+            "Catenation",
+            "Electronegativity"
           ],
           "answer": 2,
-          "explanation": "Wheat, barley, peas, gram, and mustard are important Rabi crops."
+          "explanation": "Catenation is the unique ability of carbon atoms to form covalent bonds with other carbon atoms to make long chains."
         },
         {
-          "q": "The short cropping season between Rabi and Kharif during summer months is called:",
+          "q": "What is the general formula for saturated hydrocarbons (alkanes)?",
           "options": [
-            "Aus",
-            "Aman",
-            "Zaid",
-            "Boro"
+            "CnH2n",
+            "CnH2n-2",
+            "CnH2n+2",
+            "CnH2n+1"
           ],
           "answer": 2,
-          "explanation": "Zaid is a short season between the Rabi and Kharif seasons during the summer months."
+          "explanation": "Alkanes are saturated open-chain hydrocarbons having the general formula CnH2n+2."
         },
         {
-          "q": "Which crop requires high temperature (above 25°C) and annual rainfall above 100 cm?",
+          "q": "Hydrocarbons containing at least one double or triple bond between carbon atoms are called:",
           "options": [
-            "Wheat",
-            "Rice",
-            "Bajra",
-            "Barley"
+            "Saturated hydrocarbons",
+            "Unsaturated hydrocarbons",
+            "Paraffins",
+            "Alkanes"
           ],
           "answer": 1,
-          "explanation": "Rice requires high temperature, high humidity, and annual rainfall above 100 cm."
+          "explanation": "Compounds of carbon containing double or triple bonds are called unsaturated carbon compounds."
         },
         {
-          "q": "Which crop is the second most important cereal crop in India and the main food crop in north and north-western regions?",
+          "q": "What is the general formula for alkenes containing a single double bond?",
           "options": [
-            "Maize",
-            "Wheat",
-            "Rice",
-            "Millets"
+            "CnH2n+2",
+            "CnH2n",
+            "CnH2n-2",
+            "CnHn"
           ],
           "answer": 1,
-          "explanation": "Wheat is the second most important cereal crop and the main food crop in north and north-western India."
+          "explanation": "Alkenes are unsaturated hydrocarbons containing a carbon-carbon double bond with the formula CnH2n."
         },
         {
-          "q": "Which grain is the third most important food crop in India with respect to area and production?",
+          "q": "Two successive members of a homologous series differ in their molecular formula by:",
           "options": [
-            "Jowar",
-            "Bajra",
-            "Ragi",
-            "Maize"
+            "-CH- unit",
+            "-CH2- unit",
+            "-CH3- unit",
+            "-C2H2- unit"
           ],
-          "answer": 0,
-          "explanation": "Jowar is the third most important food crop with respect to area and production in India."
+          "answer": 1,
+          "explanation": "Consecutive members of a homologous series differ by a -CH2- unit."
         },
         {
-          "q": "Which coarse grain is extremely rich in iron, calcium, other micro-nutrients, and roughage?",
+          "q": "The difference in molecular mass between any two successive members of a homologous series is:",
           "options": [
-            "Maize",
-            "Jowar",
-            "Ragi",
-            "Bajra"
+            "12 u",
+            "14 u",
+            "16 u",
+            "2 u"
+          ],
+          "answer": 1,
+          "explanation": "A -CH2- unit corresponds to a mass difference of 12 + 2 = 14 u."
+        },
+        {
+          "q": "A molecule of ethane (C2H6) contains how many covalent bonds?",
+          "options": [
+            "6 covalent bonds",
+            "7 covalent bonds",
+            "8 covalent bonds",
+            "9 covalent bonds"
+          ],
+          "answer": 1,
+          "explanation": "Ethane has one C-C single bond and six C-H single bonds, making a total of 7 covalent bonds."
+        },
+        {
+          "q": "What is the molecular formula of benzene?",
+          "options": [
+            "C6H12",
+            "C6H14",
+            "C6H6",
+            "C6H8"
           ],
           "answer": 2,
-          "explanation": "Ragi is very rich in iron, calcium, roughage, and other essential micro-nutrients."
+          "explanation": "Benzene is a cyclic unsaturated hydrocarbon with the chemical formula C6H6."
         },
         {
-          "q": "Maize grows well in which type of soil?",
+          "q": "Which of the following represents the aldehyde functional group?",
           "options": [
-            "Black soil",
-            "Old alluvial soil",
-            "Laterite soil",
-            "Arid soil"
-          ],
-          "answer": 1,
-          "explanation": "Maize is a Kharif crop that grows particularly well in old alluvial soil."
-        },
-        {
-          "q": "Which of the following pulses does NOT help in restoring soil fertility through nitrogen fixation?",
-          "options": [
-            "Gram",
-            "Moong",
-            "Arhar (Tur)",
-            "Urad"
+            "-OH",
+            "-COOH",
+            "-CHO",
+            ">C=O"
           ],
           "answer": 2,
-          "explanation": "Being a leguminous crop, almost all pulses except arhar help restore soil fertility by fixing atmospheric nitrogen."
+          "explanation": "The aldehyde group is represented as -CHO."
         },
         {
-          "q": "Which country is the largest producer as well as consumer of pulses in the world?",
+          "q": "Which functional group is present in butanone?",
           "options": [
-            "Brazil",
-            "China",
-            "India",
-            "USA"
+            "Carboxylic acid",
+            "Aldehyde",
+            "Ketone",
+            "Alcohol"
           ],
           "answer": 2,
-          "explanation": "India is the largest producer as well as the largest consumer of pulses in the world."
+          "explanation": "The suffix '-one' denotes the presence of a ketone functional group (-CO-)."
         },
         {
-          "q": "Sugarcane grows well in a hot and humid climate with a temperature range of:",
+          "q": "Structural isomers are molecules that have the same:",
           "options": [
-            "10°C to 15°C",
-            "21°C to 27°C",
-            "30°C to 40°C",
-            "15°C to 20°C"
-          ],
-          "answer": 1,
-          "explanation": "Sugarcane requires a hot and humid climate with a temperature of 21°C to 27°C and 75–100 cm rainfall."
-        },
-        {
-          "q": "Which is the main Kharif oilseed in India, accounting for about half of major oilseed production?",
-          "options": [
-            "Mustard",
-            "Groundnut",
-            "Sesamum",
-            "Soyabean"
-          ],
-          "answer": 1,
-          "explanation": "Groundnut is a Kharif crop and accounts for about half of the major oilseeds produced in India."
-        },
-        {
-          "q": "Which variety of coffee, initially brought from Yemen, is widely produced in India?",
-          "options": [
-            "Robusta",
-            "Arabica",
-            "Liberica",
-            "Excelsa"
-          ],
-          "answer": 1,
-          "explanation": "The Arabica variety initially brought from Yemen was introduced in India and is in great demand globally."
-        },
-        {
-          "q": "Coffee cultivation in India was initially introduced on which hills?",
-          "options": [
-            "Garo Hills",
-            "Baba Budan Hills",
-            "Cardamom Hills",
-            "Rajmahal Hills"
-          ],
-          "answer": 1,
-          "explanation": "Coffee cultivation was initially introduced on the Baba Budan Hills in Karnataka."
-        },
-        {
-          "q": "Horticulture refers to the cultivation of:",
-          "options": [
-            "Food grains only",
-            "Fruits and vegetables",
-            "Fibre crops only",
-            "Oilseeds only"
-          ],
-          "answer": 1,
-          "explanation": "Horticulture is the science and art of cultivating fruits, vegetables, and ornamental plants."
-        },
-        {
-          "q": "Rubber is primarily an equatorial crop that requires a moist and humid climate with rainfall over:",
-          "options": [
-            "50 cm",
-            "100 cm",
-            "150 cm",
-            "200 cm"
-          ],
-          "answer": 3,
-          "explanation": "Rubber requires a moist and humid climate with annual rainfall of more than 200 cm."
-        },
-        {
-          "q": "How many frost-free days are required for the ideal growth of cotton?",
-          "options": [
-            "100 days",
-            "150 days",
-            "210 days",
-            "300 days"
+            "Physical properties",
+            "Structural formulas",
+            "Molecular formula but different structures",
+            "Functional groups but different formula"
           ],
           "answer": 2,
-          "explanation": "Cotton requires high temperature, light rainfall, 210 frost-free days, and bright sunshine."
+          "explanation": "Compounds with identical molecular formula but different structural arrangements are called structural isomers."
         },
         {
-          "q": "Which fibre crop is known as the 'golden fibre' of India?",
+          "q": "What type of flame is generally produced when saturated hydrocarbons burn in sufficient air?",
           "options": [
-            "Cotton",
-            "Silk",
-            "Jute",
-            "Hemp"
-          ],
-          "answer": 2,
-          "explanation": "Jute is known as the golden fibre because of its yellowish-brown shiny color and high commercial value."
-        },
-        {
-          "q": "The rearing of silkworms for the production of silk fibre is known as:",
-          "options": [
-            "Pisciculture",
-            "Sericulture",
-            "Apiculture",
-            "Floriculture"
+            "Yellow sooty flame",
+            "Clean blue flame",
+            "Smoky red flame",
+            "Green flame"
           ],
           "answer": 1,
-          "explanation": "Rearing of silkworms for obtaining commercial silk fibre is termed sericulture."
+          "explanation": "Saturated hydrocarbons generally give a clean blue flame due to complete combustion in sufficient oxygen."
         },
         {
-          "q": "Who initiated the Bhoodan-Gramdan movement in India?",
+          "q": "Which reagent is used as an oxidising agent to convert ethanol into ethanoic acid?",
           "options": [
-            "Mahatma Gandhi",
-            "Vinoba Bhave",
-            "Jawaharlal Nehru",
-            "Sardar Patel"
+            "Dilute hydrochloric acid",
+            "Alkaline KMnO4",
+            "Concentrated H2SO4",
+            "Sodium hydroxide"
           ],
           "answer": 1,
-          "explanation": "Vinoba Bhave initiated the Bhoodan-Gramdan movement, which started at Pochampalli in Andhra Pradesh."
+          "explanation": "Alkaline potassium permanganate (or acidified potassium dichromate) oxidises ethanol to ethanoic acid."
         },
         {
-          "q": "The Bhoodan-Gramdan movement initiated by Vinoba Bhave is also known as:",
+          "q": "Which catalyst is commonly employed in the industrial hydrogenation of vegetable oils?",
           "options": [
-            "Green Revolution",
-            "White Revolution",
-            "Blood-less Revolution",
-            "Operation Flood"
-          ],
-          "answer": 2,
-          "explanation": "The Bhoodan-Gramdan movement is famously known as the 'Blood-less Revolution'."
-        },
-        {
-          "q": "What does KCC stand for in the context of institutional credit reforms for farmers?",
-          "options": [
-            "Krishi Call Centre",
-            "Kisan Credit Card",
-            "Kisan Cooperative Council",
-            "Krishi Credit Committee"
+            "Iron",
+            "Nickel",
+            "Zinc",
+            "Copper"
           ],
           "answer": 1,
-          "explanation": "KCC stands for Kisan Credit Card, introduced by the Government of India for the benefit of farmers."
+          "explanation": "Nickel or palladium catalysts are used to add hydrogen to unsaturated hydrocarbons like vegetable oils."
         },
         {
-          "q": "The announcement of MSP by the government aims to protect farmers from exploitation. What does MSP stand for?",
+          "q": "Methane reacts with chlorine in the presence of sunlight via which type of reaction?",
           "options": [
-            "Maximum Support Price",
-            "Minimum Support Price",
-            "Market Standard Price",
-            "Mean Sale Price"
+            "Addition reaction",
+            "Substitution reaction",
+            "Oxidation reaction",
+            "Neutralisation reaction"
           ],
           "answer": 1,
-          "explanation": "MSP stands for Minimum Support Price, announced by the government to safeguard farmers against exploitation by middlemen."
+          "explanation": "Chlorine replaces hydrogen atoms of methane one by one in a substitution reaction."
+        },
+        {
+          "q": "When ethanol reacts with sodium metal, which gas is liberated?",
+          "options": [
+            "Oxygen",
+            "Hydrogen",
+            "Carbon dioxide",
+            "Methane"
+          ],
+          "answer": 1,
+          "explanation": "Ethanol reacts with sodium to form sodium ethoxide and liberates hydrogen gas (H2)."
+        },
+        {
+          "q": "Heating ethanol at 443 K with excess concentrated sulfuric acid yields:",
+          "options": [
+            "Ethane",
+            "Ethene",
+            "Ethanoic acid",
+            "Ethyne"
+          ],
+          "answer": 1,
+          "explanation": "Concentrated H2SO4 acts as a dehydrating agent, removing water from ethanol to form ethene."
+        },
+        {
+          "q": "A reaction between an alcohol and a carboxylic acid in the presence of an acid catalyst forms a sweet-smelling substance called an:",
+          "options": [
+            "Ether",
+            "Ester",
+            "Aldehyde",
+            "Amine"
+          ],
+          "answer": 1,
+          "explanation": "Esters are formed by the reaction of a carboxylic acid with an alcohol in the presence of an acid catalyst."
+        },
+        {
+          "q": "The reaction of an ester with sodium hydroxide to yield soap and alcohol is called:",
+          "options": [
+            "Esterification",
+            "Saponification",
+            "Hydrogenation",
+            "Fermentation"
+          ],
+          "answer": 1,
+          "explanation": "Saponification is the alkaline hydrolysis of esters to produce soap and an alcohol."
+        },
+        {
+          "q": "Which gas is evolved with brisk effervescence when ethanoic acid reacts with sodium hydrogen carbonate?",
+          "options": [
+            "Hydrogen",
+            "Carbon dioxide",
+            "Carbon monoxide",
+            "Sulfur dioxide"
+          ],
+          "answer": 1,
+          "explanation": "Ethanoic acid reacts with carbonates/bicarbonates to produce a salt, water, and carbon dioxide gas."
+        },
+        {
+          "q": "In a soap molecule, the ionic end is:",
+          "options": [
+            "Hydrophobic",
+            "Hydrophilic",
+            "Lipophilic",
+            "Insoluble in water"
+          ],
+          "answer": 1,
+          "explanation": "The ionic end of soap interacts with water and is hydrophilic (water-loving)."
+        },
+        {
+          "q": "During micelle formation, the hydrocarbon tails of soap molecules are oriented towards:",
+          "options": [
+            "The surrounding water",
+            "The interior of the cluster",
+            "The surface of water only",
+            "Air"
+          ],
+          "answer": 1,
+          "explanation": "The hydrophobic hydrocarbon tails tuck into the interior of the micelle away from water."
+        },
+        {
+          "q": "Hardness of water that hinders soap action is caused by dissolved salts of:",
+          "options": [
+            "Sodium and potassium",
+            "Calcium and magnesium",
+            "Iron and zinc",
+            "Copper and silver"
+          ],
+          "answer": 1,
+          "explanation": "Soap forms an insoluble precipitate (scum) when reacting with calcium and magnesium salts in hard water."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 4: Agriculture — Board Level",
+      "topic": "Ch 4: Carbon and its Compounds — Board Level",
       "questions": [
         {
-          "q": "In which of the following states is rice cultivated as a commercial crop, while in Odisha it is primarily a subsistence crop?",
+          "q": "How many covalent bonds are present in a molecule of pentane (C5H12)?",
           "options": [
-            "Bihar and West Bengal",
-            "Punjab and Haryana",
-            "Assam and Kerala",
-            "Tamil Nadu and Andhra Pradesh"
-          ],
-          "answer": 1,
-          "explanation": "According to the NCERT textbook, rice is a commercial crop in Haryana and Punjab, but in Odisha, it is a subsistence crop."
-        },
-        {
-          "q": "In Assam, West Bengal, and Odisha, three crops of paddy are grown in a year. What are these three crops called?",
-          "options": [
-            "Aus, Aman, and Boro",
-            "Rabi, Kharif, and Zaid",
-            "Kuruwa, Valre, and Dahiya",
-            "Jowar, Bajra, and Ragi"
-          ],
-          "answer": 0,
-          "explanation": "In states like Assam, West Bengal, and Odisha, three crops of paddy grown in an agricultural year are known as Aus, Aman, and Boro."
-        },
-        {
-          "q": "Identify the crop that requires a cool growing season, bright sunshine at the time of ripening, and 50 to 75 cm of annual rainfall evenly distributed over the growing season.",
-          "options": [
-            "Rice",
-            "Wheat",
-            "Maize",
-            "Jute"
-          ],
-          "answer": 1,
-          "explanation": "Wheat requires a cool growing season, bright sunshine during ripening, and 50 to 75 cm of annual rainfall."
-        },
-        {
-          "q": "Which of the following pulses does NOT help in restoring soil fertility by fixing atmospheric nitrogen?",
-          "options": [
-            "Gram",
-            "Moong",
-            "Arhar (Tur)",
-            "Urad"
+            "14",
+            "15",
+            "16",
+            "17"
           ],
           "answer": 2,
-          "explanation": "Being leguminous, almost all pulses except arhar help in restoring soil fertility by fixing nitrogen from the air."
+          "explanation": "Pentane contains 4 carbon-carbon single bonds and 12 carbon-hydrogen single bonds, totaling 16 covalent bonds."
         },
         {
-          "q": "A farmer wants to cultivate an oilseed crop that can be grown as a Kharif crop in North India but as a Rabi crop in South India. Which crop should he choose?",
+          "q": "What is the minimum number of carbon atoms required for an alkane to exhibit chain isomerism?",
           "options": [
-            "Castor seed",
-            "Sesamum",
-            "Groundnut",
-            "Mustard"
+            "3",
+            "4",
+            "5",
+            "6"
           ],
           "answer": 1,
-          "explanation": "Sesamum is grown as a Kharif crop in North India and as a Rabi crop in South India."
+          "explanation": "Butane (C4H10) is the simplest alkane capable of forming chain isomers (n-butane and isobutane)."
         },
         {
-          "q": "Which oilseed crop is unique because it is cultivated as BOTH a Rabi and a Kharif crop in India?",
+          "q": "An alkyne contains 6 hydrogen atoms. What is the number of carbon atoms in this molecule?",
           "options": [
-            "Linseed",
-            "Groundnut",
-            "Castor seed",
-            "Mustard"
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "General formula of alkynes is CnH2n-2. Setting 2n - 2 = 6 gives 2n = 8, so n = 4 (C4H6)."
+        },
+        {
+          "q": "How many structural isomers are possible for the alkane pentane (C5H12)?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "Pentane has three structural isomers: n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane)."
+        },
+        {
+          "q": "In the reaction: Ethanol + Alkaline KMnO4 + Heat -> Compound X, what role does alkaline KMnO4 play?",
+          "options": [
+            "Reducing agent",
+            "Catalyst only",
+            "Oxidising agent",
+            "Dehydrating agent"
           ],
           "answer": 2,
-          "explanation": "According to NCERT, castor seed is grown both as a rabi and a kharif crop."
+          "explanation": "Alkaline KMnO4 supplies oxygen to convert ethanol into ethanoic acid, thus acting as an oxidising agent."
         },
         {
-          "q": "Maize is primarily a Kharif crop, but in which of the following Indian states is it grown during the Rabi season as well?",
+          "q": "Heating ethanol at 443 K with excess concentrated H2SO4 produces which organic compound?",
           "options": [
-            "Bihar",
-            "Rajasthan",
-            "Punjab",
-            "Gujarat"
-          ],
-          "answer": 0,
-          "explanation": "In some states like Bihar, maize is grown in the rabi season as well."
-        },
-        {
-          "q": "Ragi is very rich in which of the following essential nutrients?",
-          "options": [
-            "Vitamin C and Iodine",
-            "Iron, Calcium, and Roughage",
-            "Fats and Carbohydrates",
-            "Proteins and Sodium"
+            "Ethanoic acid",
+            "Ethene",
+            "Ethane",
+            "Diethyl ether"
           ],
           "answer": 1,
-          "explanation": "Ragi is very rich in iron, calcium, other micro-nutrients, and roughage."
+          "explanation": "Concentrated H2SO4 acts as a dehydrating agent, removing water from ethanol to form ethene."
         },
         {
-          "q": "The 'Arabica' variety of coffee initially brought to India was sourced from which country?",
+          "q": "Which orientation correctly describes the arrangement of a soap micelle in water?",
           "options": [
-            "Brazil",
-            "Ethiopia",
-            "Yemen",
-            "Colombia"
+            "Hydrophobic tail outside, hydrophilic head inside",
+            "Hydrophobic tail inside, hydrophilic head outside",
+            "Both head and tail facing outside",
+            "Both head and tail facing inside"
+          ],
+          "answer": 1,
+          "explanation": "The ionic hydrophilic head stays on the outer surface interacting with water, while the hydrophobic hydrocarbon tail is tucked into the interior."
+        },
+        {
+          "q": "Scum is formed when soap is added to hard water due to the reaction of soap molecules with:",
+          "options": [
+            "Na+ and K+ ions",
+            "Ca2+ and Mg2+ ions",
+            "Fe2+ and Cu2+ ions",
+            "Cl- and SO4 2- ions"
+          ],
+          "answer": 1,
+          "explanation": "Calcium and magnesium ions present in hard water displace sodium/potassium in soap to form insoluble precipitates called scum."
+        },
+        {
+          "q": "A compound with the molecular formula C3H6O can represent which pair of functional isomers?",
+          "options": [
+            "Alcohol and Ether",
+            "Carboxylic acid and Ester",
+            "Aldehyde and Ketone",
+            "Alkene and Alkyne"
           ],
           "answer": 2,
-          "explanation": "The Arabica variety of coffee initially brought from Yemen is produced in India."
+          "explanation": "C3H6O can either be propanal (an aldehyde) or propanone (a ketone)."
         },
         {
-          "q": "In which hill range of India was coffee cultivation initially introduced?",
+          "q": "What is the total number of shared electron pairs forming covalent bonds in an ethyne (C2H2) molecule?",
           "options": [
-            "Garo Hills",
-            "Baba Budan Hills",
-            "Cardamom Hills",
-            "Rajmahal Hills"
-          ],
-          "answer": 1,
-          "explanation": "Coffee cultivation was initially introduced on the Baba Budan Hills in Karnataka."
-        },
-        {
-          "q": "A crop requires high temperature, light rainfall or irrigation, 210 frost-free days, and bright sunshine for its growth. Identify the crop.",
-          "options": [
-            "Cotton",
-            "Jute",
-            "Tea",
-            "Sugarcane"
-          ],
-          "answer": 0,
-          "explanation": "Cotton requires high temperature, light rainfall, 210 frost-free days, and bright sunshine, taking 6 to 8 months to mature."
-        },
-        {
-          "q": "Why is tea processed within the tea garden itself?",
-          "options": [
-            "To avoid high transportation taxes",
-            "To restore its freshness",
-            "To prevent leaves from catching pests",
-            "To dry leaves under natural sunlight"
-          ],
-          "answer": 1,
-          "explanation": "Tea is processed within the tea garden to restore its freshness."
-        },
-        {
-          "q": "Rubber is an equatorial crop, but under special conditions, it is also grown in tropical and sub-tropical areas. What is its minimum rainfall requirement?",
-          "options": [
-            "50 cm",
-            "75 cm",
-            "100 cm",
-            "More than 200 cm"
-          ],
-          "answer": 3,
-          "explanation": "Rubber requires a moist and humid climate with rainfall of more than 200 cm and temperature above 25°C."
-        },
-        {
-          "q": "Match the primitive subsistence farming name 'Kumari' with its correct corresponding region in India:",
-          "options": [
-            "Himalayan belt",
-            "Western Ghats",
-            "Jharkhand",
-            "Bastar district of Chhattisgarh"
-          ],
-          "answer": 1,
-          "explanation": "In the Western Ghats, 'slash and burn' agriculture is locally known as 'Kumari'."
-        },
-        {
-          "q": "What is the local name of 'slash and burn' agriculture in the state of Jharkhand?",
-          "options": [
-            "Dahiya",
-            "Kuruwa",
-            "Valre",
-            "Penda"
-          ],
-          "answer": 1,
-          "explanation": "In Jharkhand, slash and burn agriculture is called 'Kuruwa'."
-        },
-        {
-          "q": "In Mexico and Central America, 'slash and burn' agriculture is known as:",
-          "options": [
-            "Milpa",
-            "Roca",
-            "Ladang",
-            "Ray"
-          ],
-          "answer": 0,
-          "explanation": "'Slash and burn' agriculture is known as 'Milpa' in Mexico and Central America."
-        },
-        {
-          "q": "Which of the following describes the 'Bhoodan-Gramdan' movement initiated by Vinoba Bhave?",
-          "options": [
-            "Green Revolution",
-            "Operation Flood",
-            "Blood-less Revolution",
-            "White Revolution"
+            "3",
+            "4",
+            "5",
+            "6"
           ],
           "answer": 2,
-          "explanation": "The Bhoodan-Gramdan movement initiated by Vinoba Bhave is also known as the Blood-less Revolution."
+          "explanation": "Ethyne (H-C≡C-H) has two C-H single bonds and one C≡C triple bond, making a total of 5 shared electron pairs."
         },
         {
-          "q": "At which place did Vinoba Bhave deliver the lecture where Shri Ram Chandra Reddy offered 80 acres of land to landless villagers?",
+          "q": "What is the concentration of ethanoic acid in commercial vinegar?",
           "options": [
-            "Wardha",
-            "Pochampalli",
-            "Champaran",
-            "Sabarmati"
+            "1-2% in water",
+            "5-8% in water",
+            "10-15% in alcohol",
+            "50% in water"
           ],
           "answer": 1,
-          "explanation": "Vinoba Bhave was delivering a lecture at Pochampalli in Andhra Pradesh (now Telangana) when Shri Ram Chandra Reddy offered 80 acres of land."
+          "explanation": "Vinegar is typically a 5-8% solution of acetic acid (ethanoic acid) in water."
         },
         {
-          "q": "Which major fibre crop is losing its market demand to synthetic fibres and packing materials like nylon because of its high production cost?",
+          "q": "Pure ethanoic acid is commonly called 'glacial acetic acid' because:",
           "options": [
-            "Cotton",
-            "Hemp",
-            "Silk",
-            "Jute"
-          ],
-          "answer": 3,
-          "explanation": "Jute is losing its market to synthetic fibres and packing materials, particularly nylon, due to its high cost."
-        },
-        {
-          "q": "Sugarcane grows well in a hot and humid climate with a temperature range of:",
-          "options": [
-            "15°C to 20°C",
-            "21°C to 27°C",
-            "30°C to 35°C",
-            "10°C to 15°C"
-          ],
-          "answer": 1,
-          "explanation": "Sugarcane is a tropical as well as subtropical crop that grows well in temperatures between 21°C and 27°C."
-        },
-        {
-          "q": "Which Indian state was the largest producer of groundnut in 2019–20 according to the textbook?",
-          "options": [
-            "Gujarat",
-            "Rajasthan",
-            "Tamil Nadu",
-            "Maharashtra"
-          ],
-          "answer": 0,
-          "explanation": "Gujarat was the largest producer of groundnut, followed by Rajasthan and Tamil Nadu in 2019–20."
-        },
-        {
-          "q": "Identify the institutional reform introduced by the Government of India for the benefit of farmers:",
-          "options": [
-            "HYV seeds supply",
-            "Kisan Credit Card (KCC)",
-            "Drip irrigation subsidy",
-            "Tubewell installation schemes"
-          ],
-          "answer": 1,
-          "explanation": "Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS) are institutional schemes introduced by the Government of India."
-        },
-        {
-          "q": "A short cropping season during the summer months between the Rabi and Kharif seasons is known as:",
-          "options": [
-            "Aus",
-            "Aman",
-            "Zaid",
-            "Boro"
+            "It dissolves ice rapidly",
+            "It has a pungent smell resembling glaciers",
+            "Its melting point is 290 K, causing it to freeze in cold climates",
+            "It is extracted from ice rocks"
           ],
           "answer": 2,
-          "explanation": "In between the rabi and the kharif seasons, there is a short season during the summer months known as the Zaid season."
+          "explanation": "Ethanoic acid has a melting point of 290 K (17 °C), leading it to freeze into ice-like crystals in cold weather."
         },
         {
-          "q": "Which pair of fruits is correctly matched with the Indian states where they are primarily produced in large quantities?",
+          "q": "Which gas is evolved with brisk effervescence when ethanoic acid reacts with sodium hydrogencarbonate?",
           "options": [
-            "Oranges – Nagpur and Cherrapunjee",
-            "Pineapples – Jammu & Kashmir and Himachal Pradesh",
-            "Apples – Kerala and Mizoram",
-            "Bananas – Meghalaya and Punjab"
-          ],
-          "answer": 0,
-          "explanation": "Oranges are famous from Nagpur and Cherrapunjee (Meghalaya)."
-        },
-        {
-          "q": "India is believed to be the original home of which of the following fibre crops?",
-          "options": [
-            "Jute",
-            "Cotton",
-            "Hemp",
-            "Flax"
+            "Hydrogen",
+            "Carbon dioxide",
+            "Carbon monoxide",
+            "Oxygen"
           ],
           "answer": 1,
-          "explanation": "India is believed to be the original home of the cotton plant."
+          "explanation": "Carboxylic acids react with hydrogencarbonates to release carbon dioxide gas, which turns lime water milky."
+        },
+        {
+          "q": "A hydrocarbon burns with a yellow, sooty flame. The hydrocarbon is most likely:",
+          "options": [
+            "Saturated",
+            "Unsaturated",
+            "An alcohol",
+            "A noble gas compound"
+          ],
+          "answer": 1,
+          "explanation": "Unsaturated hydrocarbons have a higher percentage of carbon, leading to incomplete combustion and a sooty yellow flame."
+        },
+        {
+          "q": "The alkaline hydrolysis of an ester to yield an alcohol and the sodium salt of a carboxylic acid is known as:",
+          "options": [
+            "Esterification",
+            "Fermentation",
+            "Saponification",
+            "Hydrogenation"
+          ],
+          "answer": 2,
+          "explanation": "Saponification is the base-catalyzed hydrolysis of esters used in soap preparation."
+        },
+        {
+          "q": "What is the catalyst typically employed in the industrial hydrogenation of vegetable oils?",
+          "options": [
+            "Iron",
+            "Nickel",
+            "Zinc",
+            "Copper"
+          ],
+          "answer": 1,
+          "explanation": "Finely divided nickel (or palladium) serves as a catalyst for adding hydrogen across double bonds in vegetable oils."
+        },
+        {
+          "q": "How many double bonds are present in a molecule of benzene (C6H6)?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "The cyclic structure of benzene contains three alternating carbon-carbon double bonds and three single bonds."
+        },
+        {
+          "q": "What is the difference in molecular mass between any two successive members of a homologous series?",
+          "options": [
+            "12 u",
+            "14 u",
+            "16 u",
+            "2 u"
+          ],
+          "answer": 1,
+          "explanation": "Successive members differ by a -CH2- unit, which has a mass of 12 + 2 = 14 u."
+        },
+        {
+          "q": "Why is graphite a good conductor of electricity, unlike diamond?",
+          "options": [
+            "It contains metallic ions",
+            "Each carbon forms only three bonds, leaving one free valence electron",
+            "It has a giant three-dimensional rigid structure",
+            "It has coordinate covalent bonds"
+          ],
+          "answer": 1,
+          "explanation": "In graphite, each carbon atom bonds to three others in hexagonal layers, leaving one delocalized electron per carbon to conduct electricity."
+        },
+        {
+          "q": "Methane reacts with chlorine in the presence of sunlight. This reaction is classified as a:",
+          "options": [
+            "Addition reaction",
+            "Substitution reaction",
+            "Elimination reaction",
+            "Oxidation reaction"
+          ],
+          "answer": 1,
+          "explanation": "Chlorine replaces hydrogen atoms of methane one by one, making it a photochemical substitution reaction."
+        },
+        {
+          "q": "Why does a soap solution appear cloudy or translucent rather than transparent?",
+          "options": [
+            "Soap is insoluble in water",
+            "Soap micelles are large enough to scatter light (Tyndall effect)",
+            "Soap hydrolyzes into white sodium carbonate",
+            "Water molecules undergo decomposition"
+          ],
+          "answer": 1,
+          "explanation": "Soap forms colloidal micelles in water that are large enough to scatter light, causing a cloudy appearance."
+        },
+        {
+          "q": "Compound X (C2H6O) reacts with Na metal to evolve H2 gas. What is the IUPAC name of Compound X?",
+          "options": [
+            "Methoxymethane",
+            "Ethanal",
+            "Ethanol",
+            "Ethanoic acid"
+          ],
+          "answer": 2,
+          "explanation": "Ethanol (C2H5OH) contains an -OH group which reacts with sodium to release hydrogen gas (forming sodium ethoxide)."
+        },
+        {
+          "q": "Unlike carbon, silicon compounds with hydrogen (silanes) up to 7-8 atoms are extremely reactive because:",
+          "options": [
+            "Si-Si bond is much stronger than C-C bond",
+            "Si-Si bond is larger and weaker due to larger atomic size",
+            "Silicon is a transition metal",
+            "Silicon does not exhibit tetravalency"
+          ],
+          "answer": 1,
+          "explanation": "Because silicon has a larger atomic size, the Si-Si covalent bond is weaker and far less stable than the C-C bond."
+        },
+        {
+          "q": "What is the molecular formula of the second homologue of the alkene series?",
+          "options": [
+            "C2H4",
+            "C3H6",
+            "C4H8",
+            "C5H10"
+          ],
+          "answer": 1,
+          "explanation": "The first member of the alkene series is ethene (C2H4); the second member is propene (C3H6)."
+        },
+        {
+          "q": "Why do synthetic detergents successfully clean clothes in hard water while soaps fail?",
+          "options": [
+            "Detergents are completely acidic in nature",
+            "The charged ends of detergents do not form insoluble precipitates with Ca2+ or Mg2+",
+            "Detergents contain large amounts of sodium hydroxide",
+            "Detergents completely remove hardness from water instantly"
+          ],
+          "answer": 1,
+          "explanation": "Detergents usually have sulphonate or ammonium ends that do not form insoluble scum with calcium and magnesium ions."
         }
       ]
     }
