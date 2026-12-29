@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-27",
-  "display_date": "27 Dec 2026 (Sunday)",
-  "subject": "Chemistry",
-  "chapter": "Ch 4: Carbon and its Compounds",
+  "date": "2026-12-29",
+  "display_date": "29 Dec 2026 (Tuesday)",
+  "subject": "Biology",
+  "chapter": "Ch 8: Heredity",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 4: Carbon and its Compounds — Core Concepts",
+      "topic": "Ch 8: Heredity — Core Concepts",
       "questions": [
         {
-          "q": "What is the atomic number and number of valence electrons of carbon?",
+          "q": "The transmission of characteristics or traits from parents to offspring is known as:",
           "options": [
-            "6 and 4",
-            "4 and 6",
-            "12 and 4",
-            "6 and 2"
+            "Heredity",
+            "Variation",
+            "Mutation",
+            "Speciation"
           ],
           "answer": 0,
-          "explanation": "Carbon has an atomic number of 6 with an electronic configuration of 2, 4, giving it 4 valence electrons."
+          "explanation": "Heredity is defined as the transmission of traits from parents to their progeny."
         },
         {
-          "q": "Carbon forms covalent bonds by sharing electrons because forming a C4+ cation is difficult due to:",
+          "q": "Which organism was selected by Gregor Johann Mendel for his hybridization experiments?",
           "options": [
-            "Excess nuclear repulsion",
-            "Requirement of a very large amount of energy",
-            "Small atomic size releasing high energy",
-            "Inability to hold 10 electrons"
+            "Pisum sativum",
+            "Drosophila melanogaster",
+            "Oryza sativa",
+            "Phaseolus vulgaris"
+          ],
+          "answer": 0,
+          "explanation": "Mendel carried out his experiments using the garden pea, Pisum sativum."
+        },
+        {
+          "q": "A cross between a pure tall plant (TT) and a pure dwarf plant (tt) produces F1 progeny that are:",
+          "options": [
+            "All dwarf",
+            "All tall",
+            "50% tall and 50% dwarf",
+            "Medium height"
           ],
           "answer": 1,
-          "explanation": "Removing four electrons to form a C4+ cation requires a huge amount of energy which is not energetically favorable."
+          "explanation": "The tall trait (T) is dominant over the dwarf trait (t), making all F1 progeny (Tt) tall."
         },
         {
-          "q": "The unique property of carbon to form bonds with other atoms of carbon giving rise to large molecules is called:",
+          "q": "The phenotypic ratio obtained in the F2 generation of a Mendelian monohybrid cross is:",
           "options": [
-            "Allotropy",
-            "Isomerism",
-            "Catenation",
-            "Electronegativity"
+            "1:2:1",
+            "3:1",
+            "9:3:3:1",
+            "2:1"
+          ],
+          "answer": 1,
+          "explanation": "In a monohybrid cross, the F2 phenotypic ratio is 3 dominant to 1 recessive (3:1)."
+        },
+        {
+          "q": "What is the genotypic ratio of the F2 generation in a Mendelian monohybrid cross?",
+          "options": [
+            "3:1",
+            "1:1",
+            "1:2:1",
+            "9:3:3:1"
           ],
           "answer": 2,
-          "explanation": "Catenation is the unique ability of carbon atoms to form covalent bonds with other carbon atoms to make long chains."
+          "explanation": "The F2 genotypic ratio is 1 TT : 2 Tt : 1 tt (1:2:1)."
         },
         {
-          "q": "What is the general formula for saturated hydrocarbons (alkanes)?",
+          "q": "A section of cellular DNA that provides information for making a specific protein is called a:",
           "options": [
-            "CnH2n",
-            "CnH2n-2",
-            "CnH2n+2",
-            "CnH2n+1"
+            "Chromosome",
+            "Gene",
+            "Nucleus",
+            "Ribosome"
+          ],
+          "answer": 1,
+          "explanation": "A gene is a segment of DNA that codes for the synthesis of a specific protein."
+        },
+        {
+          "q": "In humans, how many pairs of chromosomes are present in a normal somatic cell?",
+          "options": [
+            "22 pairs",
+            "23 pairs",
+            "46 pairs",
+            "21 pairs"
+          ],
+          "answer": 1,
+          "explanation": "Human body cells contain 23 pairs (46 individual) chromosomes."
+        },
+        {
+          "q": "How many pairs of autosomes are found in human somatic cells?",
+          "options": [
+            "21",
+            "22",
+            "23",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "Out of 23 pairs of chromosomes, 22 pairs are autosomes and 1 pair is sex chromosomes."
+        },
+        {
+          "q": "Which sex chromosomes are present in a normal human male?",
+          "options": [
+            "XX",
+            "XY",
+            "YY",
+            "XO"
+          ],
+          "answer": 1,
+          "explanation": "Human males have one X chromosome and one Y chromosome (XY)."
+        },
+        {
+          "q": "Which sex chromosome combination determines a normal human female?",
+          "options": [
+            "XY",
+            "XX",
+            "YY",
+            "XXY"
+          ],
+          "answer": 1,
+          "explanation": "Human females have a matching pair of sex chromosomes designated as XX."
+        },
+        {
+          "q": "What is the probability of a human couple having a male child?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "answer": 1,
+          "explanation": "There is an equal 50% chance of an egg being fertilized by an X or a Y sperm."
+        },
+        {
+          "q": "The phenotypic ratio of the F2 generation in a Mendelian dihybrid cross is:",
+          "options": [
+            "3:1",
+            "1:2:1",
+            "9:3:3:1",
+            "1:1:1:1"
           ],
           "answer": 2,
-          "explanation": "Alkanes are saturated open-chain hydrocarbons having the general formula CnH2n+2."
+          "explanation": "A dihybrid cross produces a classical phenotypic ratio of 9:3:3:1 in the F2 generation."
         },
         {
-          "q": "Hydrocarbons containing at least one double or triple bond between carbon atoms are called:",
+          "q": "In some reptiles, the sex of the fertilized egg depends on the:",
           "options": [
-            "Saturated hydrocarbons",
-            "Unsaturated hydrocarbons",
-            "Paraffins",
-            "Alkanes"
+            "Size of the egg",
+            "Temperature of incubation",
+            "Nutrients in the egg",
+            "Age of the mother"
           ],
           "answer": 1,
-          "explanation": "Compounds of carbon containing double or triple bonds are called unsaturated carbon compounds."
+          "explanation": "In some animals like certain reptiles, sex determination is environmental and dependent on incubation temperature."
         },
         {
-          "q": "What is the general formula for alkenes containing a single double bond?",
+          "q": "Which of the following animals can change its sex, indicating that sex is not genetically determined?",
           "options": [
-            "CnH2n+2",
-            "CnH2n",
-            "CnH2n-2",
-            "CnHn"
-          ],
-          "answer": 1,
-          "explanation": "Alkenes are unsaturated hydrocarbons containing a carbon-carbon double bond with the formula CnH2n."
-        },
-        {
-          "q": "Two successive members of a homologous series differ in their molecular formula by:",
-          "options": [
-            "-CH- unit",
-            "-CH2- unit",
-            "-CH3- unit",
-            "-C2H2- unit"
-          ],
-          "answer": 1,
-          "explanation": "Consecutive members of a homologous series differ by a -CH2- unit."
-        },
-        {
-          "q": "The difference in molecular mass between any two successive members of a homologous series is:",
-          "options": [
-            "12 u",
-            "14 u",
-            "16 u",
-            "2 u"
-          ],
-          "answer": 1,
-          "explanation": "A -CH2- unit corresponds to a mass difference of 12 + 2 = 14 u."
-        },
-        {
-          "q": "A molecule of ethane (C2H6) contains how many covalent bonds?",
-          "options": [
-            "6 covalent bonds",
-            "7 covalent bonds",
-            "8 covalent bonds",
-            "9 covalent bonds"
-          ],
-          "answer": 1,
-          "explanation": "Ethane has one C-C single bond and six C-H single bonds, making a total of 7 covalent bonds."
-        },
-        {
-          "q": "What is the molecular formula of benzene?",
-          "options": [
-            "C6H12",
-            "C6H14",
-            "C6H6",
-            "C6H8"
+            "Pea plant",
+            "Fruit fly",
+            "Snail",
+            "Human"
           ],
           "answer": 2,
-          "explanation": "Benzene is a cyclic unsaturated hydrocarbon with the chemical formula C6H6."
+          "explanation": "Snails can change their sex, showing that sex determination in them is not strictly genetic."
         },
         {
-          "q": "Which of the following represents the aldehyde functional group?",
+          "q": "Variations that arise during asexual reproduction are primarily due to:",
           "options": [
-            "-OH",
-            "-COOH",
-            "-CHO",
-            ">C=O"
+            "Crossing over",
+            "Inaccuracies in DNA copying",
+            "Segregation of gametes",
+            "Fertilization"
+          ],
+          "answer": 1,
+          "explanation": "Minor variations in asexual reproduction occur due to slight inaccuracies during DNA replication."
+        },
+        {
+          "q": "A trait that expresses itself in the presence of an alternate allele is called:",
+          "options": [
+            "Recessive",
+            "Dominant",
+            "Codominant",
+            "Acquired"
+          ],
+          "answer": 1,
+          "explanation": "A dominant trait can express itself in both homozygous and heterozygous conditions."
+        },
+        {
+          "q": "A trait that is unable to express itself in the heterozygous state is termed:",
+          "options": [
+            "Dominant",
+            "Incomplete",
+            "Recessive",
+            "Sex-linked"
           ],
           "answer": 2,
-          "explanation": "The aldehyde group is represented as -CHO."
+          "explanation": "A recessive allele only expresses its phenotype when in a homozygous condition."
         },
         {
-          "q": "Which functional group is present in butanone?",
+          "q": "Mendel's dihybrid cross led to the formulation of which genetic principle?",
           "options": [
-            "Carboxylic acid",
-            "Aldehyde",
-            "Ketone",
-            "Alcohol"
+            "Law of Dominance",
+            "Law of Segregation",
+            "Law of Independent Assortment",
+            "Theory of Natural Selection"
           ],
           "answer": 2,
-          "explanation": "The suffix '-one' denotes the presence of a ketone functional group (-CO-)."
+          "explanation": "The dihybrid cross demonstrated that alleles of different traits assort independently of one another."
         },
         {
-          "q": "Structural isomers are molecules that have the same:",
+          "q": "During sexual reproduction, how is the original chromosome number restored in the zygote?",
           "options": [
-            "Physical properties",
-            "Structural formulas",
-            "Molecular formula but different structures",
-            "Functional groups but different formula"
+            "Replication",
+            "Fusion of haploid gametes",
+            "Mitotic division",
+            "Gene mutation"
+          ],
+          "answer": 1,
+          "explanation": "Two haploid gametes, each having half the chromosome set, fuse during fertilization to restore diploidy."
+        },
+        {
+          "q": "If a round green seeded plant (RRyy) is crossed with a wrinkled yellow seeded plant (rrYY), the F1 generation will have:",
+          "options": [
+            "Wrinkled green seeds",
+            "Round green seeds",
+            "Round yellow seeds",
+            "Wrinkled yellow seeds"
           ],
           "answer": 2,
-          "explanation": "Compounds with identical molecular formula but different structural arrangements are called structural isomers."
+          "explanation": "The F1 genotype is RrYy, expressing both dominant traits: round shape and yellow color."
         },
         {
-          "q": "What type of flame is generally produced when saturated hydrocarbons burn in sufficient air?",
+          "q": "Which parent determines the sex of the child in humans?",
           "options": [
-            "Yellow sooty flame",
-            "Clean blue flame",
-            "Smoky red flame",
-            "Green flame"
+            "Mother only",
+            "Father only",
+            "Both equally",
+            "Environment"
           ],
           "answer": 1,
-          "explanation": "Saturated hydrocarbons generally give a clean blue flame due to complete combustion in sufficient oxygen."
+          "explanation": "All eggs carry an X chromosome, while sperm can carry either X or Y; hence the father determines sex."
         },
         {
-          "q": "Which reagent is used as an oxidising agent to convert ethanol into ethanoic acid?",
+          "q": "How does a gene control a physical characteristic like plant height?",
           "options": [
-            "Dilute hydrochloric acid",
-            "Alkaline KMnO4",
-            "Concentrated H2SO4",
-            "Sodium hydroxide"
+            "By directly changing cell size",
+            "By coding for enzymes that synthesize hormones",
+            "By absorbing extra sunlight",
+            "By producing extra water"
           ],
           "answer": 1,
-          "explanation": "Alkaline potassium permanganate (or acidified potassium dichromate) oxidises ethanol to ethanoic acid."
+          "explanation": "Genes code for proteins like enzymes, which regulate hormone production controlling growth."
         },
         {
-          "q": "Which catalyst is commonly employed in the industrial hydrogenation of vegetable oils?",
+          "q": "Two pink-flowered plants crossed together yield 1 red, 2 pink, and 1 white offspring. What does this indicate about the parents?",
           "options": [
-            "Iron",
-            "Nickel",
-            "Zinc",
-            "Copper"
+            "They are homozygous",
+            "They are heterozygous",
+            "The trait is non-heritable",
+            "Pink is dominant over red"
           ],
           "answer": 1,
-          "explanation": "Nickel or palladium catalysts are used to add hydrogen to unsaturated hydrocarbons like vegetable oils."
+          "explanation": "A 1:2:1 phenotypic segregation indicates that the parents are heterozygous for that trait."
         },
         {
-          "q": "Methane reacts with chlorine in the presence of sunlight via which type of reaction?",
+          "q": "How many copies of each gene are present in a normal gamete?",
           "options": [
-            "Addition reaction",
-            "Substitution reaction",
-            "Oxidation reaction",
-            "Neutralisation reaction"
+            "One",
+            "Two",
+            "Three",
+            "Four"
           ],
-          "answer": 1,
-          "explanation": "Chlorine replaces hydrogen atoms of methane one by one in a substitution reaction."
+          "answer": 0,
+          "explanation": "Gametes are haploid and contain only one allele/copy of each gene pair."
         },
         {
-          "q": "When ethanol reacts with sodium metal, which gas is liberated?",
+          "q": "Which reproduction mode generates greater diversity and variation in progeny?",
           "options": [
-            "Oxygen",
-            "Hydrogen",
-            "Carbon dioxide",
-            "Methane"
+            "Budding",
+            "Binary fission",
+            "Sexual reproduction",
+            "Vegetative propagation"
           ],
-          "answer": 1,
-          "explanation": "Ethanol reacts with sodium to form sodium ethoxide and liberates hydrogen gas (H2)."
-        },
-        {
-          "q": "Heating ethanol at 443 K with excess concentrated sulfuric acid yields:",
-          "options": [
-            "Ethane",
-            "Ethene",
-            "Ethanoic acid",
-            "Ethyne"
-          ],
-          "answer": 1,
-          "explanation": "Concentrated H2SO4 acts as a dehydrating agent, removing water from ethanol to form ethene."
-        },
-        {
-          "q": "A reaction between an alcohol and a carboxylic acid in the presence of an acid catalyst forms a sweet-smelling substance called an:",
-          "options": [
-            "Ether",
-            "Ester",
-            "Aldehyde",
-            "Amine"
-          ],
-          "answer": 1,
-          "explanation": "Esters are formed by the reaction of a carboxylic acid with an alcohol in the presence of an acid catalyst."
-        },
-        {
-          "q": "The reaction of an ester with sodium hydroxide to yield soap and alcohol is called:",
-          "options": [
-            "Esterification",
-            "Saponification",
-            "Hydrogenation",
-            "Fermentation"
-          ],
-          "answer": 1,
-          "explanation": "Saponification is the alkaline hydrolysis of esters to produce soap and an alcohol."
-        },
-        {
-          "q": "Which gas is evolved with brisk effervescence when ethanoic acid reacts with sodium hydrogen carbonate?",
-          "options": [
-            "Hydrogen",
-            "Carbon dioxide",
-            "Carbon monoxide",
-            "Sulfur dioxide"
-          ],
-          "answer": 1,
-          "explanation": "Ethanoic acid reacts with carbonates/bicarbonates to produce a salt, water, and carbon dioxide gas."
-        },
-        {
-          "q": "In a soap molecule, the ionic end is:",
-          "options": [
-            "Hydrophobic",
-            "Hydrophilic",
-            "Lipophilic",
-            "Insoluble in water"
-          ],
-          "answer": 1,
-          "explanation": "The ionic end of soap interacts with water and is hydrophilic (water-loving)."
-        },
-        {
-          "q": "During micelle formation, the hydrocarbon tails of soap molecules are oriented towards:",
-          "options": [
-            "The surrounding water",
-            "The interior of the cluster",
-            "The surface of water only",
-            "Air"
-          ],
-          "answer": 1,
-          "explanation": "The hydrophobic hydrocarbon tails tuck into the interior of the micelle away from water."
-        },
-        {
-          "q": "Hardness of water that hinders soap action is caused by dissolved salts of:",
-          "options": [
-            "Sodium and potassium",
-            "Calcium and magnesium",
-            "Iron and zinc",
-            "Copper and silver"
-          ],
-          "answer": 1,
-          "explanation": "Soap forms an insoluble precipitate (scum) when reacting with calcium and magnesium salts in hard water."
+          "answer": 2,
+          "explanation": "Sexual reproduction involves the combination of genetic material from two distinct individuals, generating high variation."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 4: Carbon and its Compounds — Board Level",
+      "topic": "Ch 8: Heredity — Board Level",
       "questions": [
         {
-          "q": "How many covalent bonds are present in a molecule of pentane (C5H12)?",
+          "q": "A pure tall pea plant (TT) is crossed with a pure dwarf pea plant (tt). The resulting F1 progeny are self-pollinated to produce 800 plants in the F2 generation. How many plants are expected to be heterozygous tall?",
           "options": [
-            "14",
-            "15",
-            "16",
-            "17"
-          ],
-          "answer": 2,
-          "explanation": "Pentane contains 4 carbon-carbon single bonds and 12 carbon-hydrogen single bonds, totaling 16 covalent bonds."
-        },
-        {
-          "q": "What is the minimum number of carbon atoms required for an alkane to exhibit chain isomerism?",
-          "options": [
-            "3",
-            "4",
-            "5",
-            "6"
+            "200",
+            "400",
+            "600",
+            "800"
           ],
           "answer": 1,
-          "explanation": "Butane (C4H10) is the simplest alkane capable of forming chain isomers (n-butane and isobutane)."
+          "explanation": "In the F2 generation, the genotypic ratio is 1 TT : 2 Tt : 1 tt, meaning 50% (400 plants) are heterozygous tall (Tt)."
         },
         {
-          "q": "An alkyne contains 6 hydrogen atoms. What is the number of carbon atoms in this molecule?",
+          "q": "A test cross between a heterozygous tall plant (Tt) and a homozygous dwarf plant (tt) will yield which phenotypic ratio?",
           "options": [
-            "3",
-            "4",
-            "5",
-            "6"
+            "3:1",
+            "1:1",
+            "1:2:1",
+            "All tall"
           ],
           "answer": 1,
-          "explanation": "General formula of alkynes is CnH2n-2. Setting 2n - 2 = 6 gives 2n = 8, so n = 4 (C4H6)."
+          "explanation": "Crossing Tt with tt produces 50% Tt (tall) and 50% tt (dwarf), resulting in a 1:1 phenotypic ratio."
         },
         {
-          "q": "How many structural isomers are possible for the alkane pentane (C5H12)?",
+          "q": "In a dihybrid cross between two heterozygous round yellow seeded plants (RrYy), how many seeds out of a total of 1600 are expected to be round and green?",
+          "options": [
+            "100",
+            "300",
+            "900",
+            "1200"
+          ],
+          "answer": 1,
+          "explanation": "Round green phenotype occurs in 3/16 of the total offspring; (3/16) * 1600 = 300 seeds."
+        },
+        {
+          "q": "In Mendel's dihybrid cross between RRYY and rryy, what fraction of the F2 generation exhibits recombinant (non-parental) phenotypes?",
+          "options": [
+            "9/16",
+            "6/16",
+            "10/16",
+            "1/16"
+          ],
+          "answer": 1,
+          "explanation": "Round-green (3/16) and wrinkled-yellow (3/16) are recombinant phenotypes, giving a total of 6/16."
+        },
+        {
+          "q": "A couple has three daughters. What is the probability that their fourth child will be a boy?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "answer": 1,
+          "explanation": "Sex determination in humans is an independent event with an equal 50% chance for either sex in every pregnancy."
+        },
+        {
+          "q": "A male child inherits his X chromosome strictly from which parent?",
+          "options": [
+            "His father",
+            "His mother",
+            "Either father or mother randomly",
+            "Both parents"
+          ],
+          "answer": 1,
+          "explanation": "Human males have an XY pair; the Y chromosome is inherited from the father, so the X chromosome must come from the mother."
+        },
+        {
+          "q": "In an asexually reproducing bacterial colony, trait A is found in 10% of the population, while trait B is present in 60%. Which trait is likely to have arisen earlier?",
+          "options": [
+            "Trait A",
+            "Trait B",
+            "Both arose simultaneously",
+            "Cannot be determined"
+          ],
+          "answer": 1,
+          "explanation": "Traits that arise earlier replicate across more generations, hence accumulating in a larger proportion of an asexual population."
+        },
+        {
+          "q": "In garden pea, purple flower (P) is dominant over white flower (p). When two heterozygous purple plants are crossed, what is the genotypic ratio of the progeny?",
+          "options": [
+            "3:1",
+            "1:2:1",
+            "9:3:3:1",
+            "2:1:1"
+          ],
+          "answer": 1,
+          "explanation": "The selfing of Pp x Pp yields 1 PP : 2 Pp : 1 pp genotypic ratio."
+        },
+        {
+          "q": "Which of the following observations demonstrates that sex determination in certain organisms is not genetically governed?",
+          "options": [
+            "Humans have XX and XY chromosomes",
+            "Snails can change their sex during their lifetime",
+            "Birds have ZW sex chromosomes",
+            "Grasshoppers have an XO mechanism"
+          ],
+          "answer": 1,
+          "explanation": "Snails can change their sex depending on environmental cues, showing that their sex is not determined genetically."
+        },
+        {
+          "q": "How many individuals out of 16 in the F2 generation of a standard dihybrid cross (RrYy x RrYy) are completely homozygous for both traits?",
           "options": [
             "2",
-            "3",
             "4",
-            "5"
+            "8",
+            "1"
           ],
           "answer": 1,
-          "explanation": "Pentane has three structural isomers: n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane)."
+          "explanation": "The completely homozygous genotypes are RRYY, RRyy, rrYY, and rryy (1 of each), totaling 4 out of 16."
         },
         {
-          "q": "In the reaction: Ethanol + Alkaline KMnO4 + Heat -> Compound X, what role does alkaline KMnO4 play?",
+          "q": "How many pairs of autosomes are found in a normal human somatic cell?",
           "options": [
-            "Reducing agent",
-            "Catalyst only",
-            "Oxidising agent",
-            "Dehydrating agent"
+            "23 pairs",
+            "22 pairs",
+            "44 pairs",
+            "1 pair"
+          ],
+          "answer": 1,
+          "explanation": "Human somatic cells have 23 pairs of chromosomes: 22 pairs of autosomes and 1 pair of sex chromosomes."
+        },
+        {
+          "q": "A cross between a red-flowered plant and a white-flowered plant produced 52 red-flowered and 48 white-flowered offspring. What are the most likely genotypes of the parents?",
+          "options": [
+            "RR and rr",
+            "Rr and Rr",
+            "Rr and rr",
+            "RR and Rr"
           ],
           "answer": 2,
-          "explanation": "Alkaline KMnO4 supplies oxygen to convert ethanol into ethanoic acid, thus acting as an oxidising agent."
+          "explanation": "A progeny ratio of roughly 1:1 (52:48) results from crossing a heterozygous individual (Rr) with a homozygous recessive individual (rr)."
         },
         {
-          "q": "Heating ethanol at 443 K with excess concentrated H2SO4 produces which organic compound?",
+          "q": "A genetically dwarf pea plant (tt) is treated with gibberellic acid and grows tall. If this treated plant is crossed with another pure dwarf plant (tt), what will the F1 phenotype be?",
           "options": [
-            "Ethanoic acid",
-            "Ethene",
-            "Ethane",
-            "Diethyl ether"
+            "All tall",
+            "All dwarf",
+            "50% tall and 50% dwarf",
+            "75% tall and 25% dwarf"
           ],
           "answer": 1,
-          "explanation": "Concentrated H2SO4 acts as a dehydrating agent, removing water from ethanol to form ethene."
+          "explanation": "Chemical treatment modifies the phenotype but does not alter the genotype (tt); crossing tt with tt gives 100% dwarf offspring."
         },
         {
-          "q": "Which orientation correctly describes the arrangement of a soap micelle in water?",
+          "q": "What proportion of offspring in a dihybrid cross (RrYy x RrYy) will have the exact same heterozygous genotype (RrYy) as the parents?",
           "options": [
-            "Hydrophobic tail outside, hydrophilic head inside",
-            "Hydrophobic tail inside, hydrophilic head outside",
-            "Both head and tail facing outside",
-            "Both head and tail facing inside"
-          ],
-          "answer": 1,
-          "explanation": "The ionic hydrophilic head stays on the outer surface interacting with water, while the hydrophobic hydrocarbon tail is tucked into the interior."
-        },
-        {
-          "q": "Scum is formed when soap is added to hard water due to the reaction of soap molecules with:",
-          "options": [
-            "Na+ and K+ ions",
-            "Ca2+ and Mg2+ ions",
-            "Fe2+ and Cu2+ ions",
-            "Cl- and SO4 2- ions"
-          ],
-          "answer": 1,
-          "explanation": "Calcium and magnesium ions present in hard water displace sodium/potassium in soap to form insoluble precipitates called scum."
-        },
-        {
-          "q": "A compound with the molecular formula C3H6O can represent which pair of functional isomers?",
-          "options": [
-            "Alcohol and Ether",
-            "Carboxylic acid and Ester",
-            "Aldehyde and Ketone",
-            "Alkene and Alkyne"
+            "1/16",
+            "2/16",
+            "4/16",
+            "9/16"
           ],
           "answer": 2,
-          "explanation": "C3H6O can either be propanal (an aldehyde) or propanone (a ketone)."
+          "explanation": "In a dihybrid cross, the central diagonal of the Punnett square yields 4 out of 16 individuals with the RrYy genotype."
         },
         {
-          "q": "What is the total number of shared electron pairs forming covalent bonds in an ethyne (C2H2) molecule?",
+          "q": "How many genetically distinct gametes can be produced by a pea plant with the genotype RrYy?",
           "options": [
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "answer": 2,
-          "explanation": "Ethyne (H-C≡C-H) has two C-H single bonds and one C≡C triple bond, making a total of 5 shared electron pairs."
-        },
-        {
-          "q": "What is the concentration of ethanoic acid in commercial vinegar?",
-          "options": [
-            "1-2% in water",
-            "5-8% in water",
-            "10-15% in alcohol",
-            "50% in water"
-          ],
-          "answer": 1,
-          "explanation": "Vinegar is typically a 5-8% solution of acetic acid (ethanoic acid) in water."
-        },
-        {
-          "q": "Pure ethanoic acid is commonly called 'glacial acetic acid' because:",
-          "options": [
-            "It dissolves ice rapidly",
-            "It has a pungent smell resembling glaciers",
-            "Its melting point is 290 K, causing it to freeze in cold climates",
-            "It is extracted from ice rocks"
-          ],
-          "answer": 2,
-          "explanation": "Ethanoic acid has a melting point of 290 K (17 °C), leading it to freeze into ice-like crystals in cold weather."
-        },
-        {
-          "q": "Which gas is evolved with brisk effervescence when ethanoic acid reacts with sodium hydrogencarbonate?",
-          "options": [
-            "Hydrogen",
-            "Carbon dioxide",
-            "Carbon monoxide",
-            "Oxygen"
-          ],
-          "answer": 1,
-          "explanation": "Carboxylic acids react with hydrogencarbonates to release carbon dioxide gas, which turns lime water milky."
-        },
-        {
-          "q": "A hydrocarbon burns with a yellow, sooty flame. The hydrocarbon is most likely:",
-          "options": [
-            "Saturated",
-            "Unsaturated",
-            "An alcohol",
-            "A noble gas compound"
-          ],
-          "answer": 1,
-          "explanation": "Unsaturated hydrocarbons have a higher percentage of carbon, leading to incomplete combustion and a sooty yellow flame."
-        },
-        {
-          "q": "The alkaline hydrolysis of an ester to yield an alcohol and the sodium salt of a carboxylic acid is known as:",
-          "options": [
-            "Esterification",
-            "Fermentation",
-            "Saponification",
-            "Hydrogenation"
-          ],
-          "answer": 2,
-          "explanation": "Saponification is the base-catalyzed hydrolysis of esters used in soap preparation."
-        },
-        {
-          "q": "What is the catalyst typically employed in the industrial hydrogenation of vegetable oils?",
-          "options": [
-            "Iron",
-            "Nickel",
-            "Zinc",
-            "Copper"
-          ],
-          "answer": 1,
-          "explanation": "Finely divided nickel (or palladium) serves as a catalyst for adding hydrogen across double bonds in vegetable oils."
-        },
-        {
-          "q": "How many double bonds are present in a molecule of benzene (C6H6)?",
-          "options": [
-            "1",
             "2",
-            "3",
-            "6"
+            "4",
+            "8",
+            "16"
+          ],
+          "answer": 1,
+          "explanation": "Using the formula 2^n (where n is the number of heterozygous pairs, n=2), 2^2 = 4 gametes are produced: RY, Ry, rY, and ry."
+        },
+        {
+          "q": "What percentage of human sperm cells carry an X chromosome?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "100%"
           ],
           "answer": 2,
-          "explanation": "The cyclic structure of benzene contains three alternating carbon-carbon double bonds and three single bonds."
+          "explanation": "Human males produce two types of sperm in equal proportions: 50% carrying X and 50% carrying Y."
         },
         {
-          "q": "What is the difference in molecular mass between any two successive members of a homologous series?",
+          "q": "If a homozygous tall plant (TT) is crossed with a heterozygous tall plant (Tt), what percentage of the progeny will be dwarf?",
           "options": [
-            "12 u",
-            "14 u",
-            "16 u",
-            "2 u"
+            "0%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "answer": 0,
+          "explanation": "The cross TT x Tt produces 50% TT and 50% Tt; all offspring inherit at least one dominant T allele, so 0% are dwarf."
+        },
+        {
+          "q": "During which biological process do the paired factors (alleles) of a trait separate according to Mendel's principles?",
+          "options": [
+            "Fertilization",
+            "Gamete formation",
+            "Mitotic cleavage",
+            "DNA replication"
           ],
           "answer": 1,
-          "explanation": "Successive members differ by a -CH2- unit, which has a mass of 12 + 2 = 14 u."
+          "explanation": "Allele pairs segregate during meiosis (gamete formation) so that each gamete carries only one allele of the pair."
         },
         {
-          "q": "Why is graphite a good conductor of electricity, unlike diamond?",
+          "q": "In a dihybrid cross between heterozygous parents (RrYy x RrYy), what fraction of the progeny will display only ONE dominant trait?",
           "options": [
-            "It contains metallic ions",
-            "Each carbon forms only three bonds, leaving one free valence electron",
-            "It has a giant three-dimensional rigid structure",
-            "It has coordinate covalent bonds"
+            "9/16",
+            "6/16",
+            "3/16",
+            "1/16"
           ],
           "answer": 1,
-          "explanation": "In graphite, each carbon atom bonds to three others in hexagonal layers, leaving one delocalized electron per carbon to conduct electricity."
+          "explanation": "Round-green (3/16) and wrinkled-yellow (3/16) each display only one dominant trait, totaling 6/16."
         },
         {
-          "q": "Methane reacts with chlorine in the presence of sunlight. This reaction is classified as a:",
+          "q": "Which statement correctly explains why Mendel obtained only tall plants in the F1 generation when crossing pure tall and dwarf plants?",
           "options": [
-            "Addition reaction",
-            "Substitution reaction",
-            "Elimination reaction",
-            "Oxidation reaction"
+            "Dwarf gene is lost forever",
+            "Tallness is dominant over dwarfness",
+            "Dwarfness mutated into tallness",
+            "Both genes blend together"
           ],
           "answer": 1,
-          "explanation": "Chlorine replaces hydrogen atoms of methane one by one, making it a photochemical substitution reaction."
+          "explanation": "The trait for tallness is dominant and masks the expression of the recessive dwarf allele in the heterozygous F1 condition."
         },
         {
-          "q": "Why does a soap solution appear cloudy or translucent rather than transparent?",
+          "q": "Two black mice produce an offspring with brown coat. What must be the genotypes of both black parents?",
           "options": [
-            "Soap is insoluble in water",
-            "Soap micelles are large enough to scatter light (Tyndall effect)",
-            "Soap hydrolyzes into white sodium carbonate",
-            "Water molecules undergo decomposition"
+            "Both homozygous dominant",
+            "Both heterozygous",
+            "One homozygous and one heterozygous",
+            "Both homozygous recessive"
           ],
           "answer": 1,
-          "explanation": "Soap forms colloidal micelles in water that are large enough to scatter light, causing a cloudy appearance."
+          "explanation": "For a recessive trait (brown) to appear in offspring, both phenotypically dominant parents must carry the recessive allele (heterozygous)."
         },
         {
-          "q": "Compound X (C2H6O) reacts with Na metal to evolve H2 gas. What is the IUPAC name of Compound X?",
+          "q": "The primary cause of variations arising in sexually reproducing organisms is:",
           "options": [
-            "Methoxymethane",
-            "Ethanal",
-            "Ethanol",
-            "Ethanoic acid"
+            "Inaccurate DNA copying and gene combinations from two parents",
+            "Asexual budding",
+            "Mitotic divisions only",
+            "Environmental stability"
           ],
-          "answer": 2,
-          "explanation": "Ethanol (C2H5OH) contains an -OH group which reacts with sodium to release hydrogen gas (forming sodium ethoxide)."
+          "answer": 0,
+          "explanation": "Minor inaccuracies in DNA copying combined with the fusion of gametes from two distinct individuals maximize variations."
         },
         {
-          "q": "Unlike carbon, silicon compounds with hydrogen (silanes) up to 7-8 atoms are extremely reactive because:",
+          "q": "What is the expected phenotypic ratio of seeds obtained from crossing RrYy with rryy?",
           "options": [
-            "Si-Si bond is much stronger than C-C bond",
-            "Si-Si bond is larger and weaker due to larger atomic size",
-            "Silicon is a transition metal",
-            "Silicon does not exhibit tetravalency"
-          ],
-          "answer": 1,
-          "explanation": "Because silicon has a larger atomic size, the Si-Si covalent bond is weaker and far less stable than the C-C bond."
-        },
-        {
-          "q": "What is the molecular formula of the second homologue of the alkene series?",
-          "options": [
-            "C2H4",
-            "C3H6",
-            "C4H8",
-            "C5H10"
+            "9:3:3:1",
+            "1:1:1:1",
+            "3:1",
+            "1:2:1"
           ],
           "answer": 1,
-          "explanation": "The first member of the alkene series is ethene (C2H4); the second member is propene (C3H6)."
+          "explanation": "A dihybrid test cross (RrYy x rryy) yields all four phenotypic combinations in equal proportions (1:1:1:1)."
         },
         {
-          "q": "Why do synthetic detergents successfully clean clothes in hard water while soaps fail?",
+          "q": "Which of the following chromosomal combinations in a human zygote results in the birth of a female child?",
           "options": [
-            "Detergents are completely acidic in nature",
-            "The charged ends of detergents do not form insoluble precipitates with Ca2+ or Mg2+",
-            "Detergents contain large amounts of sodium hydroxide",
-            "Detergents completely remove hardness from water instantly"
+            "44 autosomes + XY",
+            "44 autosomes + XX",
+            "22 autosomes + X",
+            "22 autosomes + Y"
           ],
           "answer": 1,
-          "explanation": "Detergents usually have sulphonate or ammonium ends that do not form insoluble scum with calcium and magnesium ions."
+          "explanation": "A diploid human zygote with 44 autosomes and an XX sex chromosome complement develops into a female."
+        },
+        {
+          "q": "From an evolutionary and ecological perspective, how is accumulation of variation beneficial to a species?",
+          "options": [
+            "It guarantees immortality of individuals",
+            "It increases the likelihood of species survival in fluctuating environments",
+            "It prevents mutations during replication",
+            "It reduces genetic diversity over time"
+          ],
+          "answer": 1,
+          "explanation": "Variations provide raw material that may give certain variants a survival advantage under changing environmental conditions."
         }
       ]
     }
