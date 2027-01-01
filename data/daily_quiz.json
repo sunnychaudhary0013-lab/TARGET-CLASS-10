@@ -1,570 +1,570 @@
 {
-  "date": "2026-12-29",
-  "display_date": "29 Dec 2026 (Tuesday)",
-  "subject": "Biology",
-  "chapter": "Ch 8: Heredity",
+  "date": "2027-01-01",
+  "display_date": "01 Jan 2027 (Friday)",
+  "subject": "SST (Economics)",
+  "chapter": "Ch 2: Sectors of the Indian Economy & Money and Credit",
   "sets": [
     {
       "id": "set1",
       "title": "Set 1 (25 Qs)",
-      "topic": "Ch 8: Heredity — Core Concepts",
+      "topic": "Ch 2: Sectors of the Indian Economy & Money and Credit — Core Concepts",
       "questions": [
         {
-          "q": "The transmission of characteristics or traits from parents to offspring is known as:",
+          "q": "Which economic sector includes activities undertaken by directly utilizing natural resources?",
           "options": [
-            "Heredity",
-            "Variation",
-            "Mutation",
-            "Speciation"
+            "Primary sector",
+            "Secondary sector",
+            "Tertiary sector",
+            "Information sector"
           ],
           "answer": 0,
-          "explanation": "Heredity is defined as the transmission of traits from parents to their progeny."
+          "explanation": "The primary sector forms the base for all products by directly exploiting natural resources such as agriculture and forestry."
         },
         {
-          "q": "Which organism was selected by Gregor Johann Mendel for his hybridization experiments?",
+          "q": "Manufacturing bricks from earth or cloth from cotton falls under which sector?",
           "options": [
-            "Pisum sativum",
-            "Drosophila melanogaster",
-            "Oryza sativa",
-            "Phaseolus vulgaris"
+            "Primary sector",
+            "Secondary sector",
+            "Tertiary sector",
+            "Service sector"
+          ],
+          "answer": 1,
+          "explanation": "The secondary sector covers activities in which natural products are changed into other forms through manufacturing."
+        },
+        {
+          "q": "Which sector does not produce goods by itself but provides support for the production process?",
+          "options": [
+            "Primary sector",
+            "Secondary sector",
+            "Tertiary sector",
+            "Agricultural sector"
+          ],
+          "answer": 2,
+          "explanation": "The tertiary sector generates services like transport, banking, and trade rather than physical goods."
+        },
+        {
+          "q": "Gross Domestic Product (GDP) is defined as the total value of:",
+          "options": [
+            "All intermediate goods produced in a year",
+            "All final goods and services produced in a year",
+            "All goods exported during a year",
+            "All consumer goods sold in a country"
+          ],
+          "answer": 1,
+          "explanation": "GDP measures the market value of all final goods and services produced within a country in a given year."
+        },
+        {
+          "q": "Intermediate goods are excluded from GDP calculations mainly to avoid:",
+          "options": [
+            "High tax estimation",
+            "Double counting",
+            "Inflation",
+            "Loss of revenue"
+          ],
+          "answer": 1,
+          "explanation": "The value of final goods already includes the value of intermediate goods, so counting them separately leads to double counting."
+        },
+        {
+          "q": "A situation where people are seemingly working but all are made to work less than their full potential is called:",
+          "options": [
+            "Seasonal unemployment",
+            "Disguised unemployment",
+            "Structural unemployment",
+            "Frictional unemployment"
+          ],
+          "answer": 1,
+          "explanation": "Disguised unemployment or underemployment occurs when more people are engaged in a job than actually needed."
+        },
+        {
+          "q": "Which sector continues to employ the largest share of India's workforce?",
+          "options": [
+            "Primary sector",
+            "Secondary sector",
+            "Tertiary sector",
+            "Information technology sector"
           ],
           "answer": 0,
-          "explanation": "Mendel carried out his experiments using the garden pea, Pisum sativum."
+          "explanation": "Even though its contribution to GDP has declined, the primary sector remains the largest employer in India."
         },
         {
-          "q": "A cross between a pure tall plant (TT) and a pure dwarf plant (tt) produces F1 progeny that are:",
+          "q": "Under the MGNREGA 2005, how many days of guaranteed wage employment are provided annually to rural households?",
           "options": [
-            "All dwarf",
-            "All tall",
-            "50% tall and 50% dwarf",
-            "Medium height"
+            "50 days",
+            "100 days",
+            "150 days",
+            "200 days"
           ],
           "answer": 1,
-          "explanation": "The tall trait (T) is dominant over the dwarf trait (t), making all F1 progeny (Tt) tall."
+          "explanation": "MGNREGA 2005 guarantees 100 days of wage employment in a year to rural households willing to do unskilled manual work."
         },
         {
-          "q": "The phenotypic ratio obtained in the F2 generation of a Mendelian monohybrid cross is:",
+          "q": "Workers in which sector enjoy security of employment, fixed working hours, and paid holidays?",
           "options": [
-            "1:2:1",
-            "3:1",
-            "9:3:3:1",
-            "2:1"
+            "Unorganised sector",
+            "Organised sector",
+            "Informal sector",
+            "Private unlisted sector"
           ],
           "answer": 1,
-          "explanation": "In a monohybrid cross, the F2 phenotypic ratio is 3 dominant to 1 recessive (3:1)."
+          "explanation": "The organised sector covers enterprises where terms of employment are regular and workers have job security."
         },
         {
-          "q": "What is the genotypic ratio of the F2 generation in a Mendelian monohybrid cross?",
+          "q": "Economic sectors are classified into public and private sectors on the basis of:",
           "options": [
-            "3:1",
-            "1:1",
-            "1:2:1",
-            "9:3:3:1"
+            "Employment conditions",
+            "Nature of economic activity",
+            "Ownership of enterprises",
+            "Number of workers employed"
           ],
           "answer": 2,
-          "explanation": "The F2 genotypic ratio is 1 TT : 2 Tt : 1 tt (1:2:1)."
+          "explanation": "Public and private sectors are distinguished by whether assets are owned by the government or private individuals."
         },
         {
-          "q": "A section of cellular DNA that provides information for making a specific protein is called a:",
+          "q": "Which of the following is an example of a public sector enterprise in India?",
           "options": [
-            "Chromosome",
-            "Gene",
-            "Nucleus",
-            "Ribosome"
-          ],
-          "answer": 1,
-          "explanation": "A gene is a segment of DNA that codes for the synthesis of a specific protein."
-        },
-        {
-          "q": "In humans, how many pairs of chromosomes are present in a normal somatic cell?",
-          "options": [
-            "22 pairs",
-            "23 pairs",
-            "46 pairs",
-            "21 pairs"
-          ],
-          "answer": 1,
-          "explanation": "Human body cells contain 23 pairs (46 individual) chromosomes."
-        },
-        {
-          "q": "How many pairs of autosomes are found in human somatic cells?",
-          "options": [
-            "21",
-            "22",
-            "23",
-            "1"
-          ],
-          "answer": 1,
-          "explanation": "Out of 23 pairs of chromosomes, 22 pairs are autosomes and 1 pair is sex chromosomes."
-        },
-        {
-          "q": "Which sex chromosomes are present in a normal human male?",
-          "options": [
-            "XX",
-            "XY",
-            "YY",
-            "XO"
-          ],
-          "answer": 1,
-          "explanation": "Human males have one X chromosome and one Y chromosome (XY)."
-        },
-        {
-          "q": "Which sex chromosome combination determines a normal human female?",
-          "options": [
-            "XY",
-            "XX",
-            "YY",
-            "XXY"
-          ],
-          "answer": 1,
-          "explanation": "Human females have a matching pair of sex chromosomes designated as XX."
-        },
-        {
-          "q": "What is the probability of a human couple having a male child?",
-          "options": [
-            "25%",
-            "50%",
-            "75%",
-            "100%"
-          ],
-          "answer": 1,
-          "explanation": "There is an equal 50% chance of an egg being fertilized by an X or a Y sperm."
-        },
-        {
-          "q": "The phenotypic ratio of the F2 generation in a Mendelian dihybrid cross is:",
-          "options": [
-            "3:1",
-            "1:2:1",
-            "9:3:3:1",
-            "1:1:1:1"
+            "Tata Iron and Steel Company (TISCO)",
+            "Reliance Industries Limited (RIL)",
+            "Indian Railways",
+            "Infosys Technologies"
           ],
           "answer": 2,
-          "explanation": "A dihybrid cross produces a classical phenotypic ratio of 9:3:3:1 in the F2 generation."
+          "explanation": "Indian Railways is owned and managed entirely by the Government of India."
         },
         {
-          "q": "In some reptiles, the sex of the fertilized egg depends on the:",
+          "q": "A situation where both parties have to agree to sell and buy each other's commodities is known as:",
           "options": [
-            "Size of the egg",
-            "Temperature of incubation",
-            "Nutrients in the egg",
-            "Age of the mother"
-          ],
-          "answer": 1,
-          "explanation": "In some animals like certain reptiles, sex determination is environmental and dependent on incubation temperature."
-        },
-        {
-          "q": "Which of the following animals can change its sex, indicating that sex is not genetically determined?",
-          "options": [
-            "Pea plant",
-            "Fruit fly",
-            "Snail",
-            "Human"
-          ],
-          "answer": 2,
-          "explanation": "Snails can change their sex, showing that sex determination in them is not strictly genetic."
-        },
-        {
-          "q": "Variations that arise during asexual reproduction are primarily due to:",
-          "options": [
-            "Crossing over",
-            "Inaccuracies in DNA copying",
-            "Segregation of gametes",
-            "Fertilization"
-          ],
-          "answer": 1,
-          "explanation": "Minor variations in asexual reproduction occur due to slight inaccuracies during DNA replication."
-        },
-        {
-          "q": "A trait that expresses itself in the presence of an alternate allele is called:",
-          "options": [
-            "Recessive",
-            "Dominant",
-            "Codominant",
-            "Acquired"
-          ],
-          "answer": 1,
-          "explanation": "A dominant trait can express itself in both homozygous and heterozygous conditions."
-        },
-        {
-          "q": "A trait that is unable to express itself in the heterozygous state is termed:",
-          "options": [
-            "Dominant",
-            "Incomplete",
-            "Recessive",
-            "Sex-linked"
-          ],
-          "answer": 2,
-          "explanation": "A recessive allele only expresses its phenotype when in a homozygous condition."
-        },
-        {
-          "q": "Mendel's dihybrid cross led to the formulation of which genetic principle?",
-          "options": [
-            "Law of Dominance",
-            "Law of Segregation",
-            "Law of Independent Assortment",
-            "Theory of Natural Selection"
-          ],
-          "answer": 2,
-          "explanation": "The dihybrid cross demonstrated that alleles of different traits assort independently of one another."
-        },
-        {
-          "q": "During sexual reproduction, how is the original chromosome number restored in the zygote?",
-          "options": [
-            "Replication",
-            "Fusion of haploid gametes",
-            "Mitotic division",
-            "Gene mutation"
-          ],
-          "answer": 1,
-          "explanation": "Two haploid gametes, each having half the chromosome set, fuse during fertilization to restore diploidy."
-        },
-        {
-          "q": "If a round green seeded plant (RRyy) is crossed with a wrinkled yellow seeded plant (rrYY), the F1 generation will have:",
-          "options": [
-            "Wrinkled green seeds",
-            "Round green seeds",
-            "Round yellow seeds",
-            "Wrinkled yellow seeds"
-          ],
-          "answer": 2,
-          "explanation": "The F1 genotype is RrYy, expressing both dominant traits: round shape and yellow color."
-        },
-        {
-          "q": "Which parent determines the sex of the child in humans?",
-          "options": [
-            "Mother only",
-            "Father only",
-            "Both equally",
-            "Environment"
-          ],
-          "answer": 1,
-          "explanation": "All eggs carry an X chromosome, while sperm can carry either X or Y; hence the father determines sex."
-        },
-        {
-          "q": "How does a gene control a physical characteristic like plant height?",
-          "options": [
-            "By directly changing cell size",
-            "By coding for enzymes that synthesize hormones",
-            "By absorbing extra sunlight",
-            "By producing extra water"
-          ],
-          "answer": 1,
-          "explanation": "Genes code for proteins like enzymes, which regulate hormone production controlling growth."
-        },
-        {
-          "q": "Two pink-flowered plants crossed together yield 1 red, 2 pink, and 1 white offspring. What does this indicate about the parents?",
-          "options": [
-            "They are homozygous",
-            "They are heterozygous",
-            "The trait is non-heritable",
-            "Pink is dominant over red"
-          ],
-          "answer": 1,
-          "explanation": "A 1:2:1 phenotypic segregation indicates that the parents are heterozygous for that trait."
-        },
-        {
-          "q": "How many copies of each gene are present in a normal gamete?",
-          "options": [
-            "One",
-            "Two",
-            "Three",
-            "Four"
+            "Double coincidence of wants",
+            "Financial transaction",
+            "Credit agreement",
+            "Collateral exchange"
           ],
           "answer": 0,
-          "explanation": "Gametes are haploid and contain only one allele/copy of each gene pair."
+          "explanation": "Double coincidence of wants is the core prerequisite for trade in a barter system where money is not used."
         },
         {
-          "q": "Which reproduction mode generates greater diversity and variation in progeny?",
+          "q": "Why is modern currency accepted as a medium of exchange despite lacking intrinsic value?",
           "options": [
-            "Budding",
-            "Binary fission",
-            "Sexual reproduction",
-            "Vegetative propagation"
+            "It is made of precious metals",
+            "It is authorized by the government",
+            "It can be used as a commodity",
+            "It is issued by commercial banks"
+          ],
+          "answer": 1,
+          "explanation": "Modern currency is accepted because it is legally authorized by the government of the country."
+        },
+        {
+          "q": "Which institution issues currency notes in India on behalf of the Central Government?",
+          "options": [
+            "State Bank of India",
+            "Reserve Bank of India",
+            "Ministry of Finance",
+            "NITI Aayog"
+          ],
+          "answer": 1,
+          "explanation": "As per Indian law, only the Reserve Bank of India (RBI) is authorized to issue currency notes on behalf of the Central Government."
+        },
+        {
+          "q": "Bank deposits that can be withdrawn on demand by an account holder are known as:",
+          "options": [
+            "Fixed deposits",
+            "Demand deposits",
+            "Recurring deposits",
+            "Collateral deposits"
+          ],
+          "answer": 1,
+          "explanation": "Deposits in bank accounts that can be withdrawn whenever needed are called demand deposits."
+        },
+        {
+          "q": "A paper instructing a bank to pay a specific amount from an individual's account to another person is a:",
+          "options": [
+            "Cheque",
+            "Collateral document",
+            "Promissory bill",
+            "Fixed deposit receipt"
+          ],
+          "answer": 0,
+          "explanation": "A cheque is an order to the bank to pay a stated sum from the drawer's account to the designated payee."
+        },
+        {
+          "q": "What constitutes the main source of income for commercial banks?",
+          "options": [
+            "Income tax from clients",
+            "Charges for opening accounts",
+            "Spread between lending and borrowing interest rates",
+            "Government subsidies"
           ],
           "answer": 2,
-          "explanation": "Sexual reproduction involves the combination of genetic material from two distinct individuals, generating high variation."
+          "explanation": "Banks charge higher interest on loans than they pay on deposits, and this difference forms their main income."
+        },
+        {
+          "q": "An asset that the borrower owns and pledges as a guarantee to the lender until the loan is repaid is called:",
+          "options": [
+            "Investment",
+            "Collateral",
+            "Principal",
+            "Deposit"
+          ],
+          "answer": 1,
+          "explanation": "Collateral is security pledged by a borrower, which the lender can sell if the borrower fails to repay the loan."
+        },
+        {
+          "q": "Interest rate, collateral, documentation, and mode of repayment together comprise the:",
+          "options": [
+            "Terms of credit",
+            "Banking regulations",
+            "Monetary policy",
+            "Loan agreement spread"
+          ],
+          "answer": 0,
+          "explanation": "Terms of credit include the interest rate, collateral, documentation requirements, and mode of repayment."
+        },
+        {
+          "q": "Which of the following is considered a formal source of credit?",
+          "options": [
+            "Moneylenders",
+            "Commercial Banks",
+            "Traders",
+            "Friends and Relatives"
+          ],
+          "answer": 1,
+          "explanation": "Banks and cooperatives are formal sources of credit regulated by the Reserve Bank of India."
+        },
+        {
+          "q": "Which authority supervises the functioning of formal sources of loans in India?",
+          "options": [
+            "Ministry of Finance",
+            "State Bank of India",
+            "Reserve Bank of India",
+            "Securities and Exchange Board of India"
+          ],
+          "answer": 2,
+          "explanation": "The Reserve Bank of India (RBI) monitors banks to ensure they maintain cash reserves and give loans to priority sectors."
+        },
+        {
+          "q": "A situation where a loan pushes the borrower into a cycle of repayment that is painful to recover from is called a:",
+          "options": [
+            "Cash crunch",
+            "Debt trap",
+            "Credit spread",
+            "Fiscal deficit"
+          ],
+          "answer": 1,
+          "explanation": "A debt trap occurs when repayment cannot be made, forcing the borrower to surrender assets or take fresh loans."
+        },
+        {
+          "q": "What is the primary drawback of taking loans from informal lenders?",
+          "options": [
+            "Lengthy documentation",
+            "Extremely high interest rates",
+            "Strict collateral demands",
+            "Strict supervision by the RBI"
+          ],
+          "answer": 1,
+          "explanation": "Informal lenders charge very high interest rates without any regulatory supervision, often exploiting borrowers."
+        },
+        {
+          "q": "A typical Self-Help Group (SHG) usually consists of how many members?",
+          "options": [
+            "5 to 10 members",
+            "15 to 20 members",
+            "50 to 100 members",
+            "More than 200 members"
+          ],
+          "answer": 1,
+          "explanation": "A typical SHG has 15 to 20 members, usually belonging to one neighborhood, who meet and save regularly."
+        },
+        {
+          "q": "In a Self-Help Group (SHG), decisions regarding loan amounts, purpose, and interest rates are taken by:",
+          "options": [
+            "The Reserve Bank of India",
+            "Commercial bank officials",
+            "The group members",
+            "Local moneylenders"
+          ],
+          "answer": 2,
+          "explanation": "Most important decisions regarding savings and loan activities in an SHG are taken democratically by its members."
         }
       ]
     },
     {
       "id": "set2",
       "title": "Set 2 (25 Qs)",
-      "topic": "Ch 8: Heredity — Board Level",
+      "topic": "Ch 2: Sectors of the Indian Economy & Money and Credit — Board Level",
       "questions": [
         {
-          "q": "A pure tall pea plant (TT) is crossed with a pure dwarf pea plant (tt). The resulting F1 progeny are self-pollinated to produce 800 plants in the F2 generation. How many plants are expected to be heterozygous tall?",
+          "q": "A farmer sells wheat to a flour mill for Rs 10/kg. The mill grinds it and sells flour to a baker for Rs 15/kg. The baker makes biscuits and sells them to consumers for Rs 25/kg. What is the total contribution of this chain to GDP?",
           "options": [
-            "200",
-            "400",
-            "600",
-            "800"
+            "Rs 50",
+            "Rs 25",
+            "Rs 15",
+            "Rs 40"
           ],
           "answer": 1,
-          "explanation": "In the F2 generation, the genotypic ratio is 1 TT : 2 Tt : 1 tt, meaning 50% (400 plants) are heterozygous tall (Tt)."
+          "explanation": "GDP measures the value of only final goods and services (biscuits valued at Rs 25) to avoid double counting."
         },
         {
-          "q": "A test cross between a heterozygous tall plant (Tt) and a homozygous dwarf plant (tt) will yield which phenotypic ratio?",
+          "q": "Laxmi owns a 2-hectare unirrigated plot where all five family members work, producing 15 quintals of grain. When two members take up civil work nearby, the farm still produces 15 quintals. What was the marginal productivity of these two members?",
           "options": [
-            "3:1",
-            "1:1",
-            "1:2:1",
-            "All tall"
+            "Zero",
+            "3 quintals each",
+            "7.5 quintals total",
+            "5 quintals each"
           ],
-          "answer": 1,
-          "explanation": "Crossing Tt with tt produces 50% Tt (tall) and 50% tt (dwarf), resulting in a 1:1 phenotypic ratio."
+          "answer": 0,
+          "explanation": "Since output remained unchanged after their removal, their marginal contribution was zero, indicating disguised unemployment."
         },
         {
-          "q": "In a dihybrid cross between two heterozygous round yellow seeded plants (RrYy), how many seeds out of a total of 1600 are expected to be round and green?",
+          "q": "Which of the following activities does NOT directly belong to the tertiary sector?",
           "options": [
-            "100",
-            "300",
-            "900",
-            "1200"
-          ],
-          "answer": 1,
-          "explanation": "Round green phenotype occurs in 3/16 of the total offspring; (3/16) * 1600 = 300 seeds."
-        },
-        {
-          "q": "In Mendel's dihybrid cross between RRYY and rryy, what fraction of the F2 generation exhibits recombinant (non-parental) phenotypes?",
-          "options": [
-            "9/16",
-            "6/16",
-            "10/16",
-            "1/16"
-          ],
-          "answer": 1,
-          "explanation": "Round-green (3/16) and wrinkled-yellow (3/16) are recombinant phenotypes, giving a total of 6/16."
-        },
-        {
-          "q": "A couple has three daughters. What is the probability that their fourth child will be a boy?",
-          "options": [
-            "25%",
-            "50%",
-            "75%",
-            "100%"
-          ],
-          "answer": 1,
-          "explanation": "Sex determination in humans is an independent event with an equal 50% chance for either sex in every pregnancy."
-        },
-        {
-          "q": "A male child inherits his X chromosome strictly from which parent?",
-          "options": [
-            "His father",
-            "His mother",
-            "Either father or mother randomly",
-            "Both parents"
-          ],
-          "answer": 1,
-          "explanation": "Human males have an XY pair; the Y chromosome is inherited from the father, so the X chromosome must come from the mother."
-        },
-        {
-          "q": "In an asexually reproducing bacterial colony, trait A is found in 10% of the population, while trait B is present in 60%. Which trait is likely to have arisen earlier?",
-          "options": [
-            "Trait A",
-            "Trait B",
-            "Both arose simultaneously",
-            "Cannot be determined"
-          ],
-          "answer": 1,
-          "explanation": "Traits that arise earlier replicate across more generations, hence accumulating in a larger proportion of an asexual population."
-        },
-        {
-          "q": "In garden pea, purple flower (P) is dominant over white flower (p). When two heterozygous purple plants are crossed, what is the genotypic ratio of the progeny?",
-          "options": [
-            "3:1",
-            "1:2:1",
-            "9:3:3:1",
-            "2:1:1"
-          ],
-          "answer": 1,
-          "explanation": "The selfing of Pp x Pp yields 1 PP : 2 Pp : 1 pp genotypic ratio."
-        },
-        {
-          "q": "Which of the following observations demonstrates that sex determination in certain organisms is not genetically governed?",
-          "options": [
-            "Humans have XX and XY chromosomes",
-            "Snails can change their sex during their lifetime",
-            "Birds have ZW sex chromosomes",
-            "Grasshoppers have an XO mechanism"
-          ],
-          "answer": 1,
-          "explanation": "Snails can change their sex depending on environmental cues, showing that their sex is not determined genetically."
-        },
-        {
-          "q": "How many individuals out of 16 in the F2 generation of a standard dihybrid cross (RrYy x RrYy) are completely homozygous for both traits?",
-          "options": [
-            "2",
-            "4",
-            "8",
-            "1"
-          ],
-          "answer": 1,
-          "explanation": "The completely homozygous genotypes are RRYY, RRyy, rrYY, and rryy (1 of each), totaling 4 out of 16."
-        },
-        {
-          "q": "How many pairs of autosomes are found in a normal human somatic cell?",
-          "options": [
-            "23 pairs",
-            "22 pairs",
-            "44 pairs",
-            "1 pair"
-          ],
-          "answer": 1,
-          "explanation": "Human somatic cells have 23 pairs of chromosomes: 22 pairs of autosomes and 1 pair of sex chromosomes."
-        },
-        {
-          "q": "A cross between a red-flowered plant and a white-flowered plant produced 52 red-flowered and 48 white-flowered offspring. What are the most likely genotypes of the parents?",
-          "options": [
-            "RR and rr",
-            "Rr and Rr",
-            "Rr and rr",
-            "RR and Rr"
+            "Transporting cotton bales to a textile mill",
+            "Storage of potatoes in cold storage units",
+            "Spinning yarn from raw cotton fibers",
+            "Providing call centre support to customers"
           ],
           "answer": 2,
-          "explanation": "A progeny ratio of roughly 1:1 (52:48) results from crossing a heterozygous individual (Rr) with a homozygous recessive individual (rr)."
+          "explanation": "Spinning yarn transforms a raw material into a manufactured product, which falls under the secondary (industrial) sector."
         },
         {
-          "q": "A genetically dwarf pea plant (tt) is treated with gibberellic acid and grows tall. If this treated plant is crossed with another pure dwarf plant (tt), what will the F1 phenotype be?",
+          "q": "Kanta works in an office with fixed hours, receives provident fund, paid medical leave, and an appointment letter. Kamal works as a daily wage grocery assistant with no job security or paid leave. Kamal belongs to:",
           "options": [
-            "All tall",
-            "All dwarf",
-            "50% tall and 50% dwarf",
-            "75% tall and 25% dwarf"
+            "Organised sector",
+            "Unorganised sector",
+            "Public sector",
+            "Quaternary sector"
           ],
           "answer": 1,
-          "explanation": "Chemical treatment modifies the phenotype but does not alter the genotype (tt); crossing tt with tt gives 100% dwarf offspring."
+          "explanation": "Kamal lacks social security benefits, formal appointment letters, and job security, characterizing the unorganised sector."
         },
         {
-          "q": "What proportion of offspring in a dihybrid cross (RrYy x RrYy) will have the exact same heterozygous genotype (RrYy) as the parents?",
+          "q": "Under MGNREGA 2005, if an eligible rural applicant is not provided guaranteed employment within 15 days, what legal remedy is provided?",
           "options": [
-            "1/16",
-            "2/16",
-            "4/16",
-            "9/16"
-          ],
-          "answer": 2,
-          "explanation": "In a dihybrid cross, the central diagonal of the Punnett square yields 4 out of 16 individuals with the RrYy genotype."
-        },
-        {
-          "q": "How many genetically distinct gametes can be produced by a pea plant with the genotype RrYy?",
-          "options": [
-            "2",
-            "4",
-            "8",
-            "16"
+            "Double wages in the subsequent month",
+            "A daily unemployment allowance",
+            "A permanent government contract",
+            "Compulsory allotment of agricultural land"
           ],
           "answer": 1,
-          "explanation": "Using the formula 2^n (where n is the number of heterozygous pairs, n=2), 2^2 = 4 gametes are produced: RY, Ry, rY, and ry."
+          "explanation": "Under the Right to Work framework of MGNREGA, failure to provide work within 15 days entitles the applicant to an unemployment allowance."
         },
         {
-          "q": "What percentage of human sperm cells carry an X chromosome?",
+          "q": "In India, over the past four decades, while the tertiary sector has emerged as the largest contributor to GDP, which sector continues to employ the largest proportion of the workforce?",
           "options": [
-            "0%",
-            "25%",
-            "50%",
-            "100%"
+            "Secondary sector",
+            "Primary sector",
+            "IT and communication sector",
+            "Public sector"
+          ],
+          "answer": 1,
+          "explanation": "The primary sector still employs nearly half of India's workforce because not enough jobs were created in the secondary and tertiary sectors."
+        },
+        {
+          "q": "Which criterion forms the basis for classifying economic enterprises into the Public Sector and the Private Sector?",
+          "options": [
+            "Employment conditions of workers",
+            "Number of workers employed",
+            "Ownership of assets and delivery of services",
+            "Nature of economic activity performed"
           ],
           "answer": 2,
-          "explanation": "Human males produce two types of sperm in equal proportions: 50% carrying X and 50% carrying Y."
+          "explanation": "Public versus private classification is strictly based on whether assets are owned and managed by the government or private individuals/companies."
         },
         {
-          "q": "If a homozygous tall plant (TT) is crossed with a heterozygous tall plant (Tt), what percentage of the progeny will be dwarf?",
+          "q": "Identify the primary economic reason why modern currency (paper notes and coins) is accepted as a medium of exchange despite having negligible intrinsic value.",
           "options": [
-            "0%",
-            "25%",
+            "It is backed 100% by silver reserves",
+            "It is authorized and guaranteed by the government",
+            "It is made of rare non-corrosive metals",
+            "It can be converted into land at any nationalized bank"
+          ],
+          "answer": 1,
+          "explanation": "Modern currency is accepted because it is legally authorized by the nation's government and cannot be legally refused for settling transactions."
+        },
+        {
+          "q": "Approximately what percentage of their total deposits do commercial banks in India hold as liquid cash to meet daily withdrawal demands?",
+          "options": [
+            "5%",
+            "15%",
             "50%",
             "75%"
           ],
-          "answer": 0,
-          "explanation": "The cross TT x Tt produces 50% TT and 50% Tt; all offspring inherit at least one dominant T allele, so 0% are dwarf."
+          "answer": 1,
+          "explanation": "Banks in India keep roughly 15% of their deposits as cash reserve to settle daily withdrawals by depositors."
         },
         {
-          "q": "During which biological process do the paired factors (alleles) of a trait separate according to Mendel's principles?",
+          "q": "Swapna, a small groundnut farmer, borrows money from a moneylender for crop cultivation. Pests ruin the crop and the harvest fails, forcing her to sell land to clear the loan. This situation exemplifies:",
           "options": [
-            "Fertilization",
-            "Gamete formation",
-            "Mitotic cleavage",
-            "DNA replication"
+            "Credit for capital formation",
+            "A debt-trap",
+            "An equity rollover",
+            "Terms of formal credit"
           ],
           "answer": 1,
-          "explanation": "Allele pairs segregate during meiosis (gamete formation) so that each gamete carries only one allele of the pair."
+          "explanation": "A debt-trap occurs when credit pushes the borrower into a painful situation from which recovery is impossible without liquidating assets."
         },
         {
-          "q": "In a dihybrid cross between heterozygous parents (RrYy x RrYy), what fraction of the progeny will display only ONE dominant trait?",
+          "q": "Which of the following components is NOT part of the 'Terms of Credit'?",
           "options": [
-            "9/16",
-            "6/16",
-            "3/16",
-            "1/16"
+            "Rate of interest",
+            "Collateral and documentation",
+            "Mode of repayment",
+            "Government tax brackets of the lender"
+          ],
+          "answer": 3,
+          "explanation": "Terms of credit comprise the interest rate, collateral, documentation requirements, and the mode of repayment."
+        },
+        {
+          "q": "Why does the Reserve Bank of India (RBI) require commercial banks to submit periodic reports on their lending activities?",
+          "options": [
+            "To collect a commission on every private loan",
+            "To ensure banks lend not just to profit-makers but also to small borrowers",
+            "To fix market prices of manufactured commodities",
+            "To audit the daily attendance of bank clerks"
           ],
           "answer": 1,
-          "explanation": "Round-green (3/16) and wrinkled-yellow (3/16) each display only one dominant trait, totaling 6/16."
+          "explanation": "RBI monitors banks to ensure equitable credit distribution to priority sectors, small cultivators, and SSI units, rather than just rich businesses."
         },
         {
-          "q": "Which statement correctly explains why Mendel obtained only tall plants in the F1 generation when crossing pure tall and dwarf plants?",
+          "q": "A shoemaker receives an advance payment from a large trader along with an order for 3,000 pairs of shoes to be delivered in a month. In this case, credit serves as:",
           "options": [
-            "Dwarf gene is lost forever",
-            "Tallness is dominant over dwarfness",
-            "Dwarfness mutated into tallness",
-            "Both genes blend together"
+            "A debt-trap",
+            "Working capital to complete production profitably",
+            "An unnecessary legal liability",
+            "A collateral deficit"
           ],
           "answer": 1,
-          "explanation": "The trait for tallness is dominant and masks the expression of the recessive dwarf allele in the heterozygous F1 condition."
+          "explanation": "Credit meets working capital needs, enabling timely production and profit generation, which enhances the producer's economic condition."
         },
         {
-          "q": "Two black mice produce an offspring with brown coat. What must be the genotypes of both black parents?",
+          "q": "According to official data on sources of credit for urban households in India, poor urban households obtain what percentage of their credit from the informal sector?",
           "options": [
-            "Both homozygous dominant",
-            "Both heterozygous",
-            "One homozygous and one heterozygous",
-            "Both homozygous recessive"
+            "15%",
+            "50%",
+            "85%",
+            "10%"
+          ],
+          "answer": 2,
+          "explanation": "Nearly 85% of loans taken by poor households in urban areas come from informal sources due to a lack of collateral and access to banks."
+        },
+        {
+          "q": "What is the primary operational rule regarding decision-making on loans and interest rates in a Self-Help Group (SHG)?",
+          "options": [
+            "Decisions are dictated exclusively by the local Panchayat",
+            "Decisions are taken collectively by the group members",
+            "The sponsoring commercial bank decides the interest terms",
+            "The state government fixes interest ceilings annually"
           ],
           "answer": 1,
-          "explanation": "For a recessive trait (brown) to appear in offspring, both phenotypically dominant parents must carry the recessive allele (heterozygous)."
+          "explanation": "Most important decisions regarding savings and loan activities, purposes, amounts, and interest are taken collectively by the SHG members."
         },
         {
-          "q": "The primary cause of variations arising in sexually reproducing organisms is:",
+          "q": "A landless laborer seeks a bank loan but is denied because he lacks land deeds, buildings, or livestock to pledge. Which essential credit requirement is he missing?",
           "options": [
-            "Inaccurate DNA copying and gene combinations from two parents",
-            "Asexual budding",
-            "Mitotic divisions only",
-            "Environmental stability"
+            "Liquidity preference",
+            "Promissory currency",
+            "Collateral",
+            "Working capital"
           ],
-          "answer": 0,
-          "explanation": "Minor inaccuracies in DNA copying combined with the fusion of gametes from two distinct individuals maximize variations."
+          "answer": 2,
+          "explanation": "Collateral is an asset that the borrower owns and pledges as a security to the lender until the loan is fully repaid."
         },
         {
-          "q": "What is the expected phenotypic ratio of seeds obtained from crossing RrYy with rryy?",
+          "q": "Why do informal lenders often agree to lend money to poor borrowers without demanding collateral?",
           "options": [
-            "9:3:3:1",
-            "1:1:1:1",
-            "3:1",
-            "1:2:1"
-          ],
-          "answer": 1,
-          "explanation": "A dihybrid test cross (RrYy x rryy) yields all four phenotypic combinations in equal proportions (1:1:1:1)."
-        },
-        {
-          "q": "Which of the following chromosomal combinations in a human zygote results in the birth of a female child?",
-          "options": [
-            "44 autosomes + XY",
-            "44 autosomes + XX",
-            "22 autosomes + X",
-            "22 autosomes + Y"
+            "They are bound by RBI social lending guidelines",
+            "They know borrowers personally and can exert pressure for repayment",
+            "They receive zero interest on defaulting loans",
+            "They are funded by government subsidies"
           ],
           "answer": 1,
-          "explanation": "A diploid human zygote with 44 autosomes and an XX sex chromosome complement develops into a female."
+          "explanation": "Moneylenders often know borrowers personally, allowing them to lend without collateral while charging exorbitant interest rates."
         },
         {
-          "q": "From an evolutionary and ecological perspective, how is accumulation of variation beneficial to a species?",
+          "q": "Consider a case where a painter searches for work daily, getting employment for only 120 days in a year. In national accounting, how is this underemployment categorized?",
           "options": [
-            "It guarantees immortality of individuals",
-            "It increases the likelihood of species survival in fluctuating environments",
-            "It prevents mutations during replication",
-            "It reduces genetic diversity over time"
+            "Seasonal agricultural unemployment",
+            "Open/Frictional underemployment in the service sector",
+            "Voluntary formal leisure",
+            "Structural manufacturing unemployment"
           ],
           "answer": 1,
-          "explanation": "Variations provide raw material that may give certain variants a survival advantage under changing environmental conditions."
+          "explanation": "Many casual service sector workers like painters and plumbers face underemployment because they cannot find daily work despite wanting to work."
+        },
+        {
+          "q": "What distinguishes 'demand deposits' from regular fixed deposits and cash holdings?",
+          "options": [
+            "They cannot be withdrawn before retirement",
+            "They can be withdrawn on demand and settled via cheques without cash",
+            "They carry no interest from commercial banks",
+            "They require government collateral before withdrawal"
+          ],
+          "answer": 1,
+          "explanation": "Demand deposits are withdrawable anytime on demand and can be directly used to settle payments via cheques, making them akin to money."
+        },
+        {
+          "q": "Which of the following is a direct negative consequence of high-interest informal credit in rural India?",
+          "options": [
+            "High credit ratings for agricultural laborers",
+            "A large portion of the borrower's earnings is spent merely servicing interest",
+            "Increased availability of bank branches in rural regions",
+            "Higher disposable income for agricultural reinvestment"
+          ],
+          "answer": 1,
+          "explanation": "Exorbitant interest rates mean borrowers spend most of their income paying interest, leaving little for subsistence or capital accumulation."
+        },
+        {
+          "q": "The Grameen Bank of Bangladesh, which successfully met the credit needs of millions of poor women, was founded by which Nobel laureate?",
+          "options": [
+            "Amartya Sen",
+            "Muhammad Yunus",
+            "Abhijit Banerjee",
+            "Mahbub ul Haq"
+          ],
+          "answer": 1,
+          "explanation": "Professor Muhammad Yunus founded the Grameen Bank of Bangladesh in the 1970s and was awarded the Nobel Peace Prize in 2006."
+        },
+        {
+          "q": "An economy comprises three workers: an iron miner, a steel fabricator, and a car assembly worker. The miner sells iron ore for Rs 2,000 to the fabricator. The fabricator converts it to sheet metal and sells it for Rs 6,000 to the assembly worker. The assembly worker produces a car chassis and sells it for Rs 15,000. What is the value added by the steel fabricator?",
+          "options": [
+            "Rs 6,000",
+            "Rs 4,000",
+            "Rs 9,000",
+            "Rs 2,000"
+          ],
+          "answer": 1,
+          "explanation": "Value added = Value of Output (Rs 6,000) minus Intermediate Consumption (Rs 2,000) = Rs 4,000."
+        },
+        {
+          "q": "In which sector does the Central or State government own most assets and provide all public utility services primarily for social welfare rather than profit?",
+          "options": [
+            "Joint Stock Sector",
+            "Public Sector",
+            "Organised Private Sector",
+            "Cooperative Sector"
+          ],
+          "answer": 1,
+          "explanation": "The public sector is owned and managed by the government to serve public interest and social welfare rather than earn profit."
+        },
+        {
+          "q": "Why is 'Double Coincidence of Wants' an indispensable prerequisite in an economy operating under a pure barter system?",
+          "options": [
+            "Because gold reserves must match commodity values",
+            "Because a person must desire exactly what the other person wishes to sell",
+            "Because prices are set by central monetary authorities",
+            "Because both parties must deposit money in a bank"
+          ],
+          "answer": 1,
+          "explanation": "Under barter, trade only happens when both parties desire each other's goods simultaneously, known as double coincidence of wants."
+        },
+        {
+          "q": "How can the government directly generate substantial employment in rural areas while simultaneously improving agricultural productivity?",
+          "options": [
+            "By closing local unorganised mandis",
+            "By investing in dams, canal construction, and rural connecting roads",
+            "By restricting formal credit access to farmers",
+            "By banning the use of tractors and diesel pump-sets"
+          ],
+          "answer": 1,
+          "explanation": "Constructing irrigation canals and dams employs rural laborers directly while providing water that increases crop intensity and yields."
         }
       ]
     }
